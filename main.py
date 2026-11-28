@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
+from screening_handler import fill_screening_questions
 
 from application_navigator import open_application
 from form_filler import fill_fields
@@ -192,6 +193,13 @@ def main():
                 profile
             )
 
+            screening_filled, screening_skipped = (
+                fill_screening_questions(
+                    active_page,
+                    profile
+                )
+            )
+
             print("\n" + "=" * 50)
             print("APPLICATION SUMMARY")
             print("=" * 50)
@@ -207,6 +215,20 @@ def main():
 
             print("\nAutomatic form filling complete.")
             print("Application has not been submitted.")
+
+            print("\n" + "=" * 60)
+            print("COMPLETE APPLICATION SUMMARY")
+            print("=" * 60)
+
+            print(f"Primary fields filled:    {filled}")
+            print(f"Primary fields skipped:   {skipped}")
+            print(f"Screening answers filled: {screening_filled}")
+            print(f"Screening answers skipped: {screening_skipped}")
+
+            print(
+                f"Total fields filled: "
+                f"{filled + screening_filled}"
+            )
 
             input("\nPress Enter to close the browser and terminate the program...")
 

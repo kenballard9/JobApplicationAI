@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Screening Question Test</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f1f5f9;
+        padding: 30px;
+      }
+
+      form {
+        max-width: 700px;
+        margin: auto;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+      }
+
+      .field {
+        margin-bottom: 24px;
+      }
+
+      label,
+      legend {
+        font-weight: bold;
+      }
+
+      input:not([type="radio"]):not([type="checkbox"]),
+      select {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        margin-top: 8px;
+        box-sizing: border-box;
+      }
+
+      fieldset {
+        margin-bottom: 24px;
+        padding: 15px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+      }
+
+      fieldset label {
+        font-weight: normal;
+      }
+    </style>
+  </head>
+
+  <body>
+    <form>
+      <h1>Employment Screening Test</h1>
+
+      <fieldset>
+        <legend>
+          Are you legally authorized to work in the United States?
+        </legend>
+
+        <label>
+          <input type="radio" name="authorization" value="yes" />
+          Yes
+        </label>
+
+        <label>
+          <input type="radio" name="authorization" value="no" />
+          No
+        </label>
+      </fieldset>
+
+      <div class="field">
+        <label for="sponsorship"> Will you require visa sponsorship? </label>
+
+        <select id="sponsorship">
+          <option value="">Select</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Are you willing to relocate?</legend>
+
+        <label>
+          <input type="radio" name="relocation" value="yes" />
+          Yes
+        </label>
+
+        <label>
+          <input type="radio" name="relocation" value="no" />
+          No
+        </label>
+      </fieldset>
+
+      <div class="field">
+        <label for="travel"> Are you willing to travel? </label>
+
+        <select id="travel">
+          <option value="">Select</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="arrangement"> Preferred work arrangement </label>
+
+        <select id="arrangement">
+          <option value="">Select</option>
+          <option value="remote">Remote</option>
+          <option value="hybrid">Hybrid</option>
+          <option value="onsite">On-site</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="employment"> Preferred employment type </label>
+
+        <select id="employment">
+          <option value="">Select</option>
+          <option value="fulltime">Full-time</option>
+          <option value="parttime">Part-time</option>
+          <option value="contract">Contract</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="salary"> What are your annual salary expectations? </label>
+
+        <input type="number" id="salary" />
+      </div>
+
+      <div class="field">
+        <label for="experience">
+          How many years of experience do you have in Business Intelligence?
+        </label>
+
+        <input type="number" id="experience" />
+      </div>
+
+      <div class="field">
+        <label for="availability"> When can you start? </label>
+
+        <select id="availability">
+          <option value="">Select</option>
+          <option value="now">Immediately</option>
+          <option value="two_weeks">Two weeks</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="timezone"> What is your time zone? </label>
+
+        <select id="timezone">
+          <option value="">Select</option>
+          <option value="eastern">Eastern Time</option>
+          <option value="central">Central Time</option>
+          <option value="mountain">Mountain Time</option>
+          <option value="pacific">Pacific Time</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>
+          <input type="checkbox" id="age" />
+          Are you at least 18 years old?
+        </label>
+      </div>
+
+      <div class="field">
+        <label>
+          <input type="checkbox" id="legal" />
+          I certify that all information is accurate.
+        </label>
+      </div>
+    </form>
+  </body>
+</html>

@@ -32,7 +32,17 @@ def detect_fields(page):
                         .trim(),
                     required: element.required,
                     disabled: element.disabled,
-                    readonly: element.readOnly
+                    readonly: element.readOnly,
+                    role:
+                        element.getAttribute("role") || "",
+                    aria_controls:
+                        element.getAttribute("aria-controls") || "",
+                    aria_expanded:
+                        element.getAttribute("aria-expanded") || "",
+                    aria_autocomplete:
+                        element.getAttribute("aria-autocomplete") || "",
+                    aria_haspopup:
+                        element.getAttribute("aria-haspopup") || ""
                 })
             """)
 
