@@ -1,0 +1,636 @@
+=================================================================
+SOURCE INTENT DETECTION TEST
+=================================================================
+
+Test 1: PASS
+Question: How did you hear about this position?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 2: PASS
+Question: How did you hear about this job?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 3: PASS
+Question: How did you hear about this opportunity?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 4: PASS
+Question: How did you hear about this role?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 5: PASS
+Question: How did you hear about this opening?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 6: PASS
+Question: Where did you find this job?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 7: PASS
+Question: Where did you find this position?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 8: PASS
+Question: Where did you find this job posting?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 9: PASS
+Question: Where did you find this opportunity?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 10: PASS
+Question: Where did you see this job posting?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 11: PASS
+Question: Where did you discover this job?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 12: PASS
+Question: How did you learn about this position?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 13: PASS
+Question: How did you learn about this opportunity?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 14: PASS
+Question: How did you learn about this job?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 15: PASS
+Question: How did you learn about this role?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 16: PASS
+Question: How did you find this position?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 17: PASS
+Question: How did you find this job?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 18: PASS
+Question: How did you find this opportunity?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 19: PASS
+Question: What is your application source?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 20: PASS
+Question: Please specify your application source.
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 21: PASS
+Question: Please select your application source.
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 22: PASS
+Question: Application Source
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 23: PASS
+Question: Job Discovery Source
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 24: PASS
+Question: Job Posting Source
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 25: PASS
+Question: Source of Application
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 26: PASS
+Question: How did you find this job posting?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 27: PASS
+Question: Which job board did you use?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_board_source
+Reason: Approved job board question
+
+Test 28: PASS
+Question: Which job board did you find this job on?
+Expected: Indeed
+Actual: Indeed
+Source: job_context
+Intent: job_board_source
+Reason: Approved job board question
+
+Test 29: PASS
+Question: Which job board did you find this position on?
+Expected: Dice
+Actual: Dice
+Source: job_context
+Intent: job_board_source
+Reason: Approved job board question
+
+Test 30: PASS
+Question: Which job board referred you to this opportunity?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_board_source
+Reason: Approved job board question
+
+Test 31: PASS
+Question: Which job board did you use to find this position?
+Expected: Indeed
+Actual: Indeed
+Source: job_context
+Intent: job_board_source
+Reason: Approved job board question
+
+Test 32: PASS
+Question: What job board did you use?
+Expected: Dice
+Actual: Dice
+Source: job_context
+Intent: job_board_source
+Reason: Approved job board question
+
+Test 33: PASS
+Question: Which job board?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_board_source
+Reason: Approved job board question
+
+Test 34: PASS
+Question: How did you hear about this position?
+Expected: Indeed
+Actual: Indeed
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 35: PASS
+Question: How did you hear about this position?
+Expected: Dice
+Actual: Dice
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 36: PASS
+Question: How did you hear about this position?
+Expected: Employee Referral
+Actual: Employee Referral
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 37: PASS
+Question: How did you hear about this position?
+Expected: Company Website
+Actual: Company Website
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 38: PASS
+Question: How did you hear about this position?
+Expected: Google
+Actual: Google
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 39: PASS
+Question: How did you hear about this position?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 40: PASS
+Question: HOW DID YOU HEAR ABOUT THIS POSITION?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 41: PASS
+Question: How did you hear about this position? *
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 42: PASS
+Question: How did you hear about this position?*
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 43: PASS
+Question:   How did you hear about this position?  
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 44: PASS
+Question: How did you hear about this position?
+*
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 45: PASS
+Question: Please tell us how did you hear about this position?
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 46: PASS
+Question: Please indicate your application source
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 47: PASS
+Question: Application Source:
+Expected: LinkedIn
+Actual: LinkedIn
+Source: job_context
+Intent: job_discovery_source
+Reason: Approved discovery question
+
+Test 48: PASS
+Question: How did you hear about this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source unknown
+
+Test 49: PASS
+Question: How did you hear about this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Job context missing
+
+Test 50: PASS
+Question: How did you hear about this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source unknown
+
+Test 51: PASS
+Question: How did you hear about this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source method not confirmed
+
+Test 52: PASS
+Question: How did you hear about this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source unknown
+
+Test 53: PASS
+Question: How did you hear about this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source is not specific
+
+Test 54: PASS
+Question: How did you hear about this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source is not specific
+
+Test 55: PASS
+Question: How did you hear about this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source is not specific
+
+Test 56: PASS
+Question: Which job board did you use?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source is not a recognized job board
+
+Test 57: PASS
+Question: Which job board did you use?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source is not a recognized job board
+
+Test 58: PASS
+Question: Which job board did you use?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Discovery source is not a recognized job board
+
+Test 59: PASS
+Question: How did you hear about our company?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 60: PASS
+Question: How did you hear about us?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 61: PASS
+Question: Where did you first learn about our organization?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 62: PASS
+Question: Who referred you to this position?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 63: PASS
+Question: What is the name of your referrer?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 64: PASS
+Question: Were you referred by an employee?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 65: PASS
+Question: If referred, please provide the employee name.
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 66: PASS
+Question: If other, please specify.
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 67: PASS
+Question: How did you hear about this position and why are you interested?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 68: PASS
+Question: How did you hear about this position? Who referred you?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 69: PASS
+Question: What is your LinkedIn profile URL?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 70: PASS
+Question: Do you have experience with LinkedIn?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 71: PASS
+Question: What is your source of income?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 72: PASS
+Question: What is your preferred source of communication?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 73: PASS
+Question: Are you willing to travel?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 74: PASS
+Question: Do you have experience with Power BI?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 75: PASS
+Question: What is your desired annual salary?
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 76: PASS
+Question: Source
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Unsupported source question
+
+Test 77: PASS
+Question: 
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Empty question
+
+Test 78: PASS
+Question: None
+Expected: None
+Actual: None
+Source: None
+Intent: manual_review
+Reason: Empty question
+
+=================================================================
+SOURCE INTENT TEST SUMMARY
+=================================================================
+Tests performed: 78
+Tests passed:    78
+Tests failed:    0
+=================================================================

@@ -1,0 +1,2913 @@
+=================================================================
+TRAVEL BROWSER AUTOFILL TEST
+=================================================================
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 1: PASS
+Question: Are you willing to travel?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Would you be willing to travel?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 2: PASS
+Question: Would you be willing to travel?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with travel?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 3: PASS
+Question: Are you comfortable with travel?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel up to 10%?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 4: PASS
+Question: Are you willing to travel up to 10%?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel up to 25%?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 5: PASS
+Question: Are you willing to travel up to 25%?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel up to 50%?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 6: PASS
+Question: Are you willing to travel up to 50%?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 25.01%?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 7: PASS
+Question: Are you willing to travel 25.01%?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 50% of the time?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 8: PASS
+Question: Are you willing to travel 50% of the time?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 10-15%?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 9: PASS
+Question: Are you willing to travel 10-15%?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 20-30%?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 10: PASS
+Question: Are you willing to travel 20-30%?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with 25% travel?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 11: PASS
+Question: Are you comfortable with 25% travel?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with 30% travel?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 12: PASS
+Question: Are you comfortable with 30% travel?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel domestically?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 13: PASS
+Question: Are you willing to travel domestically?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel overnight?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 14: PASS
+Question: Are you willing to travel overnight?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with overnight domestic travel?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 15: PASS
+Question: Are you comfortable with overnight domestic travel?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel domestically up to 25%?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 16: PASS
+Question: Are you willing to travel domestically up to 25%?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel domestically up to 50%?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 17: PASS
+Question: Are you willing to travel domestically up to 50%?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel within the United States?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 18: PASS
+Question: Are you willing to travel within the United States?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel internationally?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 19: PASS
+Question: Are you willing to travel internationally?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel overseas?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 20: PASS
+Question: Are you willing to travel overseas?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel abroad?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 21: PASS
+Question: Are you willing to travel abroad?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with international travel?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 22: PASS
+Question: Are you comfortable with international travel?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with domestic and international travel?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 23: PASS
+Question: Are you comfortable with domestic and international travel?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel outside the United States?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 24: PASS
+Question: Are you willing to travel outside the United States?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel internationally up to 10%?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 25: PASS
+Question: Are you willing to travel internationally up to 10%?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel occasionally?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 26: PASS
+Question: Are you willing to travel occasionally?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with occasional travel?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 27: PASS
+Question: Are you comfortable with occasional travel?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with occasional international travel?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 28: PASS
+Question: Are you comfortable with occasional international travel?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 10-15% travel. Are you comfortable with this requirement?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 29: PASS
+Question: This position requires 10-15% travel. Are you comfortable with this requirement?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 50% travel. Are you willing to travel?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 30: PASS
+Question: This position requires 50% travel. Are you willing to travel?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This role requires 20% overnight domestic travel. Are you comfortable with this travel requirement?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 31: PASS
+Question: This role requires 20% overnight domestic travel. Are you comfortable with this travel requirement?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This role requires international travel. Are you willing to meet this requirement?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 32: PASS
+Question: This role requires international travel. Are you willing to meet this requirement?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires occasional travel. Are you willing to travel?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 33: PASS
+Question: This position requires occasional travel. Are you willing to travel?
+Control: select
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This job requires up to 25% travel. Are you comfortable with this level of travel?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 34: PASS
+Question: This job requires up to 25% travel. Are you comfortable with this level of travel?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: The role requires up to 75% travel. Are you willing to meet this travel requirement?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 35: PASS
+Question: The role requires up to 75% travel. Are you willing to meet this travel requirement?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel up to 25%? *
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 36: PASS
+Question: Are you willing to travel up to 25%? *
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel internationally?*
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 37: PASS
+Question: Are you willing to travel internationally?*
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: How much are you willing to travel?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 38: PASS
+Question: How much are you willing to travel?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: What percentage of travel would you accept?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 39: PASS
+Question: What percentage of travel would you accept?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: How often have you traveled for work?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 40: PASS
+Question: How often have you traveled for work?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Do you have experience coordinating international travel?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 41: PASS
+Question: Do you have experience coordinating international travel?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Do you have experience booking domestic travel?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 42: PASS
+Question: Do you have experience booking domestic travel?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Do you agree to the travel policy?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 43: PASS
+Question: Do you agree to the travel policy?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Do you accept this travel contract?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 44: PASS
+Question: Do you accept this travel contract?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you not willing to travel?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 45: PASS
+Question: Are you not willing to travel?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel and relocate?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 46: PASS
+Question: Are you willing to travel and relocate?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 10% and work weekends?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 47: PASS
+Question: Are you willing to travel 10% and work weekends?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel if necessary?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 48: PASS
+Question: Are you willing to travel if necessary?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel depending on business needs?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 49: PASS
+Question: Are you willing to travel depending on business needs?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel using your personal vehicle?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 50: PASS
+Question: Are you willing to travel using your personal vehicle?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel internationally or domestically?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 51: PASS
+Question: Are you willing to travel internationally or domestically?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel twice per month?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 52: PASS
+Question: Are you willing to travel twice per month?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel every week?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 53: PASS
+Question: Are you willing to travel every week?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with frequent travel?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 54: PASS
+Question: Are you comfortable with frequent travel?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you comfortable with extensive travel?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 55: PASS
+Question: Are you comfortable with extensive travel?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel at least 10%?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 56: PASS
+Question: Are you willing to travel at least 10%?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel approximately 25%?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 57: PASS
+Question: Are you willing to travel approximately 25%?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 110%?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Invalid travel percentage
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 58: PASS
+Question: Are you willing to travel 110%?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel -10%?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 59: PASS
+Question: Are you willing to travel -10%?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 25-10%?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Invalid travel percentage
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 60: PASS
+Question: Are you willing to travel 25-10%?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 2,5%?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 61: PASS
+Question: Are you willing to travel 2,5%?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 10.5.5%?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 62: PASS
+Question: Are you willing to travel 10.5.5%?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel .5%?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 63: PASS
+Question: Are you willing to travel .5%?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 10%%?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 64: PASS
+Question: Are you willing to travel 10%%?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 10% travel. Do you agree to the travel policy?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 65: PASS
+Question: This position requires 10% travel. Do you agree to the travel policy?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 10% travel. Are you willing to relocate?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 66: PASS
+Question: This position requires 10% travel. Are you willing to relocate?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 10% travel and relocation. Are you comfortable with this requirement?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 67: PASS
+Question: This position requires 10% travel and relocation. Are you comfortable with this requirement?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 10% travel. Are you willing to travel? Can you work weekends?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 68: PASS
+Question: This position requires 10% travel. Are you willing to travel? Can you work weekends?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 10% travel and additional unpaid duties. Are you comfortable with this requirement?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 69: PASS
+Question: This position requires 10% travel and additional unpaid duties. Are you comfortable with this requirement?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 25% travel.
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 70: PASS
+Question: This position requires 25% travel.
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 50%?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 71: PASS
+Question: Are you willing to travel 50%?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel internationally?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 72: PASS
+Question: Are you willing to travel internationally?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel and relocate?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 73: PASS
+Question: Are you willing to travel and relocate?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel every week?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 74: PASS
+Question: Are you willing to travel every week?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: This position requires 75% travel. Are you willing to travel?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 75: PASS
+Question: This position requires 75% travel. Are you willing to travel?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel internationally?
+Control: radio
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 76: PASS
+Question: Are you willing to travel internationally?
+Control: radio
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 100%?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 77: PASS
+Question: Are you willing to travel 100%?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel and relocate?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Travel review: Unsupported travel question structure
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 78: PASS
+Question: Are you willing to travel and relocate?
+Control: radio
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Travel review: Travel preferences missing
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 79: PASS
+Question: Are you willing to travel?
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 10%?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 80: PASS
+Question: Are you willing to travel 10%?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel 15%?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 81: PASS
+Question: Are you willing to travel 15%?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel up to 25%?
+Control: select-one
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Domestic', 'International']
+Status: ANSWER FOUND
+Option match requires review
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 82: PASS
+Question: Are you willing to travel up to 25%?
+Control: incompatible
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel internationally?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: International travel not accepted
+Options: ['Domestic', 'International']
+Status: ANSWER FOUND
+Option match requires review
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+-----------------------------------------------------------------
+Test 83: PASS
+Question: Are you willing to travel internationally?
+Control: incompatible
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  0
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 84: PASS
+Question: 
+Control: select
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Expected browser value: ''
+Actual browser value: ''
+Selection successful: False
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel internationally?
+Control: radio
+Answer: Yes
+Source: travel_preferences
+Reason: Travel requirement meets configured preferences
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 85: PASS
+Question: Are you willing to travel internationally?
+Control: radio
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'Yes'
+Actual browser value: 'Yes'
+Selection successful: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.4
+============================================================
+
+Question: Are you willing to travel overnight?
+Control: select-one
+Answer: No
+Source: travel_preferences
+Reason: Overnight travel not accepted
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+-----------------------------------------------------------------
+Test 86: PASS
+Question: Are you willing to travel overnight?
+Control: select
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Expected browser value: 'No'
+Actual browser value: 'No'
+Selection successful: True
+
+=================================================================
+TRAVEL BROWSER AUTOFILL TEST SUMMARY
+=================================================================
+Tests performed: 86
+Tests passed:    86
+Tests failed:    0
+Successfully filled: 46
+Correctly untouched: 40
+=================================================================

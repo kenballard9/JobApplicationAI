@@ -1,0 +1,221 @@
+============================================================
+CONTEXTUAL QUESTION MATCHER TEST
+============================================================
+
+Test 1: PASS
+Question: Please answer the following question: Do you have experience with Power BI?
+Expected: True
+Actual: True
+Matched: Do you have experience with Power BI?
+Reason: Approved contextual knowledge question
+
+Test 2: PASS
+Question: As part of our application process, have you worked with SQL?
+Expected: True
+Actual: True
+Matched: have you worked with SQL?
+Reason: Approved contextual knowledge question
+
+Test 3: PASS
+Question: For recruitment purposes, what is your highest degree?
+Expected: True
+Actual: True
+Matched: what is your highest degree?
+Reason: Approved contextual knowledge question
+
+Test 4: PASS
+Question: Please provide the following information: How many years of Python experience do you have?
+Expected: True
+Actual: True
+Matched: How many years of Python experience do you have?
+Reason: Approved contextual knowledge question
+
+Test 5: PASS
+Question: To help us evaluate your qualifications, do you have at least 3 years of technical support experience?
+Expected: True
+Actual: True
+Matched: do you have at least 3 years of technical support experience?
+Reason: Approved contextual knowledge question
+
+Test 6: PASS
+Question: To help us understand your background, what is your field of study?
+Expected: True
+Actual: True
+Matched: what is your field of study?
+Reason: Approved contextual knowledge question
+
+Test 7: PASS
+Question: To coordinate with our distributed team, please indicate your time zone.
+Expected: True
+Actual: True
+Matched: What is your time zone?
+Reason: Approved contextual profile question
+
+Test 8: PASS
+Question: Our organization operates remotely. What is your preferred work arrangement?
+Expected: True
+Actual: True
+Matched: What is your preferred work arrangement?
+Reason: Approved contextual profile question
+
+Test 9: PASS
+Question: This position requires occasional travel. Are you willing to travel?
+Expected: True
+Actual: True
+Matched: Are you willing to travel?
+Reason: Approved contextual profile question
+
+Test 10: PASS
+Question: For our application process, are you willing to relocate?
+Expected: True
+Actual: True
+Matched: Are you willing to relocate?
+Reason: Approved contextual profile question
+
+Test 11: PASS
+Question: For recruitment purposes, when are you available to start?
+Expected: True
+Actual: True
+Matched: When are you available to start?
+Reason: Approved contextual profile question
+
+Test 12: PASS
+Question: Please answer the following question: What is your desired annual salary?
+Expected: True
+Actual: True
+Matched: What is your desired annual salary?
+Reason: Approved contextual profile question
+
+Test 13: PASS
+Question: Please answer the following question: Do you have a PL-300 certification?
+Expected: True
+Actual: True
+Matched: Do you have a PL-300 certification?
+Reason: Approved contextual knowledge question
+
+Test 14: PASS
+Question: Please answer the following question: Do you have 3+ years of technical support experience?
+Expected: True
+Actual: True
+Matched: Do you have 3+ years of technical support experience?
+Reason: Approved contextual knowledge question
+
+Test 15: PASS
+Question: Please answer the following question: Do you have experience with Power BI and SQL?
+Expected: False
+Actual: False
+Matched: None
+Reason: multiple_technologies; compound_question
+
+Test 16: PASS
+Question: Please answer the following question: Do you have an active PL-300 certification?
+Expected: False
+Actual: False
+Matched: None
+Reason: certification_validity
+
+Test 17: PASS
+Question: For recruitment purposes, do you consent to our privacy policy?
+Expected: False
+Actual: False
+Matched: None
+Reason: restricted_question
+
+Test 18: PASS
+Question: Please answer the following question: What is your gender?
+Expected: False
+Actual: False
+Matched: None
+Reason: restricted_question
+
+Test 19: PASS
+Question: Please answer the following question: What is your sexual orientation?
+Expected: False
+Actual: False
+Matched: None
+Reason: Additional requirement needs review
+
+Test 20: PASS
+Question: Please answer the following question: Are you subject to a non-compete agreement?
+Expected: False
+Actual: False
+Matched: None
+Reason: Additional requirement needs review
+
+Test 21: PASS
+Question: This role requires 50% travel. Are you willing to travel?
+Expected: False
+Actual: False
+Matched: None
+Reason: Unrecognized contextual introduction
+
+Test 22: PASS
+Question: This position requires overnight travel. Are you willing to travel?
+Expected: False
+Actual: False
+Matched: None
+Reason: Additional requirement needs review
+
+Test 23: PASS
+Question: This position requires occasional travel. What is your highest degree?
+Expected: False
+Actual: False
+Matched: None
+Reason: Travel context does not match question
+
+Test 24: PASS
+Question: Please answer the following question: Do you have professional Python experience?
+Expected: False
+Actual: False
+Matched: None
+Reason: professional_experience
+
+Test 25: PASS
+Question: Please answer the following question: Are you proficient in Power BI?
+Expected: False
+Actual: False
+Matched: None
+Reason: proficiency_requirement
+
+Test 26: PASS
+Question: Please answer the following question: If yes, how many years of experience do you have?
+Expected: False
+Actual: False
+Matched: None
+Reason: conditional_question
+
+Test 27: PASS
+Question: This role requires Power BI experience. Have you worked with Power BI?
+Expected: False
+Actual: False
+Matched: None
+Reason: Unrecognized contextual introduction
+
+Test 28: PASS
+Question: Do you have experience with Power BI?
+Expected: False
+Actual: False
+Matched: None
+Reason: No contextual introduction detected
+
+Test 29: PASS
+Question: Please answer the following question: Why do you want to work here?
+Expected: False
+Actual: False
+Matched: None
+Reason: Unsupported contextual question
+
+Test 30: PASS
+Question: 
+Expected: False
+Actual: False
+Matched: None
+Reason: Empty question
+
+============================================================
+CONTEXTUAL MATCHER TEST SUMMARY
+============================================================
+Tests performed: 30
+Tests passed:    30
+Tests failed:    0
+============================================================

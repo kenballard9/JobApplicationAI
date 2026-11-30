@@ -1,0 +1,70 @@
+{
+    "first_name": "Ken",
+    "last_name": "Ballard",
+    "email": "kenballard9@gmail.com",
+    "phone": "502-777-7329",
+    "address": "7023 Hollow Oaks Drive",
+    "city": "Louisville",
+    "state": "Kentucky",
+    "state_abbreviation": "KY",
+    "zip_code": "40291",
+    "country": "United States",
+    "linkedin": "https://www.linkedin.com/in/joseph-kenneth-ballard/",
+    "github": "https://github.com/kenballard9/",
+    "education": "Bachelor's Degree",
+    "field_of_study": "Computer Information Systems",
+    "university": "University of Louisville",
+    "desired_salary": 65000,
+    "resume_path": "C:/Users/kenba/OneDrive/Documents/Resume/Ken Ballard Resume.pdf",
+    "screening_answers": {
+        "authorized_to_work": true,
+        "work_authorization": "Yes",
+        "requires_sponsorship": false,
+        "years_of_experience": {
+            "power_bi": null,
+            "power_apps": null,
+            "power_automate": null,
+            "sql": null,
+            "business_intelligence": 5,
+            "technical_support": null,
+            "python": null,
+            "c_sharp": null
+        },
+        "certifications": [
+            "Microsoft Certified: Power BI Data Analyst Associate (PL-300)"
+        ],
+        "highest_education": "Bachelor's Degree",
+        "field_of_study": "Computer Information Systems",
+        "willing_to_relocate": "Yes",
+        "willing_to_travel": "Yes",
+        "remote_work_preferred": true,
+        "work_arrangement": "Remote",
+        "desired_salary": 65000,
+        "employment_type": "Full-time",
+        "available_start_date": null,
+        "notice_period": "Immediately",
+        "background_check": "Yes",
+        "drug_screening": "Yes",
+        "over_18": "Yes",
+        "bi_years_of_experience": 5,
+        "time_zone": "Eastern Time",
+        "previously_employed": {},
+        "custom_answers": {
+            "Are you authorized to work in the United States for any employer?": true,
+            "What is the Time Zone you most commonly operate in?": "Eastern Time",
+            "Please confirm you're based in the USA": true,
+            "Due to current team needs, we are only considering candidates based in the USA. Please confirm you're based in the USA.": "Yes, I'm currently based in the USA.",
+            "Due to current team needs, we are only considering candidatesbased in the USA. Please confirm you're based in the USA.": "Yes, I'm currently based in the USA."
+        }
+    },
+    "compensation_preferences": {
+        "currency": "USD",
+        "minimum_annual_base_salary": 65000,
+        "desired_annual_salary": 65000,
+        "accept_hourly": true,
+        "accept_commission": true,
+        "accept_overlapping_ranges": true,
+        "hours_per_week": 40,
+        "weeks_per_year": 52
+    }
+}

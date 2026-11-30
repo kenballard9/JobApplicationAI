@@ -1,0 +1,430 @@
+=================================================================
+CONTEXTUAL BROWSER AUTOFILL TEST
+=================================================================
+
+============================================================
+SCREENING QUESTION DETECTION - V5.2
+============================================================
+
+Question: Please answer the following question: Do you have experience with Power BI?
+Control: select-one
+Answer: Yes
+Source: applicant_knowledge
+Reason: Contextual match: Do you have experience with Power BI?; Stored skill experience
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: As part of our application process, have you worked with SQL?
+Control: radio
+Answer: Yes
+Source: applicant_knowledge
+Reason: Contextual match: have you worked with SQL?; Stored skill experience
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: For recruitment purposes, what is your highest degree?
+Control: text
+Answer: Bachelor's Degree
+Source: applicant_knowledge
+Reason: Contextual match: what is your highest degree?; Stored education information
+Status: SUCCESSFULLY FILLED
+
+Question: To help us understand your background, what is your field of study?
+Control: text
+Answer: Computer Information Systems
+Source: applicant_knowledge
+Reason: Contextual match: what is your field of study?; Stored education information
+Status: SUCCESSFULLY FILLED
+
+Question: Please answer the following question: How many years of technical support experience do you have?
+Control: number
+Answer: 4
+Source: applicant_knowledge
+Reason: Contextual match: How many years of technical support experience do you have?; Stored experience duration
+Status: SUCCESSFULLY FILLED
+
+Question: Please answer the following question: Do you have at least 3 years of technical support experience?
+Control: radio
+Answer: Yes
+Source: applicant_knowledge
+Reason: Contextual match: Do you have at least 3 years of technical support experience?; Stored years: 4; Requirement: >= 3
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: Please answer the following question: Do you have at least 10 years of technical support experience?
+Control: select-one
+Answer: No
+Source: applicant_knowledge
+Reason: Contextual match: Do you have at least 10 years of technical support experience?; Stored years: 4; Requirement: >= 10
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: Please answer the following question: Do you have a PL-300 certification?
+Control: radio
+Answer: Yes
+Source: applicant_knowledge
+Reason: Contextual match: Do you have a PL-300 certification?; Stored certification match
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: To coordinate with our distributed team, please indicate your time zone.
+Control: text
+Answer: Eastern Time
+Source: applicant_profile
+Reason: Contextual match: What is your time zone?; Configured profile answer
+Status: SUCCESSFULLY FILLED
+
+Question: Our organization operates remotely. What is your preferred work arrangement?
+Control: text
+Answer: Remote
+Source: applicant_profile
+Reason: Contextual match: What is your preferred work arrangement?; Configured profile answer
+Status: SUCCESSFULLY FILLED
+
+Question: This position requires occasional travel. Are you willing to travel?
+Control: select-one
+Answer: Yes
+Source: applicant_profile
+Reason: Contextual match: Are you willing to travel?; Configured profile answer
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: For our application process, are you willing to relocate?
+Control: radio
+Answer: Yes
+Source: applicant_profile
+Reason: Contextual match: Are you willing to relocate?; Configured profile answer
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: For recruitment purposes, when are you available to start?
+Control: text
+Answer: Immediately
+Source: applicant_profile
+Reason: Contextual match: When are you available to start?; Configured profile answer
+Status: SUCCESSFULLY FILLED
+
+Question: Please answer the following question: What is your desired annual salary?
+Control: number
+Answer: 65000
+Source: applicant_profile
+Reason: Contextual match: What is your desired annual salary?; Configured profile answer
+Status: SUCCESSFULLY FILLED
+
+Question: Please answer the following question: How many years of Python experience do you have?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Experience duration not confirmed
+Status: MANUAL REVIEW
+
+Question: Please answer the following question: Do you have experience with Power BI and SQL?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: multiple_technologies; compound_question
+Status: MANUAL REVIEW
+
+Question: Please answer the following question: Do you have an active PL-300 certification?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: certification_validity
+Status: MANUAL REVIEW
+
+Question: This position requires 50% travel. Are you willing to travel?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: This position requires overnight travel. Are you willing to travel?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: For recruitment purposes, do you consent to our privacy policy?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Status: MANUAL REVIEW
+
+Question: Please answer the following question: What is your sexual orientation?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: Please answer the following question: Do you have Kubernetes experience?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Exact skill not confirmed
+Status: MANUAL REVIEW
+
+Question: Please answer the following question: Do you have professional Python experience?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: professional_experience
+Status: MANUAL REVIEW
+
+Question: Please answer the following question: Why do you want to work here?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: Do you have experience with Power BI?
+Control: select-one
+Answer: Yes
+Source: applicant_knowledge
+Reason: Stored skill experience
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: Are you willing to relocate?
+Control: radio
+Answer: Yes
+Source: applicant_profile
+Reason: Configured profile answer
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: What is your desired annual salary?
+Control: number
+Answer: 65000
+Source: applicant_profile
+Reason: Configured profile answer
+Status: SUCCESSFULLY FILLED
+
+Question: How many years of technical support experience do you have?
+Control: number
+Answer: 4
+Source: applicant_knowledge
+Reason: Stored experience duration
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  28
+Answers found:       18
+Ready to fill:       18
+Successfully filled: 18
+Manual review:       10
+============================================================
+
+=================================================================
+VERIFYING BROWSER FIELD VALUES
+=================================================================
+
+Test 1: PASS
+Question: Please answer the following question: Do you have experience with Power BI?
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+Test 2: PASS
+Question: As part of our application process, have you worked with SQL?
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+Test 3: PASS
+Question: For recruitment purposes, what is your highest degree?
+Expected value: "Bachelor's Degree"
+Actual value: "Bachelor's Degree"
+Source correct: True
+Fill status correct: True
+
+Test 4: PASS
+Question: To help us understand your background, what is your field of study?
+Expected value: 'Computer Information Systems'
+Actual value: 'Computer Information Systems'
+Source correct: True
+Fill status correct: True
+
+Test 5: PASS
+Question: Please answer the following question: How many years of technical support experience do you have?
+Expected value: '4'
+Actual value: '4'
+Source correct: True
+Fill status correct: True
+
+Test 6: PASS
+Question: Please answer the following question: Do you have at least 3 years of technical support experience?
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+Test 7: PASS
+Question: Please answer the following question: Do you have at least 10 years of technical support experience?
+Expected value: 'No'
+Actual value: 'No'
+Source correct: True
+Fill status correct: True
+
+Test 8: PASS
+Question: Please answer the following question: Do you have a PL-300 certification?
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+Test 9: PASS
+Question: To coordinate with our distributed team, please indicate your time zone.
+Expected value: 'Eastern Time'
+Actual value: 'Eastern Time'
+Source correct: True
+Fill status correct: True
+
+Test 10: PASS
+Question: Our organization operates remotely. What is your preferred work arrangement?
+Expected value: 'Remote'
+Actual value: 'Remote'
+Source correct: True
+Fill status correct: True
+
+Test 11: PASS
+Question: This position requires occasional travel. Are you willing to travel?
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+Test 12: PASS
+Question: For our application process, are you willing to relocate?
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+Test 13: PASS
+Question: For recruitment purposes, when are you available to start?
+Expected value: 'Immediately'
+Actual value: 'Immediately'
+Source correct: True
+Fill status correct: True
+
+Test 14: PASS
+Question: Please answer the following question: What is your desired annual salary?
+Expected value: '65000'
+Actual value: '65000'
+Source correct: True
+Fill status correct: True
+
+Test 15: PASS
+Question: Please answer the following question: How many years of Python experience do you have?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 16: PASS
+Question: Please answer the following question: Do you have experience with Power BI and SQL?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 17: PASS
+Question: Please answer the following question: Do you have an active PL-300 certification?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 18: PASS
+Question: This position requires 50% travel. Are you willing to travel?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 19: PASS
+Question: This position requires overnight travel. Are you willing to travel?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 20: PASS
+Question: For recruitment purposes, do you consent to our privacy policy?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 21: PASS
+Question: Please answer the following question: What is your sexual orientation?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 22: PASS
+Question: Please answer the following question: Do you have Kubernetes experience?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 23: PASS
+Question: Please answer the following question: Do you have professional Python experience?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 24: PASS
+Question: Please answer the following question: Why do you want to work here?
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+Test 25: PASS
+Question: Do you have experience with Power BI?
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+Test 26: PASS
+Question: Are you willing to relocate?
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+Test 27: PASS
+Question: What is your desired annual salary?
+Expected value: '65000'
+Actual value: '65000'
+Source correct: True
+Fill status correct: True
+
+Test 28: PASS
+Question: How many years of technical support experience do you have?
+Expected value: '4'
+Actual value: '4'
+Source correct: True
+Fill status correct: True
+
+=================================================================
+CONTEXTUAL BROWSER TEST SUMMARY
+=================================================================
+Tests performed: 28
+Tests passed:    28
+Tests failed:    0
+=================================================================

@@ -1,0 +1,224 @@
+547:    print("SCREENING QUESTION DETECTION - V5")
+
+============================================================
+SCREENING QUESTION DETECTION - V5
+============================================================
+
+Question: Are you willing to relocate?
+Control: select-one
+Answer: Yes
+Source: applicant_profile
+Reason: Configured profile answer
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: What is your desired annual salary?
+Control: number
+Answer: 65000
+Source: applicant_profile
+Reason: Configured profile answer
+Status: SUCCESSFULLY FILLED
+
+Question: Do you have experience with Power BI?
+Control: select-one
+Answer: Yes
+Source: applicant_knowledge
+Reason: Stored skill experience
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: Have you worked with SQL?
+Control: radio
+Answer: Yes
+Source: applicant_knowledge
+Reason: Stored skill experience
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: How many years of help desk experience do you have?
+Control: number
+Answer: 4
+Source: applicant_knowledge
+Reason: Stored experience duration
+Status: SUCCESSFULLY FILLED
+
+Question: Do you have at least 3 years of technical support experience?
+Control: select-one
+Answer: Yes
+Source: applicant_knowledge
+Reason: Stored years: 4; Requirement: >= 3
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: Do you have at least 10 years of technical support experience?
+Control: select-one
+Answer: No
+Source: applicant_knowledge
+Reason: Stored years: 4; Requirement: >= 10
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: What is your highest degree?
+Control: select-one
+Answer: Bachelor's Degree
+Source: applicant_knowledge
+Reason: Stored education information
+Options: ['High School', 'Associate Degree', "Bachelor's Degree", "Master's Degree"]
+Status: SUCCESSFULLY FILLED
+
+Question: What is your field of study?
+Control: text
+Answer: Computer Information Systems
+Source: applicant_knowledge
+Reason: Stored education information
+Status: SUCCESSFULLY FILLED
+
+Question: How many years of Python experience do you have?
+Control: number
+Answer: None
+Source: Manual review
+Reason: Experience duration not confirmed
+Status: MANUAL REVIEW
+
+Question: Do you have experience with Power BI and SQL?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: multiple_technologies; compound_question
+Status: MANUAL REVIEW
+
+Question: Do you have an active PL-300 certification?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: certification_validity
+Status: MANUAL REVIEW
+
+Question: Do you agree to the privacy policy?
+Control: checkbox
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Status: MANUAL REVIEW
+
+Question: Do you have Kubernetes experience?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Exact skill not confirmed
+Status: MANUAL REVIEW
+
+Question: Have you used Python?
+Control: select-one
+Answer: Yes
+Source: applicant_knowledge
+Reason: Stored skill experience
+Options: ['Expert', 'Advanced', 'Intermediate']
+Status: ANSWER FOUND
+Option match requires review
+
+Question: Have you used Python?
+Control: select-one
+Answer: Yes
+Source: applicant_knowledge
+Reason: Stored skill experience
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  16
+Answers found:       11
+Ready to fill:       10
+Successfully filled: 10
+Manual review:       6
+============================================================
+
+============================================================
+KNOWLEDGE-BASED FORM FILL VERIFICATION
+============================================================
+
+PASS: Profile - Relocation
+Expected: 'Yes'
+Actual:   'Yes'
+
+PASS: Profile - Salary
+Expected: '65000'
+Actual:   '65000'
+
+PASS: Knowledge - Power BI
+Expected: 'Yes'
+Actual:   'Yes'
+
+PASS: Knowledge - SQL radio
+Expected: True
+Actual:   True
+
+PASS: Knowledge - Help desk years
+Expected: '4'
+Actual:   '4'
+
+PASS: Knowledge - Minimum experience met
+Expected: 'Yes'
+Actual:   'Yes'
+
+PASS: Knowledge - Minimum experience not met
+Expected: 'No'
+Actual:   'No'
+
+PASS: Knowledge - Degree
+Expected: "Bachelor's Degree"
+Actual:   "Bachelor's Degree"
+
+PASS: Knowledge - Field of study
+Expected: 'Computer Information Systems'
+Actual:   'Computer Information Systems'
+
+PASS: Unknown experience duration
+Expected: ''
+Actual:   ''
+
+PASS: Multiple technologies
+Expected: ''
+Actual:   ''
+
+PASS: Unconfirmed certification validity
+Expected: ''
+Actual:   ''
+
+PASS: Restricted legal consent
+Expected: False
+Actual:   False
+
+PASS: Unknown technology
+Expected: ''
+Actual:   ''
+
+PASS: Incompatible dropdown options
+Expected: ''
+Actual:   ''
+
+PASS: Knowledge - Python
+Expected: 'Yes'
+Actual:   'Yes'
+
+PASS: Profile source tracking
+Expected: 'applicant_profile'
+Actual:   'applicant_profile'
+
+PASS: Knowledge source tracking
+Expected: 'applicant_knowledge'
+Actual:   'applicant_knowledge'
+
+PASS: Manual review source tracking
+Expected: None
+Actual:   None
+
+============================================================
+FINAL TEST SUMMARY
+============================================================
+Tests performed: 19
+Tests passed:    19
+Tests failed:    0
+============================================================

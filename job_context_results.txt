@@ -1,0 +1,316 @@
+=================================================================
+JOB CONTEXT TEST
+=================================================================
+
+Test 1: PASS
+Description: Discovery source: https://www.linkedin.com/jobs/view/123
+Expected: LinkedIn
+Actual: LinkedIn
+
+Test 2: PASS
+Description: Discovery source: https://linkedin.com/jobs/123
+Expected: LinkedIn
+Actual: LinkedIn
+
+Test 3: PASS
+Description: Discovery source: https://www.indeed.com/viewjob?jk=123
+Expected: Indeed
+Actual: Indeed
+
+Test 4: PASS
+Description: Discovery source: https://www.glassdoor.com/job/123
+Expected: Glassdoor
+Actual: Glassdoor
+
+Test 5: PASS
+Description: Discovery source: https://www.ziprecruiter.com/jobs/123
+Expected: ZipRecruiter
+Actual: ZipRecruiter
+
+Test 6: PASS
+Description: Discovery source: https://www.dice.com/job-detail/123
+Expected: Dice
+Actual: Dice
+
+Test 7: PASS
+Description: Discovery source: https://www.flexjobs.com/jobs/123
+Expected: FlexJobs
+Actual: FlexJobs
+
+Test 8: PASS
+Description: Discovery source: https://wellfound.com/jobs/123
+Expected: Wellfound
+Actual: Wellfound
+
+Test 9: PASS
+Description: Discovery source: https://remote.co/jobs/123
+Expected: Remote.co
+Actual: Remote.co
+
+Test 10: PASS
+Description: Discovery source: https://weworkremotely.com/jobs/123
+Expected: We Work Remotely
+Actual: We Work Remotely
+
+Test 11: PASS
+Description: Discovery source: https://builtin.com/job/123
+Expected: Built In
+Actual: Built In
+
+Test 12: PASS
+Description: Discovery source: https://www.monster.com/job/123
+Expected: Monster
+Actual: Monster
+
+Test 13: PASS
+Description: Discovery source: https://www.careerbuilder.com/job/123
+Expected: CareerBuilder
+Actual: CareerBuilder
+
+Test 14: PASS
+Description: Discovery source: https://www.simplyhired.com/job/123
+Expected: SimplyHired
+Actual: SimplyHired
+
+Test 15: PASS
+Description: Discovery source: https://www.google.com/search?q=jobs
+Expected: Google
+Actual: Google
+
+Test 16: PASS
+Description: Discovery source: https://job-boards.greenhouse.io/company/jobs/123
+Expected: None
+Actual: None
+
+Test 17: PASS
+Description: Discovery source: https://jobs.lever.co/company/123
+Expected: None
+Actual: None
+
+Test 18: PASS
+Description: Discovery source: https://careers.example.com/jobs/123
+Expected: None
+Actual: None
+
+Test 19: PASS
+Description: Discovery source: https://linkedin.com.example.com/jobs
+Expected: None
+Actual: None
+
+Test 20: PASS
+Description: Discovery source: https://fakelinkedin.com/jobs
+Expected: None
+Actual: None
+
+Test 21: PASS
+Description: Discovery source: https://example.com/linkedin.com
+Expected: None
+Actual: None
+
+Test 22: PASS
+Description: Discovery source: https://linkedin.com@example.com/jobs
+Expected: None
+Actual: None
+
+Test 23: PASS
+Description: Discovery source: linkedin.com
+Expected: None
+Actual: None
+
+Test 24: PASS
+Description: Discovery source: javascript:linkedin.com
+Expected: None
+Actual: None
+
+Test 25: PASS
+Description: Discovery source: 
+Expected: None
+Actual: None
+
+Test 26: PASS
+Description: Discovery source: None
+Expected: None
+Actual: None
+
+Test 27: PASS
+Description: Application platform: https://job-boards.greenhouse.io/company/jobs/123
+Expected: Greenhouse
+Actual: Greenhouse
+
+Test 28: PASS
+Description: Application platform: https://boards.greenhouse.io/company/jobs/123
+Expected: Greenhouse
+Actual: Greenhouse
+
+Test 29: PASS
+Description: Application platform: https://jobs.lever.co/company/123
+Expected: Lever
+Actual: Lever
+
+Test 30: PASS
+Description: Application platform: https://jobs.ashbyhq.com/company/123
+Expected: Ashby
+Actual: Ashby
+
+Test 31: PASS
+Description: Application platform: https://company.myworkdayjobs.com/jobs/123
+Expected: Workday
+Actual: Workday
+
+Test 32: PASS
+Description: Application platform: https://careers.icims.com/jobs/123
+Expected: iCIMS
+Actual: iCIMS
+
+Test 33: PASS
+Description: Application platform: https://jobs.smartrecruiters.com/company/123
+Expected: SmartRecruiters
+Actual: SmartRecruiters
+
+Test 34: PASS
+Description: Application platform: https://jobs.jobvite.com/company/123
+Expected: Jobvite
+Actual: Jobvite
+
+Test 35: PASS
+Description: Application platform: https://company.bamboohr.com/careers/123
+Expected: BambooHR
+Actual: BambooHR
+
+Test 36: PASS
+Description: Application platform: https://company.taleo.net/jobs/123
+Expected: Taleo
+Actual: Taleo
+
+Test 37: PASS
+Description: Application platform: https://apply.workable.com/company/123
+Expected: Workable
+Actual: Workable
+
+Test 38: PASS
+Description: Application platform: https://linkedin.com/jobs/123
+Expected: None
+Actual: None
+
+Test 39: PASS
+Description: Application platform: https://greenhouse.io.example.com/jobs
+Expected: None
+Actual: None
+
+Test 40: PASS
+Description: Application platform: https://careers.example.com/jobs
+Expected: None
+Actual: None
+
+Test 41: PASS
+Description: Application platform: None
+Expected: None
+Actual: None
+
+Test 42: PASS
+Description: LinkedIn discovery preserved
+Expected: LinkedIn
+Actual: LinkedIn
+
+Test 43: PASS
+Description: Lever platform detected
+Expected: Lever
+Actual: Lever
+
+Test 44: PASS
+Description: Discovery method
+Expected: discovery_url
+Actual: discovery_url
+
+Test 45: PASS
+Description: Job title preserved
+Expected: Power BI Developer
+Actual: Power BI Developer
+
+Test 46: PASS
+Description: Company name preserved
+Expected: Example Company
+Actual: Example Company
+
+Test 47: PASS
+Description: Discovery timestamp created
+Expected: True
+Actual: True
+
+Test 48: PASS
+Description: Known discovery source
+Expected: True
+Actual: True
+
+Test 49: PASS
+Description: Redirect preserves discovery source
+Expected: LinkedIn
+Actual: LinkedIn
+
+Test 50: PASS
+Description: Redirect updates application platform
+Expected: Greenhouse
+Actual: Greenhouse
+
+Test 51: PASS
+Description: Original context remains unchanged
+Expected: Lever
+Actual: Lever
+
+Test 52: PASS
+Description: Explicit discovery source
+Expected: Employee Referral
+Actual: Employee Referral
+
+Test 53: PASS
+Description: Explicit discovery method
+Expected: explicit
+Actual: explicit
+
+Test 54: PASS
+Description: Unknown source remains unknown
+Expected: None
+Actual: None
+
+Test 55: PASS
+Description: Unknown discovery method
+Expected: unknown
+Actual: unknown
+
+Test 56: PASS
+Description: Unknown source validation
+Expected: False
+Actual: False
+
+Test 57: PASS
+Description: Missing context
+Expected: None
+Actual: None
+
+Test 58: PASS
+Description: Empty context
+Expected: False
+Actual: False
+
+Test 59: PASS
+Description: Whitespace source
+Expected: False
+Actual: False
+
+Test 60: PASS
+Description: Hostname extraction
+Expected: www.linkedin.com
+Actual: www.linkedin.com
+
+Test 61: PASS
+Description: Malformed URL
+Expected: None
+Actual: None
+
+=================================================================
+JOB CONTEXT TEST SUMMARY
+=================================================================
+Tests performed: 61
+Tests passed:    61
+Tests failed:    0
+=================================================================

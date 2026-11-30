@@ -1,0 +1,739 @@
+=================================================================
+TRAVEL SCREENING INTEGRATION TEST
+=================================================================
+
+Test 1: PASS
+Question: Are you willing to travel?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 2: PASS
+Question: Would you be willing to travel?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 3: PASS
+Question: Are you comfortable with travel?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 4: PASS
+Question: Are you willing to travel up to 10%?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 5: PASS
+Question: Are you willing to travel up to 25%?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 6: PASS
+Question: Are you willing to travel up to 50%?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 7: PASS
+Question: Are you willing to travel 25.01%?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 8: PASS
+Question: Are you willing to travel 50% of the time?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 9: PASS
+Question: Are you willing to travel 10-15%?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 10: PASS
+Question: Are you willing to travel 20-30%?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 11: PASS
+Question: Are you comfortable with 25% travel?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 12: PASS
+Question: Are you comfortable with 30% travel?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 13: PASS
+Question: Are you willing to travel domestically?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 14: PASS
+Question: Are you willing to travel overnight?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 15: PASS
+Question: Are you comfortable with overnight domestic travel?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 16: PASS
+Question: Are you willing to travel domestically up to 25%?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 17: PASS
+Question: Are you willing to travel domestically up to 50%?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 18: PASS
+Question: Are you willing to travel within the United States?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 19: PASS
+Question: Are you willing to travel internationally?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 20: PASS
+Question: Are you willing to travel overseas?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 21: PASS
+Question: Are you willing to travel abroad?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 22: PASS
+Question: Are you comfortable with international travel?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 23: PASS
+Question: Are you comfortable with domestic and international travel?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 24: PASS
+Question: Are you willing to travel outside the United States?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 25: PASS
+Question: Are you willing to travel internationally up to 10%?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 26: PASS
+Question: Are you willing to travel occasionally?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 27: PASS
+Question: Are you comfortable with occasional travel?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 28: PASS
+Question: Are you comfortable with occasional international travel?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 29: PASS
+Question: This position requires 10-15% travel. Are you comfortable with this requirement?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 30: PASS
+Question: This position requires 50% travel. Are you willing to travel?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 31: PASS
+Question: This role requires 20% overnight domestic travel. Are you comfortable with this travel requirement?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 32: PASS
+Question: This role requires international travel. Are you willing to meet this requirement?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 33: PASS
+Question: This position requires occasional travel. Are you willing to travel?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 34: PASS
+Question: This job requires up to 25% travel. Are you comfortable with this level of travel?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 35: PASS
+Question: The role requires up to 75% travel. Are you willing to meet this travel requirement?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 36: PASS
+Question: Are you willing to travel up to 25%? *
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 37: PASS
+Question: Are you willing to travel internationally?*
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 38: PASS
+Question: How much are you willing to travel?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 39: PASS
+Question: What percentage of travel would you accept?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 40: PASS
+Question: How often have you traveled for work?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 41: PASS
+Question: Do you have experience coordinating international travel?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 42: PASS
+Question: Do you have experience booking domestic travel?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 43: PASS
+Question: Do you agree to the travel policy?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 44: PASS
+Question: Do you accept this travel contract?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 45: PASS
+Question: Are you not willing to travel?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 46: PASS
+Question: Are you willing to travel and relocate?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 47: PASS
+Question: Are you willing to travel 10% and work weekends?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 48: PASS
+Question: Are you willing to travel if necessary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 49: PASS
+Question: Are you willing to travel depending on business needs?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 50: PASS
+Question: Are you willing to travel using your personal vehicle?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 51: PASS
+Question: Are you willing to travel internationally or domestically?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 52: PASS
+Question: Are you willing to travel twice per month?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 53: PASS
+Question: Are you willing to travel every week?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 54: PASS
+Question: Are you comfortable with frequent travel?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 55: PASS
+Question: Are you comfortable with extensive travel?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 56: PASS
+Question: Are you willing to travel at least 10%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 57: PASS
+Question: Are you willing to travel approximately 25%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 58: PASS
+Question: Are you willing to travel 110%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Invalid travel percentage
+
+Test 59: PASS
+Question: Are you willing to travel -10%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 60: PASS
+Question: Are you willing to travel 25-10%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Invalid travel percentage
+
+Test 61: PASS
+Question: Are you willing to travel 2,5%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 62: PASS
+Question: Are you willing to travel 10.5.5%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 63: PASS
+Question: Are you willing to travel .5%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 64: PASS
+Question: Are you willing to travel 10%%?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 65: PASS
+Question: This position requires 10% travel. Do you agree to the travel policy?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 66: PASS
+Question: This position requires 10% travel. Are you willing to relocate?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 67: PASS
+Question: This position requires 10% travel and relocation. Are you comfortable with this requirement?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 68: PASS
+Question: This position requires 10% travel. Are you willing to travel? Can you work weekends?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 69: PASS
+Question: This position requires 10% travel and additional unpaid duties. Are you comfortable with this requirement?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 70: PASS
+Question: This position requires 25% travel.
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 71: PASS
+Question: Are you comfortable with this requirement?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 72: PASS
+Question: Do you have Power BI experience?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: applicant_knowledge
+Actual source: applicant_knowledge
+Reason: Stored skill experience
+
+Test 73: PASS
+Question: Annual salary is $75,000.
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 74: PASS
+Question: 
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: empty_question
+
+Test 75: PASS
+Question: Are you willing to travel 50%?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 76: PASS
+Question: Are you willing to travel internationally?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 77: PASS
+Question: Are you willing to travel and relocate?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 78: PASS
+Question: Are you willing to travel every week?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 79: PASS
+Question: This position requires 75% travel. Are you willing to travel?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 80: PASS
+Question: Are you willing to travel internationally?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: International travel not accepted
+
+Test 81: PASS
+Question: Are you willing to travel 100%?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 82: PASS
+Question: Are you willing to travel and relocate?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Unsupported travel question structure
+
+Test 83: PASS
+Question: Are you willing to travel?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Travel review: Travel preferences missing
+
+Test 84: PASS
+Question: Are you willing to travel 10%?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel requirement meets configured preferences
+
+Test 85: PASS
+Question: Are you willing to travel 15%?
+Expected answer: No
+Actual answer: No
+Expected source: travel_preferences
+Actual source: travel_preferences
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 86: PASS
+Question: Are you willing to relocate?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: applicant_profile
+Actual source: applicant_profile
+Reason: Configured profile answer
+
+Test 87: PASS
+Question: What is your desired annual salary?
+Expected answer: 65000
+Actual answer: 65000
+Expected source: applicant_profile
+Actual source: applicant_profile
+Reason: Configured profile answer
+
+Test 88: PASS
+Question: Do you have experience with Power BI?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: applicant_knowledge
+Actual source: applicant_knowledge
+Reason: Stored skill experience
+
+Test 89: PASS
+Question: What is your highest degree?
+Expected answer: Bachelor's Degree
+Actual answer: Bachelor's Degree
+Expected source: applicant_knowledge
+Actual source: applicant_knowledge
+Reason: Stored education information
+
+Test 90: PASS
+Question: What is your time zone?
+Expected answer: Eastern Time
+Actual answer: Eastern Time
+Expected source: applicant_profile
+Actual source: applicant_profile
+Reason: Configured profile answer
+
+Test 91: PASS
+Question: The annual salary is $75,000. Are you comfortable with this salary?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range meets minimum salary
+
+=================================================================
+TRAVEL INTEGRATION TEST SUMMARY
+=================================================================
+Tests performed: 91
+Tests passed:    91
+Tests failed:    0
+=================================================================

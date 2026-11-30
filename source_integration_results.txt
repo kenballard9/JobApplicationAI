@@ -1,0 +1,492 @@
+=================================================================
+SOURCE SCREENING INTEGRATION TEST
+=================================================================
+
+PASS: Source retrieval: How did you hear about this position?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you hear about this job?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you hear about this opportunity?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you hear about this role?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you hear about this opening?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Where did you find this job?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Where did you find this position?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Where did you find this job posting?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Where did you find this opportunity?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Where did you see this job posting?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Where did you discover this job?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you learn about this position?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you learn about this opportunity?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you learn about this job?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you learn about this role?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you find this position?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you find this job?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you find this opportunity?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: What is your application source?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Please specify your application source.
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Please select your application source.
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Application Source
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Job Discovery Source
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Job Posting Source
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Source of Application
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you find this job posting?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Which job board did you use?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Which job board did you find this job on?
+Expected: ('Indeed', 'job_context')
+Actual:   ('Indeed', 'job_context')
+
+PASS: Source retrieval: Which job board did you find this position on?
+Expected: ('Dice', 'job_context')
+Actual:   ('Dice', 'job_context')
+
+PASS: Source retrieval: Which job board referred you to this opportunity?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Which job board did you use to find this position?
+Expected: ('Indeed', 'job_context')
+Actual:   ('Indeed', 'job_context')
+
+PASS: Source retrieval: What job board did you use?
+Expected: ('Dice', 'job_context')
+Actual:   ('Dice', 'job_context')
+
+PASS: Source retrieval: Which job board?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position?
+Expected: ('Indeed', 'job_context')
+Actual:   ('Indeed', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position?
+Expected: ('Dice', 'job_context')
+Actual:   ('Dice', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position?
+Expected: ('Employee Referral', 'job_context')
+Actual:   ('Employee Referral', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position?
+Expected: ('Company Website', 'job_context')
+Actual:   ('Company Website', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position?
+Expected: ('Google', 'job_context')
+Actual:   ('Google', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: HOW DID YOU HEAR ABOUT THIS POSITION?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position? *
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position?*
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval:   How did you hear about this position?  
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: How did you hear about this position?
+*
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: Source retrieval: Please tell us how did you hear about this position?
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: No incorrect source answer: Please indicate your application source
+Expected: False
+Actual:   False
+
+PASS: Source retrieval: Application Source:
+Expected: ('LinkedIn', 'job_context')
+Actual:   ('LinkedIn', 'job_context')
+
+PASS: No incorrect source answer: How did you hear about this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Which job board did you use?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Which job board did you use?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Which job board did you use?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about our company?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about us?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Where did you first learn about our organization?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Who referred you to this position?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: What is the name of your referrer?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Were you referred by an employee?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: If referred, please provide the employee name.
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: If other, please specify.
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position and why are you interested?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: How did you hear about this position? Who referred you?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: What is your LinkedIn profile URL?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Do you have experience with LinkedIn?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: What is your source of income?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: What is your preferred source of communication?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Are you willing to travel?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Do you have experience with Power BI?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: What is your desired annual salary?
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: Source
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: 
+Expected: False
+Actual:   False
+
+PASS: No incorrect source answer: None
+Expected: False
+Actual:   False
+
+PASS: Option matching: ['LinkedIn', 'Indeed', 'Other']
+Expected: ('LinkedIn', 'exact')
+Actual:   ('LinkedIn', 'exact')
+
+PASS: Option matching: ['Indeed', 'LinkedIn']
+Expected: ('Indeed', 'exact')
+Actual:   ('Indeed', 'exact')
+
+PASS: Option matching: ['LinkedIn Jobs', 'Indeed']
+Expected: ('LinkedIn Jobs', 'alias')
+Actual:   ('LinkedIn Jobs', 'alias')
+
+PASS: Option matching: ['Indeed.com']
+Expected: ('Indeed.com', 'alias')
+Actual:   ('Indeed.com', 'alias')
+
+PASS: Option matching: ['Company Careers Page']
+Expected: ('Company Careers Page', 'alias')
+Actual:   ('Company Careers Page', 'alias')
+
+PASS: Option matching: ['Referred by an Employee']
+Expected: ('Referred by an Employee', 'alias')
+Actual:   ('Referred by an Employee', 'alias')
+
+PASS: Option matching: ['Google Search']
+Expected: ('Google Search', 'alias')
+Actual:   ('Google Search', 'alias')
+
+PASS: Option matching: ['Job Board', 'Other']
+Expected: ('Job Board', 'category')
+Actual:   ('Job Board', 'category')
+
+PASS: Option matching: ['Online Job Board']
+Expected: ('Online Job Board', 'category')
+Actual:   ('Online Job Board', 'category')
+
+PASS: Option matching: ['Search Engine']
+Expected: ('Search Engine', 'category')
+Actual:   ('Search Engine', 'category')
+
+PASS: Option matching: ['LinkedIn', 'Job Board']
+Expected: ('LinkedIn', 'exact')
+Actual:   ('LinkedIn', 'exact')
+
+PASS: Option matching: ['LinkedIn Jobs', 'Job Board']
+Expected: ('LinkedIn Jobs', 'alias')
+Actual:   ('LinkedIn Jobs', 'alias')
+
+PASS: Option matching: ['Job Board']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['Online Job Board']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['Job Board', 'LinkedIn Jobs', 'LinkedIn']
+Expected: ('LinkedIn', 'exact')
+Actual:   ('LinkedIn', 'exact')
+
+PASS: Option matching: ['Job Board', 'LinkedIn Jobs']
+Expected: ('LinkedIn Jobs', 'alias')
+Actual:   ('LinkedIn Jobs', 'alias')
+
+PASS: Option matching: ['LinkedIn', 'LinkedIn']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['LinkedIn Jobs', 'LinkedIn.com']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['Job Board', 'Online Job Board']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['Employee Referral']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['LinkedIn Recruiter contacted me']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['Job Board']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['Other']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['LinkedIn', 'Other']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['LinkedIn']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['LinkedIn']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['LinkedIn', 'Greenhouse']
+Expected: ('LinkedIn', 'exact')
+Actual:   ('LinkedIn', 'exact')
+
+PASS: Option matching: ['LinkedIn']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['Employee Referral']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Option matching: ['LinkedIn']
+Expected: (None, None)
+Actual:   (None, None)
+
+PASS: Actual source overrides profile answer
+Expected: LinkedIn
+Actual:   LinkedIn
+
+PASS: Missing context does not use stale profile answer
+Expected: None
+Actual:   None
+
+PASS: Specific job board overrides profile answer
+Expected: LinkedIn
+Actual:   LinkedIn
+
+PASS: Unsupported referral question remains unanswered
+Expected: None
+Actual:   None
+
+PASS: First job uses LinkedIn
+Expected: LinkedIn
+Actual:   LinkedIn
+
+PASS: Second job uses Indeed
+Expected: Indeed
+Actual:   Indeed
+
+PASS: Third job has no discovery source
+Expected: None
+Actual:   None
+
+PASS: Original job context preserved
+Expected: {'job_title': None, 'company_name': None, 'discovery_url': 'https://linkedin.com/jobs/123', 'discovery_source': 'LinkedIn', 'discovery_source_method': 'discovery_url', 'application_url': 'https://jobs.lever.co/company/123', 'application_platform': 'Lever', 'discovered_at': '2026-11-30T21:35:36.079837+00:00'}
+Actual:   {'job_title': None, 'company_name': None, 'discovery_url': 'https://linkedin.com/jobs/123', 'discovery_source': 'LinkedIn', 'discovery_source_method': 'discovery_url', 'application_url': 'https://jobs.lever.co/company/123', 'application_platform': 'Lever', 'discovered_at': '2026-11-30T21:35:36.079837+00:00'}
+
+PASS: Existing salary retrieval
+Expected: 65000
+Actual:   65000
+
+PASS: Existing relocation retrieval
+Expected: Yes
+Actual:   Yes
+
+PASS: Existing time zone retrieval
+Expected: Eastern Time
+Actual:   Eastern Time
+
+PASS: Existing option matching
+Expected: ('Yes', 'standard')
+Actual:   ('Yes', 'standard')
+
+=================================================================
+SOURCE INTEGRATION TEST SUMMARY
+=================================================================
+Tests performed: 120
+Tests passed:    120
+Tests failed:    0
+=================================================================

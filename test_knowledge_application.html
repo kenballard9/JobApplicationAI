@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Knowledge-Based Application Test</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            margin: 40px;
+        }
+
+        form {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+        }
+
+        label, legend {
+            font-weight: bold;
+        }
+
+        .question {
+            margin-bottom: 24px;
+        }
+
+        select,
+        input[type="text"],
+        input[type="number"] {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            box-sizing: border-box;
+        }
+
+        fieldset {
+            margin-bottom: 24px;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<form>
+
+    <h1>Knowledge-Based Application Test</h1>
+
+    <div class="question">
+        <label for="q1">
+            Are you willing to relocate?
+        </label>
+        <select id="q1">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label for="q2">
+            What is your desired annual salary?
+        </label>
+        <input type="number" id="q2">
+    </div>
+
+    <div class="question">
+        <label for="q3">
+            Do you have experience with Power BI?
+        </label>
+        <select id="q3">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <fieldset>
+        <legend>Have you worked with SQL?</legend>
+
+        <label>
+            <input type="radio"
+                   name="q4"
+                   id="q4_yes"
+                   value="yes">
+            Yes
+        </label>
+
+        <label>
+            <input type="radio"
+                   name="q4"
+                   id="q4_no"
+                   value="no">
+            No
+        </label>
+    </fieldset>
+
+    <div class="question">
+        <label for="q5">
+            How many years of help desk experience do you have?
+        </label>
+        <input type="number" id="q5">
+    </div>
+
+    <div class="question">
+        <label for="q6">
+            Do you have at least 3 years of technical support experience?
+        </label>
+        <select id="q6">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label for="q7">
+            Do you have at least 10 years of technical support experience?
+        </label>
+        <select id="q7">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label for="q8">
+            What is your highest degree?
+        </label>
+        <select id="q8">
+            <option value="">Select</option>
+            <option>High School</option>
+            <option>Associate Degree</option>
+            <option>Bachelor's Degree</option>
+            <option>Master's Degree</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label for="q9">
+            What is your field of study?
+        </label>
+        <input type="text" id="q9">
+    </div>
+
+    <div class="question">
+        <label for="q10">
+            How many years of Python experience do you have?
+        </label>
+        <input type="number" id="q10">
+    </div>
+
+    <div class="question">
+        <label for="q11">
+            Do you have experience with Power BI and SQL?
+        </label>
+        <select id="q11">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label for="q12">
+            Do you have an active PL-300 certification?
+        </label>
+        <select id="q12">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label>
+            <input type="checkbox" id="q13">
+            Do you agree to the privacy policy?
+        </label>
+    </div>
+
+    <div class="question">
+        <label for="q14">
+            Do you have Kubernetes experience?
+        </label>
+        <select id="q14">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label for="q15">
+            Have you used Python?
+        </label>
+        <select id="q15">
+            <option value="">Select</option>
+            <option>Expert</option>
+            <option>Advanced</option>
+            <option>Intermediate</option>
+        </select>
+    </div>
+
+    <div class="question">
+        <label for="q16">
+            Have you used Python?
+        </label>
+        <select id="q16">
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+    </div>
+
+</form>
+
+</body>
+</html>

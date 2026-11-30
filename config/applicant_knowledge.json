@@ -1,0 +1,242 @@
+{
+    "professional_summary": {
+        "primary_profession": "Business Intelligence Engineer",
+        "years_of_business_intelligence_experience": 5,
+        "years_of_technical_support_experience": 4,
+        "degree": "Bachelor's Degree",
+        "field_of_study": "Computer Information Systems",
+        "university": "University of Louisville"
+    },
+    "technical_skills": {
+        "Power BI": {
+            "has_experience": true,
+            "years": null,
+            "skills": [
+                "DAX",
+                "Power Query",
+                "Data modeling",
+                "Star schema",
+                "Dashboard development",
+                "Report development",
+                "Power BI Service",
+                "KPI development",
+                "Data visualization"
+            ]
+        },
+        "Power Apps": {
+            "has_experience": true,
+            "years": null,
+            "skills": [
+                "Canvas applications",
+                "Input validation",
+                "SharePoint integration",
+                "Business process automation",
+                "Application development"
+            ]
+        },
+        "Power Automate": {
+            "has_experience": true,
+            "years": null,
+            "skills": [
+                "Cloud flows",
+                "Desktop flows",
+                "Workflow automation",
+                "CSV processing",
+                "Automated notifications",
+                "Data integration"
+            ]
+        },
+        "SQL": {
+            "has_experience": true,
+            "years": null,
+            "skills": [
+                "T-SQL",
+                "SQL Server",
+                "Joins",
+                "Data extraction",
+                "ETL",
+                "Query development",
+                "Relational databases"
+            ]
+        },
+        "C#": {
+            "has_experience": true,
+            "years": null,
+            "skills": [
+                "Object-oriented programming",
+                "ASP.NET MVC",
+                "ASP.NET Core",
+                "Windows Forms",
+                "Entity Framework Core"
+            ]
+        },
+        "Python": {
+            "has_experience": true,
+            "years": null,
+            "experience_type": "Personal projects and continued learning",
+            "skills": [
+                "Python scripting",
+                "Playwright",
+                "Browser automation",
+                "JSON processing"
+            ]
+        },
+        "Salesforce": {
+            "has_experience": true,
+            "years": null,
+            "skills": [
+                "User administration",
+                "Permission management",
+                "Page layouts",
+                "Reports",
+                "Dashboards",
+                "Basic Flow administration"
+            ]
+        },
+        "Technical Support": {
+            "has_experience": true,
+            "years": 4,
+            "skills": [
+                "Hardware troubleshooting",
+                "Software troubleshooting",
+                "Network troubleshooting",
+                "Remote technical support",
+                "ServiceNow",
+                "VPN troubleshooting",
+                "Incident management",
+                "Root cause analysis"
+            ]
+        },
+        "Additional Technologies": {
+            "has_experience": true,
+            "skills": [
+                "Microsoft Excel",
+                "SharePoint",
+                "Dataverse",
+                "Tableau",
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Git",
+                "GitHub",
+                "REST APIs",
+                "JSON",
+                "Visual Studio",
+                "Visual Studio Code",
+                "Azure DevOps"
+            ]
+        }
+    },
+    "certifications": [
+        {
+            "name": "Microsoft Certified: Power BI Data Analyst Associate",
+            "exam": "PL-300",
+            "issuer": "Microsoft"
+        }
+    ],
+    "employment_history": [
+        {
+            "company": "Humana",
+            "position": "Business Intelligence Engineer",
+            "years": null,
+            "responsibilities": [
+                "Developed Power BI reports and dashboards",
+                "Created Power Apps applications",
+                "Developed Power Automate workflows",
+                "Gathered business requirements",
+                "Developed SQL queries",
+                "Performed quality assurance testing",
+                "Documented business intelligence solutions",
+                "Provided technical training",
+                "Collaborated with business stakeholders and IT teams"
+            ]
+        },
+        {
+            "company": "Yum! Brands",
+            "position": "Technical Support",
+            "years": 4,
+            "responsibilities": [
+                "Provided remote technical support",
+                "Troubleshot hardware and software issues",
+                "Resolved networking and connectivity problems",
+                "Documented incidents in ServiceNow",
+                "Trained new hires and interns",
+                "Supported restaurant technology systems"
+            ]
+        }
+    ],
+    "accomplishments": [
+        {
+            "company": "Humana",
+            "description": "Received three Star Awards and two Showcase Awards."
+        },
+        {
+            "company": "Humana",
+            "description": "Developed a Power Platform solution that replaced a daily hour-long status meeting involving approximately 50 associates."
+        },
+        {
+            "company": "Humana",
+            "description": "Developed a Power Apps solution for AI-assisted receipt data extraction."
+        },
+        {
+            "company": "Humana",
+            "description": "Developed automated temperature threshold notifications."
+        },
+        {
+            "company": "Yum! Brands",
+            "description": "Created or updated more than 10000 ServiceNow incidents and requests."
+        }
+    ],
+    "personal_projects": [
+        {
+            "name": "Job Application AI",
+            "technologies": [
+                "Python",
+                "Playwright",
+                "JSON",
+                "Git"
+            ],
+            "description": "Browser automation application that detects and populates employment application fields and screening questions."
+        },
+        {
+            "name": "Pokedex Web Application",
+            "technologies": [
+                "C#",
+                "ASP.NET MVC",
+                "REST APIs",
+                "JSON"
+            ],
+            "description": "Interactive Pokemon encyclopedia with searching, filtering, statistics and evolution information."
+        },
+        {
+            "name": "Kanban Board",
+            "technologies": [
+                "C#",
+                "ASP.NET MVC",
+                "JavaScript",
+                "CSS"
+            ],
+            "description": "Task management application with status tracking and task organization."
+        },
+        {
+            "name": "Nearby Device Messenger",
+            "technologies": [
+                "JavaScript",
+                "Node.js",
+                "WebSockets",
+                "Leaflet"
+            ],
+            "description": "Location-based messaging application with user accounts and geographic filtering."
+        }
+    ],
+    "employment_preferences": {
+        "preferred_work_arrangement": "Remote",
+        "preferred_employment_type": "Full-time",
+        "desired_annual_salary": 65000,
+        "currency": "USD",
+        "availability": "Immediately",
+        "willing_to_relocate": true,
+        "willing_to_travel": true,
+        "time_zone": "Eastern Time"
+    }
+}

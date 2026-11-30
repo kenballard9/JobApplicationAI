@@ -1,0 +1,46 @@
+============================================================
+RADIO GROUP BROWSER TESTS
+============================================================
+[PASS] Seven named radio groups
+[PASS] Nine logical fields
+[PASS] Authorization initially unanswered
+[PASS] Authorization actionable
+[PASS] Authorization required
+[PASS] Two authorization options
+[PASS] Required unanswered group counted once
+[PASS] Sponsorship already answered
+[PASS] Sponsorship selected No
+[PASS] Disabled selection detected
+[PASS] Disabled group blocked
+[PASS] Hidden selection detected
+[PASS] Hidden group blocked
+[PASS] Duplicate options blocked
+[PASS] Duplicate options require review
+[PASS] Incomplete group blocked
+[PASS] Unnamed radio blocked
+[PASS] Same name in separate forms
+[PASS] Salary field preserved
+[PASS] Salary field actionable
+[PASS] Prefilled sponsorship excluded
+[PASS] Authorization included in queue
+[PASS] Authorization attempt reserved
+[PASS] Browser selection detected
+[PASS] Browser selected Yes
+[PASS] Identity unchanged after selection
+[PASS] Selection changed one logical field
+[PASS] No new field after selection
+[PASS] No removed field after selection
+[PASS] Completed answer preserved
+[PASS] Identity survives changed IDs
+[PASS] Answer survives changed IDs
+[PASS] Cleared answer detected
+[PASS] Cleared answer requires review
+[PASS] Prefilled answer clearing detected
+[PASS] Prefilled answer remains protected
+[PASS] Only one automatic attempt recorded
+
+============================================================
+Tests performed: 37
+Tests passed:    37
+Tests failed:    0
+============================================================

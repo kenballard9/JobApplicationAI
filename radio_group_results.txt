@@ -1,0 +1,57 @@
+============================================================
+RADIO GROUP PROTECTION TESTS
+============================================================
+[PASS] One logical field
+[PASS] One radio group
+[PASS] Two members
+[PASS] Radio group role
+[PASS] Initially unanswered
+[PASS] Group actionable
+[PASS] Group required
+[PASS] Two options
+[PASS] No manual review
+[PASS] Existing answer detected
+[PASS] Selected Yes detected
+[PASS] Selected No detected
+[PASS] Answered count
+[PASS] Answered group not required-unanswered
+[PASS] Unanswered group required once
+[PASS] Identity survives selection
+[PASS] Identity survives reordered options
+[PASS] Identity survives changed element IDs
+[PASS] Options stable after reordering
+[PASS] Different names remain separate
+[PASS] Different forms remain separate
+[PASS] Conflicting labels require review
+[PASS] Conflicting group blocked
+[PASS] Duplicate options require review
+[PASS] Missing option label requires review
+[PASS] Multiple selections require review
+[PASS] Incomplete group requires review
+[PASS] Unnamed radio blocked
+[PASS] Hidden selection preserved
+[PASS] Hidden group blocked
+[PASS] Disabled selection preserved
+[PASS] Disabled option blocks group
+[PASS] Readonly option blocks group
+[PASS] Unanswered group eligible
+[PASS] Answered group preserved
+[PASS] Group attempt reserved
+[PASS] Duplicate attempt prevented
+[PASS] Filled group preserved
+[PASS] Cleared group requires review
+[PASS] Prefilled group excluded from queue
+[PASS] Prefilled group protected after clearing
+[PASS] Selection detected as change
+[PASS] Exactly one changed logical field
+[PASS] No new field after selection
+[PASS] No removed field after selection
+[PASS] Original state unchanged
+[PASS] Non-radio field retained
+[PASS] Non-radio metadata unchanged
+
+============================================================
+Tests performed: 48
+Tests passed:    48
+Tests failed:    0
+============================================================

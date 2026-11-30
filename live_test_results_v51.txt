@@ -1,0 +1,382 @@
+
+============================================================
+JOB APPLICATION AI - COMPLETE AUTOFILL TEST
+============================================================
+
+Enter application URL: 
+============================================================
+STEP 1 - OPENING WEBSITE
+============================================================
+Page title: Job Application for Enterprise Account Manager at Greenhouse
+Page URL: https://job-boards.greenhouse.io/greenhouse/jobs/8354007?gh_jid=8354007
+
+============================================================
+STEP 2 - OPENING APPLICATION FORM
+============================================================
+
+Starting application navigation...
+
+Searching for Apply buttons...
+Found Apply control: Apply
+Apply controls detected: 1
+Clicking: Apply
+Apply button clicked.
+Waiting for application form...
+Application form located.
+Application URL: https://job-boards.greenhouse.io/greenhouse/jobs/8354007?gh_jid=8354007
+Application fields detected: 48
+
+============================================================
+STEP 3 - VERIFYING APPLICATION FIELDS
+============================================================
+Verified application fields: 48
+
+============================================================
+STEP 4 - FILLING PRIMARY FIELDS
+============================================================
+FILLED: First Name*
+FILLED: Last Name*
+FILLED: Preferred First Name
+FILLED: Email*
+DROPDOWN DETECTED: country
+
+COUNTRY OPTIONS DETECTED:
+  Option: 'United States +1'
+DROPDOWN OPTION CLICKED: United States +1
+FILLED: Country*
+SKIPPED: 
+FILLED: Phone*
+DROPDOWN DETECTED: city
+DROPDOWN OPTION CLICKED: Louisville, Kentucky, United States
+FILLED: Location (City)*
+SKIPPED: 
+FILLED: Attach
+SKIPPED: Attach
+SKIPPED: In 2-3 sentences, what excites you about this position at Greenhouse, and how does it align with your long-term career goals?*
+
+SOCIAL PROFILE VERIFICATION
+Profile key: linkedin
+Original label: LinkedIn Profile
+Current label: linkedin profile
+Original ID: question_70465533
+Current ID: question_70465533
+FILLED: LinkedIn Profile
+SKIPPED: Due to current team needs, we are only considering candidates based in the USA. Please confirm you're based in the USA. *
+SKIPPED: 
+SKIPPED: What is the Time Zone you most commonly operate in?*
+SKIPPED: 
+SKIPPED: Travel to customer and prospect sites, industry events, and Greenhouse offices is an essential function of this role. Travel is expected to be approximately 10-15% of working time and may include overnight stays and domestic travel. Travel frequency and destinations may vary with territory, account needs, and business priorities. Please confirm your understanding of this requirement.*
+SKIPPED: 
+SKIPPED: The national pay range for this role is $116,900.00 - $137,500.00 base pay. We prioritize transparency and want to ensure alignment early in the process. Based on this range, do you feel comfortable moving forward with this opportunity? We’re happy to discuss the full compensation package, including benefits, during the interview process.*
+SKIPPED: 
+SKIPPED: Are you authorized to work in the United States for any employer?*
+SKIPPED: 
+SKIPPED: Will you now or in the future require visa sponsorship?*
+SKIPPED: 
+SKIPPED: Are you subject to any non-compete, non-solicitation, or confidentiality agreements with your current or former employers that would impact your employment at Greenhouse?*
+SKIPPED: 
+SKIPPED: How did you initially hear about this job?*
+SKIPPED: 
+SKIPPED: If you chose Greenhouse Employee, Greenhouse Event, or Other, please specify here:
+SKIPPED: Acknowledge/Confirm
+SKIPPED: Greenhouse Interview Recording Policy (Fraud Detection)*
+SKIPPED: 
+SKIPPED: Greenhouse Interview Recording Policy (Candidate Evaluation and Training)*
+SKIPPED: 
+SKIPPED: I identify my gender as:*
+SKIPPED: 
+SKIPPED: I identify as transgender:*
+SKIPPED: 
+SKIPPED: I identify my sexual orientation as:*
+SKIPPED: 
+SKIPPED: I identify my ethnicity as (mark all that apply):*
+SKIPPED: 
+SKIPPED: Veteran Status:*
+SKIPPED: 
+SKIPPED: I have a physical disability:*
+SKIPPED: 
+SKIPPED: By checking this box, I consent to Greenhouse collecting, storing, and processing my responses to the demographic data surveys above.*
+
+PRIMARY FIELD RESULTS
+Primary fields filled:  9
+Primary fields skipped: 39
+
+============================================================
+STEP 5 - FILLING SCREENING QUESTIONS
+============================================================
+
+============================================================
+SCREENING QUESTION DETECTION - V5
+============================================================
+
+Question: Preferred First Name
+Control: text
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: In 2-3 sentences, what excites you about this position at Greenhouse, and how does it align with your long-term career goals?*
+Control: textarea
+Answer: None
+Source: Manual review
+Reason: compound_question
+Status: MANUAL REVIEW
+
+Question: Due to current team needs, we are only considering candidates based in the USA. Please confirm you're based in the USA. *
+Control: combobox
+Answer: Yes, I'm currently based in the USA.
+Source: applicant_profile
+Reason: Configured profile answer
+Options: ["Yes, I'm currently based in the USA.", 'No, but I am planning on relocating to the USA.', 'No, I am not currently based in nor am I willing to relocate to the USA.']
+Status: SUCCESSFULLY FILLED
+
+Question: What is the Time Zone you most commonly operate in?*
+Control: combobox
+Answer: Eastern Time
+Source: applicant_profile
+Reason: Configured profile answer
+Options: ['Pacific Time', 'Mountain Time', 'Central Time', 'Eastern Time']
+Status: SUCCESSFULLY FILLED
+
+Question: Travel to customer and prospect sites, industry events, and Greenhouse offices is an essential function of this role. Travel is expected to be approximately 10-15% of working time and may include overnight stays and domestic travel. Travel frequency and destinations may vary with territory, account needs, and business priorities. Please confirm your understanding of this requirement.*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: compound_question
+Status: MANUAL REVIEW
+
+Question: The national pay range for this role is $116,900.00 - $137,500.00 base pay. We prioritize transparency and want to ensure alignment early in the process. Based on this range, do you feel comfortable moving forward with this opportunity? We’re happy to discuss the full compensation package, including benefits, during the interview process.*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: compound_question
+Status: MANUAL REVIEW
+
+Question: Are you authorized to work in the United States for any employer?*
+Control: combobox
+Answer: Yes
+Source: applicant_profile
+Reason: Configured profile answer
+Options: ['Yes', 'No', 'I am currently in process of obtaining work authorization']
+Status: SUCCESSFULLY FILLED
+
+Question: Will you now or in the future require visa sponsorship?*
+Control: combobox
+Answer: No
+Source: applicant_profile
+Reason: Configured profile answer
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+Question: Are you subject to any non-compete, non-solicitation, or confidentiality agreements with your current or former employers that would impact your employment at Greenhouse?*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: compound_question
+Status: MANUAL REVIEW
+
+Question: How did you initially hear about this job?*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: If you chose Greenhouse Employee, Greenhouse Event, or Other, please specify here:
+Control: text
+Answer: None
+Source: Manual review
+Reason: compound_question
+Status: MANUAL REVIEW
+
+Question: Guidelines for using AI in our interviewing process *
+Control: checkbox
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: Greenhouse Interview Recording Policy (Fraud Detection)*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: Greenhouse Interview Recording Policy (Candidate Evaluation and Training)*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: compound_question
+Status: MANUAL REVIEW
+
+Question: I identify my gender as:*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Status: MANUAL REVIEW
+
+Question: I identify as transgender:*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: I identify my sexual orientation as:*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+Question: I identify my ethnicity as (mark all that apply):*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Status: MANUAL REVIEW
+
+Question: Veteran Status:*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Status: MANUAL REVIEW
+
+Question: I have a physical disability:*
+Control: combobox
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Status: MANUAL REVIEW
+
+Question: By checking this box, I consent to Greenhouse collecting, storing, and processing my responses to the demographic data surveys above.*
+Control: checkbox
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  21
+Answers found:       4
+Ready to fill:       4
+Successfully filled: 4
+Manual review:       17
+============================================================
+
+============================================================
+STEP 6 - MANUAL REVIEW QUESTIONS
+============================================================
+Question: Preferred First Name
+Control: text
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: In 2-3 sentences, what excites you about this position at Greenhouse, and how does it align with your long-term career goals?*
+Control: textarea
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: Travel to customer and prospect sites, industry events, and Greenhouse offices is an essential function of this role. Travel is expected to be approximately 10-15% of working time and may include overnight stays and domestic travel. Travel frequency and destinations may vary with territory, account needs, and business priorities. Please confirm your understanding of this requirement.*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: The national pay range for this role is $116,900.00 - $137,500.00 base pay. We prioritize transparency and want to ensure alignment early in the process. Based on this range, do you feel comfortable moving forward with this opportunity? We’re happy to discuss the full compensation package, including benefits, during the interview process.*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: Are you subject to any non-compete, non-solicitation, or confidentiality agreements with your current or former employers that would impact your employment at Greenhouse?*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: How did you initially hear about this job?*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: If you chose Greenhouse Employee, Greenhouse Event, or Other, please specify here:
+Control: text
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: Guidelines for using AI in our interviewing process *
+Control: checkbox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: Greenhouse Interview Recording Policy (Fraud Detection)*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: Greenhouse Interview Recording Policy (Candidate Evaluation and Training)*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: I identify my gender as:*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: I identify as transgender:*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: I identify my sexual orientation as:*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: I identify my ethnicity as (mark all that apply):*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: Veteran Status:*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: I have a physical disability:*
+Control: combobox
+Answer: None
+Options: []
+------------------------------------------------------------
+Question: By checking this box, I consent to Greenhouse collecting, storing, and processing my responses to the demographic data surveys above.*
+Control: checkbox
+Answer: None
+Options: []
+------------------------------------------------------------
+
+============================================================
+FINAL APPLICATION SUMMARY
+============================================================
+
+PRIMARY APPLICATION FIELDS
+Fields filled:      9
+Fields skipped:     39
+
+SCREENING QUESTIONS
+Questions detected: 21
+Answers available:  4
+Successfully filled: 4
+Manual review:      17
+
+OVERALL RESULTS
+Total fields filled: 13
+
+Application has NOT been submitted.
+============================================================
+
+Press Enter to close the browser...

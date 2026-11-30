@@ -1,0 +1,187 @@
+=================================================================
+CONDITIONAL HANDLER TEST
+=================================================================
+
+PASS: New actionable field
+Expected: EVALUATE
+Actual:   EVALUATE
+
+PASS: New hidden field
+Expected: SKIP
+Actual:   SKIP
+
+PASS: New disabled field
+Expected: SKIP
+Actual:   SKIP
+
+PASS: New readonly field
+Expected: SKIP
+Actual:   SKIP
+
+PASS: New answered field
+Expected: PRESERVE
+Actual:   PRESERVE
+
+PASS: New required field
+Expected: EVALUATE
+Actual:   EVALUATE
+
+PASS: New hidden answered field
+Expected: SKIP
+Actual:   SKIP
+
+PASS: Hidden field revealed
+Expected: ['EVALUATE']
+Actual:   ['EVALUATE']
+
+PASS: Disabled field enabled
+Expected: ['EVALUATE']
+Actual:   ['EVALUATE']
+
+PASS: Readonly field editable
+Expected: ['EVALUATE']
+Actual:   ['EVALUATE']
+
+PASS: Visible field hidden
+Expected: ['SKIP']
+Actual:   ['SKIP']
+
+PASS: Enabled field disabled
+Expected: ['SKIP']
+Actual:   ['SKIP']
+
+PASS: Editable field readonly
+Expected: ['SKIP']
+Actual:   ['SKIP']
+
+PASS: Unanswered field becomes required
+Expected: ['EVALUATE']
+Actual:   ['EVALUATE']
+
+PASS: Required field becomes optional
+Expected: ['NO_ACTION']
+Actual:   ['NO_ACTION']
+
+PASS: Question label changed
+Expected: ['REEVALUATE']
+Actual:   ['REEVALUATE']
+
+PASS: Dropdown options changed
+Expected: ['REEVALUATE']
+Actual:   ['REEVALUATE']
+
+PASS: Control role changed
+Expected: ['REEVALUATE']
+Actual:   ['REEVALUATE']
+
+PASS: Field answered
+Expected: ['PRESERVE']
+Actual:   ['PRESERVE']
+
+PASS: Existing answer cleared
+Expected: ['REVIEW']
+Actual:   ['REVIEW']
+
+PASS: Answered question wording changed
+Expected: ['REVIEW']
+Actual:   ['REVIEW']
+
+PASS: Answered field options changed
+Expected: ['REVIEW']
+Actual:   ['REVIEW']
+
+PASS: Answered field becomes required
+Expected: ['PRESERVE']
+Actual:   ['PRESERVE']
+
+PASS: Answered hidden field revealed
+Expected: ['PRESERVE']
+Actual:   ['PRESERVE']
+
+PASS: Field remains unavailable
+Expected: ['SKIP']
+Actual:   ['SKIP']
+
+PASS: Hidden question changes
+Expected: ['SKIP']
+Actual:   ['SKIP']
+
+PASS: Hidden required field
+Expected: ['SKIP']
+Actual:   ['SKIP']
+
+PASS: Removed field action
+Expected: REMOVE
+Actual:   REMOVE
+
+PASS: Removed field count
+Expected: 1
+Actual:   1
+
+PASS: Removed field excluded from queue
+Expected: 0
+Actual:   0
+
+PASS: Unchanged form detected
+Expected: False
+Actual:   False
+
+PASS: Unchanged form has no events
+Expected: 0
+Actual:   0
+
+PASS: Unchanged form has no pending work
+Expected: 0
+Actual:   0
+
+PASS: Multiple changes detected
+Expected: True
+Actual:   True
+
+PASS: Total simultaneous events
+Expected: 6
+Actual:   6
+
+PASS: Evaluation queue count
+Expected: 2
+Actual:   2
+
+PASS: Manual review count
+Expected: 1
+Actual:   1
+
+PASS: Preserved answer count
+Expected: 1
+Actual:   1
+
+PASS: Skipped field count
+Expected: 1
+Actual:   1
+
+PASS: Removed field count
+Expected: 1
+Actual:   1
+
+PASS: Correct evaluation queue identities
+Expected: ['a', 'f']
+Actual:   ['a', 'f']
+
+PASS: Correct manual review identity
+Expected: ['c']
+Actual:   ['c']
+
+PASS: Previous state not modified
+Expected: {'fields': [{'key': 'a', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': False, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': False}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'c', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'd', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'e', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}]}
+Actual:   {'fields': [{'key': 'a', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': False, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': False}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'c', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'd', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'e', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}]}
+
+PASS: Current state not modified
+Expected: {'fields': [{'key': 'a', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'c', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Updated question', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'd', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': True, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': False}, {'key': 'f', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}]}
+Actual:   {'fields': [{'key': 'a', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'c', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Updated question', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'd', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': True, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': False}, {'key': 'f', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}]}
+
+=================================================================
+CONDITIONAL HANDLER TEST SUMMARY
+=================================================================
+Tests performed: 44
+Tests passed:    44
+Tests failed:    0
+=================================================================

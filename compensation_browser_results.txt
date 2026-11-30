@@ -1,0 +1,1044 @@
+=================================================================
+COMPENSATION BROWSER AUTOFILL TEST
+=================================================================
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Are you comfortable with this salary?
+Control: select-one
+Answer: Yes
+Source: compensation_preferences
+Reason: Entire range meets minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 1: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary?
+Control: select
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $55k-$80k. Are you comfortable with this salary range?
+Control: radio
+Answer: Yes
+Source: compensation_preferences
+Reason: Range overlaps acceptable minimum
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 2: PASS
+Question: Annual salary is $55k-$80k. Are you comfortable with this salary range?
+Control: radio
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $40k-$60k. Are you comfortable with this salary range?
+Control: select-one
+Answer: No
+Source: compensation_preferences
+Reason: Entire range below minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 3: PASS
+Question: Annual salary is $40k-$60k. Are you comfortable with this salary range?
+Control: select
+Expected value: 'No'
+Actual value: 'No'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $65k. Does this salary meet your expectations?
+Control: radio
+Answer: Yes
+Source: compensation_preferences
+Reason: Entire range meets minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 4: PASS
+Question: Annual salary is $65k. Does this salary meet your expectations?
+Control: radio
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $64,999. Does this salary meet your expectations?
+Control: select-one
+Answer: No
+Source: compensation_preferences
+Reason: Entire range below minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 5: PASS
+Question: Annual salary is $64,999. Does this salary meet your expectations?
+Control: select
+Expected value: 'No'
+Actual value: 'No'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: The anticipated annual base salary for this position is $75,000-$95,000. Are you comfortable moving forward with this compensation range?
+Control: radio
+Answer: Yes
+Source: compensation_preferences
+Reason: Entire range meets minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 6: PASS
+Question: The anticipated annual base salary for this position is $75,000-$95,000. Are you comfortable moving forward with this compensation range?
+Control: radio
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Pay is $35 per hour. Are you comfortable with this pay rate?
+Control: select-one
+Answer: Yes
+Source: compensation_preferences
+Reason: Entire range meets minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 7: PASS
+Question: Pay is $35 per hour. Are you comfortable with this pay rate?
+Control: select
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Pay is $25 per hour. Are you comfortable with this pay rate?
+Control: radio
+Answer: No
+Source: compensation_preferences
+Reason: Entire range below minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 8: PASS
+Question: Pay is $25 per hour. Are you comfortable with this pay rate?
+Control: radio
+Expected value: 'No'
+Actual value: 'No'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Pay is $31.25 per hour. Does this pay rate meet your expectations?
+Control: select-one
+Answer: Yes
+Source: compensation_preferences
+Reason: Entire range meets minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 9: PASS
+Question: Pay is $31.25 per hour. Does this pay rate meet your expectations?
+Control: select
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Pay is $28-$40 per hour. Is this pay rate acceptable to you?
+Control: radio
+Answer: Yes
+Source: compensation_preferences
+Reason: Range overlaps acceptable minimum
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 10: PASS
+Question: Pay is $28-$40 per hour. Is this pay rate acceptable to you?
+Control: radio
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual base salary is $65k plus commission. Are you comfortable with this salary?
+Control: select-one
+Answer: Yes
+Source: compensation_preferences
+Reason: Entire range meets minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 11: PASS
+Question: Annual base salary is $65k plus commission. Are you comfortable with this salary?
+Control: select
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual base salary is $50k plus commission. Are you comfortable with this salary?
+Control: radio
+Answer: No
+Source: compensation_preferences
+Reason: Entire range below minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 12: PASS
+Question: Annual base salary is $50k plus commission. Are you comfortable with this salary?
+Control: radio
+Expected value: 'No'
+Actual value: 'No'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual compensation is $100k OTE. Are you comfortable with this compensation?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 13: PASS
+Question: Annual compensation is $100k OTE. Are you comfortable with this compensation?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual compensation is $80k plus commission. Are you comfortable with this compensation?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 14: PASS
+Question: Annual compensation is $80k plus commission. Are you comfortable with this compensation?
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Are you comfortable with this salary? *
+Control: select-one
+Answer: Yes
+Source: compensation_preferences
+Reason: Entire range meets minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 15: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary? *
+Control: select
+Expected value: 'Yes'
+Actual value: 'Yes'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $50k. Are you comfortable with this salary?*
+Control: radio
+Answer: No
+Source: compensation_preferences
+Reason: Entire range below minimum salary
+Options: ['Yes', 'No']
+Status: SUCCESSFULLY FILLED
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       1
+Successfully filled: 1
+Manual review:       0
+============================================================
+
+Test 16: PASS
+Question: Annual salary is $50k. Are you comfortable with this salary?*
+Control: radio
+Expected value: 'No'
+Actual value: 'No'
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. What is your desired salary?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 17: PASS
+Question: Annual salary is $75k. What is your desired salary?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. What is your current salary?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 18: PASS
+Question: Annual salary is $75k. What is your current salary?
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. What is your salary history?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 19: PASS
+Question: Annual salary is $75k. What is your salary history?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Do you accept this employment offer?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 20: PASS
+Question: Annual salary is $75k. Do you accept this employment offer?
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Do you agree to this contract?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 21: PASS
+Question: Annual salary is $75k. Do you agree to this contract?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Are you willing to relocate?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 22: PASS
+Question: Annual salary is $75k. Are you willing to relocate?
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Do you have experience with Power BI?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 23: PASS
+Question: Annual salary is $75k. Do you have experience with Power BI?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Are you not comfortable with this salary?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Restricted question
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 24: PASS
+Question: Annual salary is $75k. Are you not comfortable with this salary?
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Salary is $75k. Are you comfortable with this salary?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 25: PASS
+Question: Salary is $75k. Are you comfortable with this salary?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is up to $100k. Are you comfortable with this salary?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 26: PASS
+Question: Annual salary is up to $100k. Are you comfortable with this salary?
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is CAD $90k. Are you comfortable with this salary?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 27: PASS
+Question: Annual salary is CAD $90k. Are you comfortable with this salary?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k for overnight shifts. Are you comfortable with this salary?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 28: PASS
+Question: Annual salary is $75k for overnight shifts. Are you comfortable with this salary?
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Are you comfortable with this salary and relocating?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: compound_question
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 29: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary and relocating?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Are you comfortable with this salary? Can you travel 50% of the time?
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 30: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary? Can you travel 50% of the time?
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k,000. Are you comfortable with this salary?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 31: PASS
+Question: Annual salary is $75k,000. Are you comfortable with this salary?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k
+Control: radio
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Options: ['Yes', 'No']
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 32: PASS
+Question: Annual salary is $75k
+Control: radio
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Are you comfortable with this salary?
+Control: select-one
+Answer: None
+Source: Manual review
+Reason: Unsupported question category
+Status: MANUAL REVIEW
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 33: PASS
+Question: Are you comfortable with this salary?
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+Question: Annual salary is $75k. Are you comfortable with this salary?
+Control: select-one
+Answer: Yes
+Source: compensation_preferences
+Reason: Entire range meets minimum salary
+Options: ['Annual', 'Hourly']
+Status: ANSWER FOUND
+Option match requires review
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  1
+Answers found:       1
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       1
+============================================================
+
+Test 34: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary?
+Control: incompatible
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+============================================================
+SCREENING QUESTION DETECTION - V5.3
+============================================================
+
+============================================================
+SCREENING DETECTION SUMMARY
+============================================================
+Questions detected:  0
+Answers found:       0
+Ready to fill:       0
+Successfully filled: 0
+Manual review:       0
+============================================================
+
+Test 35: PASS
+Question: 
+Control: select
+Expected value: ''
+Actual value: ''
+Source correct: True
+Fill status correct: True
+
+=================================================================
+COMPENSATION BROWSER TEST SUMMARY
+=================================================================
+Tests performed: 35
+Tests passed:    35
+Tests failed:    0
+=================================================================

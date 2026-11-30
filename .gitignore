@@ -1,7 +1,25 @@
+# Visual Studio
+.vs/
+*.vsidx
+*.suo
+*.user
+
+# Python
 .venv/
+venv/
 __pycache__/
-config/applicant_profile.json
-resumes/
-logs/
-*.db
+*.pyc
+.pytest_cache/
+
+# Environment variables
 .env
+.env.*
+
+# Build directories
+bin/
+obj/
+build/
+dist/
+
+# Logs
+*.log

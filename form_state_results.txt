@@ -1,0 +1,183 @@
+=================================================================
+FORM STATE DETECTION TEST
+=================================================================
+
+PASS: Total tracked fields
+Expected: 5
+Actual:   5
+
+PASS: Visible fields
+Expected: 4
+Actual:   4
+
+PASS: Actionable fields
+Expected: 2
+Actual:   2
+
+PASS: Initially answered fields
+Expected: 0
+Actual:   0
+
+PASS: Hidden follow-up detected
+Expected: False
+Actual:   False
+
+PASS: Disabled field detected
+Expected: True
+Actual:   True
+
+PASS: Readonly field detected
+Expected: True
+Actual:   True
+
+PASS: Required field detected
+Expected: True
+Actual:   True
+
+PASS: Unanswered actionable fields
+Expected: 2
+Actual:   2
+
+PASS: Required unanswered fields
+Expected: 1
+Actual:   1
+
+PASS: Actionable field helper
+Expected: 2
+Actual:   2
+
+PASS: Native dropdown options
+Expected: 3
+Actual:   3
+
+PASS: Unchanged fingerprint
+Expected: 17b3a9d6b3338529191d0b0d496d40d11109319615accdaf71d5d06aad2268fb
+Actual:   17b3a9d6b3338529191d0b0d496d40d11109319615accdaf71d5d06aad2268fb
+
+PASS: No changes detected
+Expected: False
+Actual:   False
+
+PASS: Conditional change detected
+Expected: True
+Actual:   True
+
+PASS: Follow-up becomes visible
+Expected: True
+Actual:   True
+
+PASS: Follow-up becomes required
+Expected: True
+Actual:   True
+
+PASS: Follow-up becomes actionable
+Expected: True
+Actual:   True
+
+PASS: Sponsorship marked answered
+Expected: True
+Actual:   True
+
+PASS: Two changed fields
+Expected: 2
+Actual:   2
+
+PASS: No new DOM fields created
+Expected: 0
+Actual:   0
+
+PASS: Fingerprint changes
+Expected: True
+Actual:   True
+
+PASS: Follow-up hidden again
+Expected: False
+Actual:   False
+
+PASS: Follow-up no longer required
+Expected: False
+Actual:   False
+
+PASS: Follow-up no longer actionable
+Expected: False
+Actual:   False
+
+PASS: Previously disabled field enabled
+Expected: False
+Actual:   False
+
+PASS: Enabled field actionable
+Expected: True
+Actual:   True
+
+PASS: Readonly status removed
+Expected: False
+Actual:   False
+
+PASS: Previously readonly field actionable
+Expected: True
+Actual:   True
+
+PASS: Salary field marked answered
+Expected: True
+Actual:   True
+
+PASS: Entered salary value not stored
+Expected: False
+Actual:   False
+
+PASS: Cleared field marked unanswered
+Expected: False
+Actual:   False
+
+PASS: New field detected
+Expected: 1
+Actual:   1
+
+PASS: New field identity
+Expected: new_question
+Actual:   new_question
+
+PASS: New field actionable
+Expected: True
+Actual:   True
+
+PASS: Removed field detected
+Expected: 1
+Actual:   1
+
+PASS: Removed field identity
+Expected: new_question
+Actual:   new_question
+
+PASS: Dropdown option change detected
+Expected: True
+Actual:   True
+
+PASS: New dropdown option captured
+Expected: 4
+Actual:   4
+
+PASS: Dropdown changes identified
+Expected: True
+Actual:   True
+
+PASS: Question label change detected
+Expected: True
+Actual:   True
+
+PASS: Field identity preserved after label change
+Expected: cb822cd11faf6ad74ac38a9f4d5a77d88dd3c6336b7022badcf26520ac18d420:1
+Actual:   cb822cd11faf6ad74ac38a9f4d5a77d88dd3c6336b7022badcf26520ac18d420:1
+
+PASS: Final form stabilized
+Expected: False
+Actual:   False
+
+=================================================================
+FORM STATE TEST SUMMARY
+=================================================================
+Tests performed: 43
+Tests passed:    43
+Tests failed:    0
+=================================================================

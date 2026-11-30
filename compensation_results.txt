@@ -1,0 +1,398 @@
+=================================================================
+COMPENSATION HANDLER TEST
+=================================================================
+
+Test 1: PASS
+Question: Annual salary: $75,000-$95,000
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 75000.0
+Annual maximum: 95000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 2: PASS
+Question: Annual salary: $55,000-$80,000
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 55000.0
+Annual maximum: 80000.0
+Answer: Yes
+Reason: Range overlaps acceptable minimum
+
+Test 3: PASS
+Question: Annual salary: $40,000-$60,000
+Expected: REJECT
+Actual: REJECT
+Annual minimum: 40000.0
+Annual maximum: 60000.0
+Answer: No
+Reason: Entire range below minimum salary
+
+Test 4: PASS
+Question: Annual salary: $65,000
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 65000.0
+Annual maximum: 65000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 5: PASS
+Question: Annual salary: $64,999
+Expected: REJECT
+Actual: REJECT
+Annual minimum: 64999.0
+Annual maximum: 64999.0
+Answer: No
+Reason: Entire range below minimum salary
+
+Test 6: PASS
+Question: Annual salary: $70k-$90k
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 70000.0
+Annual maximum: 90000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 7: PASS
+Question: Annual salary: $50k-$60k
+Expected: REJECT
+Actual: REJECT
+Annual minimum: 50000.0
+Annual maximum: 60000.0
+Answer: No
+Reason: Entire range below minimum salary
+
+Test 8: PASS
+Question: Annual salary: $60k-$65k
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 60000.0
+Annual maximum: 65000.0
+Answer: Yes
+Reason: Range overlaps acceptable minimum
+
+Test 9: PASS
+Question: Annual salary: $65k-$80k
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 65000.0
+Annual maximum: 80000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 10: PASS
+Question: Annual salary: $80k to $100k
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 80000.0
+Annual maximum: 100000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 11: PASS
+Question: Annual salary: $75k–$95k
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 75000.0
+Annual maximum: 95000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 12: PASS
+Question: Annual salary: $75k—$95k
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 75000.0
+Annual maximum: 95000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 13: PASS
+Question: Pay is $35 per hour
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 72800.0
+Annual maximum: 72800.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 14: PASS
+Question: Pay is $25 per hour
+Expected: REJECT
+Actual: REJECT
+Annual minimum: 52000.0
+Annual maximum: 52000.0
+Answer: No
+Reason: Entire range below minimum salary
+
+Test 15: PASS
+Question: Pay is $31.25 per hour
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 65000.0
+Annual maximum: 65000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 16: PASS
+Question: Pay is $31.24 per hour
+Expected: REJECT
+Actual: REJECT
+Annual minimum: 64979.2
+Annual maximum: 64979.2
+Answer: No
+Reason: Entire range below minimum salary
+
+Test 17: PASS
+Question: Pay is $28-$40 per hour
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 58240.0
+Annual maximum: 83200.0
+Answer: Yes
+Reason: Range overlaps acceptable minimum
+
+Test 18: PASS
+Question: Pay is $20-$30 per hour
+Expected: REJECT
+Actual: REJECT
+Annual minimum: 41600.0
+Annual maximum: 62400.0
+Answer: No
+Reason: Entire range below minimum salary
+
+Test 19: PASS
+Question: Pay is $35/hr
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 72800.0
+Annual maximum: 72800.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 20: PASS
+Question: Hourly pay: $40
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 83200.0
+Annual maximum: 83200.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 21: PASS
+Question: Annual base salary: $65k plus commission
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 65000.0
+Annual maximum: 65000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 22: PASS
+Question: Annual base salary: $50k plus commission
+Expected: REJECT
+Actual: REJECT
+Annual minimum: 50000.0
+Annual maximum: 50000.0
+Answer: No
+Reason: Entire range below minimum salary
+
+Test 23: PASS
+Question: Annual base salary: $75k plus bonus
+Expected: ACCEPT
+Actual: ACCEPT
+Annual minimum: 75000.0
+Annual maximum: 75000.0
+Answer: Yes
+Reason: Entire range meets minimum salary
+
+Test 24: PASS
+Question: Annual compensation: $100k OTE
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Guaranteed base compensation unclear
+
+Test 25: PASS
+Question: Commission-only position
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Guaranteed base compensation unclear
+
+Test 26: PASS
+Question: Annual total compensation: $100k
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Guaranteed base compensation unclear
+
+Test 27: PASS
+Question: Annual compensation: $80k plus commission
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Base salary not confirmed
+
+Test 28: PASS
+Question: Competitive salary
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: No supported compensation amount found
+
+Test 29: PASS
+Question: Salary: $80,000
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Payment frequency not confirmed
+
+Test 30: PASS
+Question: Annual salary: CAD $90,000
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Unsupported currency
+
+Test 31: PASS
+Question: Annual salary: GBP £90,000
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Unsupported currency
+
+Test 32: PASS
+Question: Monthly salary: $6,000
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Unsupported payment frequency
+
+Test 33: PASS
+Question: Weekly salary: $1,500
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Unsupported payment frequency
+
+Test 34: PASS
+Question: Annual salary up to $100k
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Compensation amount is qualified
+
+Test 35: PASS
+Question: Annual salary starting at $65k
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Compensation amount is qualified
+
+Test 36: PASS
+Question: Annual salary: $90k-$60k
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Invalid compensation range
+
+Test 37: PASS
+Question: Annual salary: $0
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Invalid compensation range
+
+Test 38: PASS
+Question: Part-time pay: $40 per hour
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Work schedule requires review
+
+Test 39: PASS
+Question: Pay is $40 per hour for 20 hours per week
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Unsupported payment frequency
+
+Test 40: PASS
+Question: Annual base salary: $75k plus $10k bonus
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Unrecognized compensation range
+
+Test 41: PASS
+Question: Do you agree to an annual salary of $75k?
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Employment agreement requires review
+
+Test 42: PASS
+Question: Annual salary: $75k. Accept this offer.
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: Employment agreement requires review
+
+Test 43: PASS
+Question: 
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Annual minimum: None
+Annual maximum: None
+Answer: None
+Reason: No supported compensation amount found
+
+=================================================================
+COMPENSATION TEST SUMMARY
+=================================================================
+Tests performed: 43
+Tests passed:    43
+Tests failed:    0
+=================================================================

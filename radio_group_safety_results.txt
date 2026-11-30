@@ -1,0 +1,39 @@
+============================================================
+RADIO GROUP SAFETY TESTS
+============================================================
+[PASS] Unanswered group not protected
+[PASS] Unanswered group remains actionable
+[PASS] Selected group protected
+[PASS] Selected group not actionable
+[PASS] Selected answer retained
+[PASS] Changed answer remains protected
+[PASS] Changed selection not overwritten
+[PASS] Cleared answer remains protected
+[PASS] Cleared answer cannot be refilled
+[PASS] Initially hidden selection protected
+[PASS] Hidden selection clearing remains blocked
+[PASS] Initially disabled selection protected
+[PASS] Disabled selection clearing remains blocked
+[PASS] Removed group protected
+[PASS] Recreated group blocked
+[PASS] Missing group remembered
+[PASS] Changed question protected
+[PASS] Changed options protected
+[PASS] Reordering alone does not block group
+[PASS] Ambiguous group protected
+[PASS] Previously ambiguous group stays blocked
+[PASS] Protected group excluded from queue
+[PASS] Protected group cannot reserve attempt
+[PASS] Original snapshot unchanged
+[PASS] Protected actionable count recalculated
+[PASS] Protected fingerprint recalculated
+[PASS] New session has independent protection
+[PASS] New session group actionable
+[PASS] Observed group count
+[PASS] Protected group count
+
+============================================================
+Tests performed: 30
+Tests passed:    30
+Tests failed:    0
+============================================================

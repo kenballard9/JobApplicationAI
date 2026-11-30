@@ -1,0 +1,275 @@
+=================================================================
+PROCESSING HISTORY TEST
+=================================================================
+
+PASS: New field
+Expected: PROCESS
+Actual:   PROCESS
+
+PASS: Hidden field
+Expected: SKIP
+Actual:   SKIP
+
+PASS: Disabled field
+Expected: SKIP
+Actual:   SKIP
+
+PASS: Readonly field
+Expected: SKIP
+Actual:   SKIP
+
+PASS: Answered field
+Expected: PRESERVE
+Actual:   PRESERVE
+
+PASS: Missing identity
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Invalid identity
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Required unanswered field
+Expected: PROCESS
+Actual:   PROCESS
+
+PASS: First attempt allowed
+Expected: True
+Actual:   True
+
+PASS: Attempt counter
+Expected: 1
+Actual:   1
+
+PASS: Reserved status
+Expected: IN_PROGRESS
+Actual:   IN_PROGRESS
+
+PASS: Duplicate reservation blocked
+Expected: False
+Actual:   False
+
+PASS: Duplicate does not increase count
+Expected: 1
+Actual:   1
+
+PASS: Second field eligible
+Expected: PROCESS
+Actual:   PROCESS
+
+PASS: Successful outcome recorded
+Expected: FILLED
+Actual:   FILLED
+
+PASS: Filled answer preserved
+Expected: PRESERVE
+Actual:   PRESERVE
+
+PASS: Cleared answer requires review
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Cleared answer cannot be refilled
+Expected: False
+Actual:   False
+
+PASS: Successful fill count
+Expected: 1
+Actual:   1
+
+PASS: FAILED recorded
+Expected: FAILED
+Actual:   FAILED
+
+PASS: FAILED prevents retry
+Expected: False
+Actual:   False
+
+PASS: FAILED counter
+Expected: 1
+Actual:   1
+
+PASS: MANUAL_REVIEW recorded
+Expected: MANUAL_REVIEW
+Actual:   MANUAL_REVIEW
+
+PASS: MANUAL_REVIEW prevents retry
+Expected: False
+Actual:   False
+
+PASS: MANUAL_REVIEW counter
+Expected: 1
+Actual:   1
+
+PASS: NO_ANSWER recorded
+Expected: NO_ANSWER
+Actual:   NO_ANSWER
+
+PASS: NO_ANSWER prevents retry
+Expected: False
+Actual:   False
+
+PASS: NO_ANSWER counter
+Expected: 1
+Actual:   1
+
+PASS: Changed definition: {'question': 'Different question'}
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Changed definition: {'options': ['Yes', 'No']}
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Changed definition: {'role': 'combobox'}
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Changed definition: {'type': 'number'}
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Changed definition: {'option_label': 'Different option'}
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: State-only change: {'required': True}
+Expected: 6ad73e7a6abbdce203abff7c542553bf69847c96b706d4aac878e7e65a5a9efa
+Actual:   6ad73e7a6abbdce203abff7c542553bf69847c96b706d4aac878e7e65a5a9efa
+
+PASS: State-only change: {'visible': False}
+Expected: 6ad73e7a6abbdce203abff7c542553bf69847c96b706d4aac878e7e65a5a9efa
+Actual:   6ad73e7a6abbdce203abff7c542553bf69847c96b706d4aac878e7e65a5a9efa
+
+PASS: State-only change: {'disabled': True}
+Expected: 6ad73e7a6abbdce203abff7c542553bf69847c96b706d4aac878e7e65a5a9efa
+Actual:   6ad73e7a6abbdce203abff7c542553bf69847c96b706d4aac878e7e65a5a9efa
+
+PASS: State-only change: {'answered': True}
+Expected: 6ad73e7a6abbdce203abff7c542553bf69847c96b706d4aac878e7e65a5a9efa
+Actual:   6ad73e7a6abbdce203abff7c542553bf69847c96b706d4aac878e7e65a5a9efa
+
+PASS: Review event blocks processing
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Review reason retained
+Expected: Answer was cleared
+Actual:   Answer was cleared
+
+PASS: Existing answer remembered
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Removed field history retained
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Blocked field count
+Expected: 2
+Actual:   2
+
+PASS: Maximum attempts reached
+Expected: 2
+Actual:   2
+
+PASS: New field blocked by limit
+Expected: LIMIT_REACHED
+Actual:   LIMIT_REACHED
+
+PASS: Limit flag
+Expected: True
+Actual:   True
+
+PASS: Remaining attempts
+Expected: 0
+Actual:   0
+
+PASS: Queue empty at limit
+Expected: []
+Actual:   []
+
+PASS: Limit does not prevent preserving answers
+Expected: PRESERVE
+Actual:   PRESERVE
+
+PASS: Queue contains eligible unique fields
+Expected: ['b', 'e']
+Actual:   ['b', 'e']
+
+PASS: Queue respects remaining budget
+Expected: 2
+Actual:   2
+
+PASS: Queue creation does not reserve attempts
+Expected: 1
+Actual:   1
+
+PASS: Original form state unchanged
+Expected: {'fields': [{'key': 'a', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'c', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'd', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': False, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': False}, {'key': 'e', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'f', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}]}
+Actual:   {'fields': [{'key': 'a', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'c', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'd', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': False, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': False}, {'key': 'e', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'f', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}]}
+
+PASS: Prefilled field remembered
+Expected: REVIEW
+Actual:   REVIEW
+
+PASS: Queue contains independent copies
+Expected: {'fields': [{'key': 'a', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'c', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'd', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': False, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': False}, {'key': 'e', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'f', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}]}
+Actual:   {'fields': [{'key': 'a', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'b', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'c', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': True, 'options': [], 'actionable': True}, {'key': 'd', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': False, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': False}, {'key': 'e', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}, {'key': 'f', 'id': 'field_1', 'name': 'field_1', 'tag': 'input', 'type': 'text', 'role': '', 'question': 'Additional experience', 'option_label': '', 'form_index': 0, 'visible': True, 'disabled': False, 'readonly': False, 'required': False, 'answered': False, 'options': [], 'actionable': True}]}
+
+PASS: Invalid limit rejected: 0
+Expected: True
+Actual:   True
+
+PASS: Invalid limit rejected: -1
+Expected: True
+Actual:   True
+
+PASS: Invalid limit rejected: True
+Expected: True
+Actual:   True
+
+PASS: Invalid limit rejected: 1.5
+Expected: True
+Actual:   True
+
+PASS: Invalid limit rejected: 10
+Expected: True
+Actual:   True
+
+PASS: Unreserved outcome rejected
+Expected: True
+Actual:   True
+
+PASS: Invalid outcome rejected
+Expected: True
+Actual:   True
+
+PASS: Completed outcome cannot be replaced
+Expected: True
+Actual:   True
+
+PASS: New session starts empty
+Expected: 0
+Actual:   0
+
+PASS: Same field allowed in new session
+Expected: PROCESS
+Actual:   PROCESS
+
+PASS: Previous session remains unchanged
+Expected: 1
+Actual:   1
+
+PASS: Returned record cannot modify history
+Expected: FILLED
+Actual:   FILLED
+
+=================================================================
+PROCESSING HISTORY TEST SUMMARY
+=================================================================
+Tests performed: 66
+Tests passed:    66
+Tests failed:    0
+=================================================================

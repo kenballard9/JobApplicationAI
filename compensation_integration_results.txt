@@ -1,0 +1,283 @@
+=================================================================
+COMPENSATION SCREENING INTEGRATION TEST
+=================================================================
+
+Test 1: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range meets minimum salary
+
+Test 2: PASS
+Question: Annual salary is $55k-$80k. Are you comfortable with this salary range?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Range overlaps acceptable minimum
+
+Test 3: PASS
+Question: Annual salary is $40k-$60k. Are you comfortable with this salary range?
+Expected answer: No
+Actual answer: No
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range below minimum salary
+
+Test 4: PASS
+Question: Annual salary is $65k. Does this salary meet your expectations?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range meets minimum salary
+
+Test 5: PASS
+Question: Annual salary is $64,999. Does this salary meet your expectations?
+Expected answer: No
+Actual answer: No
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range below minimum salary
+
+Test 6: PASS
+Question: The anticipated annual base salary for this position is $75,000-$95,000. Are you comfortable moving forward with this compensation range?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range meets minimum salary
+
+Test 7: PASS
+Question: Pay is $35 per hour. Are you comfortable with this pay rate?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range meets minimum salary
+
+Test 8: PASS
+Question: Pay is $25 per hour. Are you comfortable with this pay rate?
+Expected answer: No
+Actual answer: No
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range below minimum salary
+
+Test 9: PASS
+Question: Pay is $31.25 per hour. Does this pay rate meet your expectations?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range meets minimum salary
+
+Test 10: PASS
+Question: Pay is $28-$40 per hour. Is this pay rate acceptable to you?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Range overlaps acceptable minimum
+
+Test 11: PASS
+Question: Annual base salary is $65k plus commission. Are you comfortable with this salary?
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range meets minimum salary
+
+Test 12: PASS
+Question: Annual base salary is $50k plus commission. Are you comfortable with this salary?
+Expected answer: No
+Actual answer: No
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range below minimum salary
+
+Test 13: PASS
+Question: Annual compensation is $100k OTE. Are you comfortable with this compensation?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 14: PASS
+Question: Annual compensation is $80k plus commission. Are you comfortable with this compensation?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 15: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary? *
+Expected answer: Yes
+Actual answer: Yes
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range meets minimum salary
+
+Test 16: PASS
+Question: Annual salary is $50k. Are you comfortable with this salary?*
+Expected answer: No
+Actual answer: No
+Expected source: compensation_preferences
+Actual source: compensation_preferences
+Reason: Entire range below minimum salary
+
+Test 17: PASS
+Question: Annual salary is $75k. What is your desired salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 18: PASS
+Question: Annual salary is $75k. What is your current salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 19: PASS
+Question: Annual salary is $75k. What is your salary history?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 20: PASS
+Question: Annual salary is $75k. Do you accept this employment offer?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 21: PASS
+Question: Annual salary is $75k. Do you agree to this contract?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Restricted question
+
+Test 22: PASS
+Question: Annual salary is $75k. Are you willing to relocate?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 23: PASS
+Question: Annual salary is $75k. Do you have experience with Power BI?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 24: PASS
+Question: Annual salary is $75k. Are you not comfortable with this salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Restricted question
+
+Test 25: PASS
+Question: Salary is $75k. Are you comfortable with this salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 26: PASS
+Question: Annual salary is up to $100k. Are you comfortable with this salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 27: PASS
+Question: Annual salary is CAD $90k. Are you comfortable with this salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 28: PASS
+Question: Annual salary is $75k for overnight shifts. Are you comfortable with this salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 29: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary and relocating?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: compound_question
+
+Test 30: PASS
+Question: Annual salary is $75k. Are you comfortable with this salary? Can you travel 50% of the time?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 31: PASS
+Question: Annual salary is $75k,000. Are you comfortable with this salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 32: PASS
+Question: Annual salary is $75k
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 33: PASS
+Question: Are you comfortable with this salary?
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: Unsupported question category
+
+Test 34: PASS
+Question: 
+Expected answer: None
+Actual answer: None
+Expected source: None
+Actual source: None
+Reason: empty_question
+
+=================================================================
+COMPENSATION INTEGRATION TEST SUMMARY
+=================================================================
+Tests performed: 34
+Tests passed:    34
+Tests failed:    0
+=================================================================

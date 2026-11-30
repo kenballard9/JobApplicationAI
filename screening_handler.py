@@ -109,7 +109,7 @@ def format_answer(answer):
     return answer
 
 
-def get_screening_answer(question, profile):
+def get_profile_answer(question, profile):
     answers = profile.get("screening_answers", {})
     normalized = normalize_question(question)
 
@@ -144,6 +144,329 @@ def get_screening_answer(question, profile):
         )
 
     return format_answer(answers.get(field))
+
+
+def is_travel_related(question):
+
+    return bool(
+        re.search(
+            r"\b(?:travel\w*|trips?|overnight|"
+            r"domestic|domestically|international|"
+            r"internationally|overseas|abroad)\b",
+            str(question or ""),
+            re.IGNORECASE
+        )
+    )
+
+
+def is_source_related(question):
+
+    from source_intent import detect_source_intent
+
+    if detect_source_intent(question)["matched"]:
+        return True
+
+    normalized = normalize_question(question)
+
+    return bool(
+        re.search(
+            r"\b(?:hear about|learn about|"
+            r"application source|job discovery source|"
+            r"job posting source|source of application|"
+            r"job board|referred|referrer|referral|"
+            r"find this job|find this position|"
+            r"find this opportunity|discover this job)\b",
+            normalized
+        )
+    ) or normalized == "source"
+
+
+def resolve_screening_answer(
+    question,
+    profile,
+    job_context=None
+):
+
+    if is_source_related(question):
+
+        try:
+
+            from source_intent import resolve_source_question
+
+            from source_option_matcher import (
+                normalize,
+                UNKNOWN_SOURCES
+            )
+
+            result = resolve_source_question(
+                question,
+                job_context
+            )
+
+            answer = result.get("answer")
+
+            if (
+                result.get("requires_manual_review") is False
+                and result.get("source") == "job_context"
+                and isinstance(answer, str)
+                and normalize(answer) not in UNKNOWN_SOURCES
+            ):
+
+                return (
+                    answer,
+                    "job_context",
+                    result["reason"]
+                )
+
+            return (
+                None,
+                None,
+                "Source review: " + (
+                    result.get("reason")
+                    or "Unknown discovery source"
+                )
+            )
+
+        except Exception as error:
+
+            return (
+                None,
+                None,
+                f"Source lookup failed: {type(error).__name__}"
+            )
+
+    return resolve_pre_v55_answer(question, profile)
+
+
+def resolve_pre_v55_answer(question, profile):
+
+    # Travel questions must not fall back to
+    # the original general willingness answer.
+    if is_travel_related(question):
+
+        try:
+
+            from travel_intent import resolve_travel_question
+
+            result = resolve_travel_question(
+                question,
+                profile
+            )
+
+            if (
+                result.get("requires_manual_review") is False
+                and result.get("source") == "travel_preferences"
+                and result.get("answer") in ("Yes", "No")
+            ):
+
+                return (
+                    result["answer"],
+                    result["source"],
+                    result["reason"]
+                )
+
+            return (
+                None,
+                None,
+                "Travel review: " + (
+                    result.get("reason")
+                    or "Unsupported travel requirement"
+                )
+            )
+
+        except Exception as error:
+
+            return (
+                None,
+                None,
+                f"Travel lookup failed: {type(error).__name__}"
+            )
+
+    # Preserve the complete V5.3 answer engine.
+    return resolve_non_travel_answer(
+        question,
+        profile
+    )
+
+
+def resolve_non_travel_answer(question, profile):
+    from compensation_intent import resolve_compensation_question
+
+    # Preserve existing profile, knowledge,
+    # and contextual answer retrieval.
+    answer, source, reason = resolve_existing_answer(
+        question, profile
+    )
+
+    if answer is not None:
+        return answer, source, reason
+
+    # Evaluate compensation compatibility.
+    try:
+        result = resolve_compensation_question(
+            question, profile
+        )
+
+        if (
+            result.get("requires_manual_review") is False
+            and result.get("source") == "compensation_preferences"
+            and result.get("answer") in ("Yes", "No")
+        ):
+            return (
+                result["answer"],
+                result["source"],
+                result["reason"]
+            )
+
+    except Exception as error:
+        return (
+            None,
+            None,
+            f"Compensation lookup failed: {type(error).__name__}"
+        )
+
+    # Preserve specific existing review reasons.
+    # Improve generic reasons for compensation questions.
+    if reason == "Unsupported question category":
+        import re
+
+        if re.search(
+            r"\\b(?:salary|compensation|pay rate|hourly rate|wage)\\b",
+            str(question or ""),
+            re.IGNORECASE
+        ):
+            compensation_reason = result.get("reason")
+
+            if compensation_reason:
+                return (
+                    None,
+                    None,
+                    f"Compensation review: {compensation_reason}"
+                )
+
+    return None, None, reason
+
+
+def resolve_existing_answer(question, profile):
+    from contextual_matcher import match_contextual_question
+
+    # Preserve the existing answer retrieval process.
+    answer, source, reason = resolve_standard_answer(
+        question, profile
+    )
+
+    if answer is not None:
+        return answer, source, reason
+
+    # Try contextual matching as a fallback.
+    contextual = match_contextual_question(question)
+
+    if contextual["requires_manual_review"]:
+        return None, None, reason
+
+    matched = contextual.get("matched_question")
+
+    if not matched:
+        return None, None, reason
+
+    # Retrieve an answer using the validated question.
+    answer, source, reason = resolve_standard_answer(
+        matched, profile
+    )
+
+    if answer is not None:
+        return (
+            answer,
+            source,
+            f"Contextual match: {matched}; {reason}"
+        )
+
+    return None, None, reason
+
+
+def resolve_standard_answer(question, profile):
+    # Restrict legal attestations and sensitive questions even for custom answers.
+    from ambiguity_handler import analyze_ambiguity
+    ambiguity = analyze_ambiguity(question)
+    if "restricted_question" in ambiguity["reasons"]:
+        return None, None, "Restricted question"
+
+    answer = get_profile_answer(question, profile)
+    if answer is not None and str(answer).strip():
+        return answer, "applicant_profile", "Configured profile answer"
+
+    from answer_engine import generate_answer
+    try:
+        result = generate_answer(question)
+        answer = result.get("answer")
+        if (result.get("status") == "ANSWER FOUND"
+                and result.get("requires_manual_review") is False
+                and result.get("source") == "applicant_knowledge"
+                and type(answer) in (str, int, float)
+                and str(answer).strip()):
+            return answer, "applicant_knowledge", result.get("reason")
+        return None, None, result.get("reason") or "Manual review"
+    except Exception as error:
+        return None, None, f"Knowledge lookup failed: {type(error).__name__}"
+
+
+def get_screening_answer(
+    question,
+    profile,
+    job_context=None
+):
+    return resolve_screening_answer(
+        question,
+        profile,
+        job_context=job_context
+    )[0]
+
+
+def resolve_option_match(
+    question,
+    answer,
+    answer_source,
+    options,
+    field=None
+):
+
+    if answer is None:
+        return None, None, "No verified answer"
+
+    if answer_source == "job_context":
+
+        from source_intent import detect_source_intent
+        from source_option_matcher import match_source_option
+
+        intent = detect_source_intent(question)
+
+        if not intent["matched"]:
+            return None, None, "Unsupported source question"
+
+        result = match_source_option(
+            answer,
+            options,
+            allow_category=(
+                intent["intent"] == "job_discovery_source"
+            )
+        )
+
+        return (
+            result["matched_option"],
+            result["match_type"],
+            result["reason"]
+        )
+
+    matches = [
+        option
+        for option in options
+        if answer_matches(option, answer, field)
+    ]
+
+    if len(matches) == 1:
+        return matches[0], "standard", "Unique option match"
+
+    return None, None, "No unique compatible option"
 
 
 def answer_matches(option, answer, field=None):
@@ -484,12 +807,33 @@ def select_screening_option(page, control, answer):
 def detect_screening_questions(
     page,
     profile,
-    auto_fill=False
+    auto_fill=False,
+    job_context=None
 ):
     results = []
     processed_groups = set()
 
     excluded_fields = {
+        "preferred first name",
+        "preferred name",
+        "legal first name",
+        "legal last name",
+        "middle name",
+        "given name",
+        "family name",
+        "surname",
+        "mobile phone",
+        "mobile phone number",
+        "telephone number",
+        "country code",
+        "location",
+        "current city",
+        "linkedin url",
+        "linkedin profile url",
+        "github url",
+        "github profile url",
+        "resume cv",
+        "curriculum vitae",
         "first name",
         "last name",
         "email",
@@ -514,7 +858,7 @@ def detect_screening_questions(
         return results
 
     print("\n" + "=" * 60)
-    print("SCREENING QUESTION DETECTION - V4")
+    print("SCREENING QUESTION DETECTION - V5.5")
     print("=" * 60)
 
     # Process only the main application document.
@@ -566,7 +910,11 @@ def detect_screening_questions(
 
         question = metadata["question"]
         field = identify_screening_question(question)
-        answer = get_screening_answer(question, profile)
+        answer, answer_source, answer_reason = resolve_screening_answer(
+            question,
+            profile,
+            job_context=job_context
+        )
 
         control_type = (
             metadata["role"]
@@ -576,6 +924,8 @@ def detect_screening_questions(
 
         options = []
         matching_option = None
+        option_match_type = None
+        option_match_reason = None
         selection_successful = False
 
         try:
@@ -621,14 +971,21 @@ def detect_screening_questions(
                     for candidate in radio_group
                 ]
 
-                matches = [
-                    candidate for candidate in radio_group
-                    if answer is not None
-                    and answer_matches(
-                        candidate["metadata"]["option_label"],
+                selected_option, option_match_type, option_match_reason = (
+                    resolve_option_match(
+                        question,
                         answer,
+                        answer_source,
+                        options,
                         field
                     )
+                )
+
+                matches = [
+                    candidate for candidate in radio_group
+                    if selected_option is not None
+                    and candidate["metadata"]["option_label"]
+                    == selected_option
                 ]
 
                 if len(matches) == 1 and metadata["name"]:
@@ -642,11 +999,10 @@ def detect_screening_questions(
                         if (
                             normalize_question(current["question"])
                             == normalize_question(question)
-                            and answer_matches(
-                                current["option_label"],
-                                answer,
-                                field
-                            )
+                            and current["connected"]
+                            and not current["disabled"]
+                            and current["option_label"]
+                            == matching_option
                         ):
                             radio.check(timeout=3000)
                             selection_successful = radio.is_checked()
@@ -681,15 +1037,17 @@ def detect_screening_questions(
                         frame, control
                     )
 
-                    matches = [
-                        option for option in options
-                        if answer_matches(
-                            option, answer, field
+                    matching_option, option_match_type, option_match_reason = (
+                        resolve_option_match(
+                            question,
+                            answer,
+                            answer_source,
+                            options,
+                            field
                         )
-                    ]
+                    )
 
-                    if len(matches) == 1:
-                        matching_option = matches[0]
+                    if matching_option is not None:
 
                         if auto_fill:
                             selection_successful = (
@@ -707,8 +1065,18 @@ def detect_screening_questions(
                 ]
                 or metadata["tag"] == "textarea"
             ):
-                if answer is not None:
+                if (
+                    answer is not None
+                    and not (
+                        answer_source == "job_context"
+                        and metadata["type"] == "number"
+                    )
+                ):
                     matching_option = str(answer)
+
+                    if answer_source == "job_context":
+                        option_match_type = "direct_text"
+                        option_match_reason = "Recorded discovery source"
 
                     if auto_fill:
                         control.fill(
@@ -728,9 +1096,13 @@ def detect_screening_questions(
             "question": question,
             "profile_key": field,
             "answer": answer,
+            "answer_source": answer_source,
+            "answer_reason": answer_reason,
             "options": options,
             "control_type": control_type,
             "matching_option": matching_option,
+            "option_match_type": option_match_type,
+            "option_match_reason": option_match_reason,
             "selection_successful": selection_successful
         }
 
@@ -739,9 +1111,17 @@ def detect_screening_questions(
         print(f"\nQuestion: {question}")
         print(f"Control: {control_type}")
         print(f"Answer: {answer}")
+        print(f"Source: {answer_source or 'Manual review'}")
+        print(f"Reason: {answer_reason}")
 
         if options:
             print(f"Options: {options}")
+
+        if option_match_type:
+            print(f"Match type: {option_match_type}")
+
+        if option_match_reason:
+            print(f"Match reason: {option_match_reason}")
 
         if selection_successful:
             print("Status: SUCCESSFULLY FILLED")
@@ -795,11 +1175,16 @@ def detect_screening_questions(
     return results
 
 
-def fill_screening_questions(page, profile):
+def fill_screening_questions(
+    page,
+    profile,
+    job_context=None
+):
     results = detect_screening_questions(
         page,
         profile,
-        auto_fill=True
+        auto_fill=True,
+        job_context=job_context
     )
 
     filled = sum(

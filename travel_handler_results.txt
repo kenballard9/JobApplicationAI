@@ -1,0 +1,990 @@
+=================================================================
+TRAVEL HANDLER TEST
+=================================================================
+
+Test 1: PASS
+Question: 10% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 10.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 2: PASS
+Question: 15% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 15.0
+Maximum travel: 15.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 3: PASS
+Question: 20% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 20.0
+Maximum travel: 20.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 4: PASS
+Question: 25% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 25.0
+Maximum travel: 25.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 5: PASS
+Question: 24.99% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 24.99
+Maximum travel: 24.99
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 6: PASS
+Question: Up to 10% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 0.0
+Maximum travel: 10.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 7: PASS
+Question: Up to 25% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 0.0
+Maximum travel: 25.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 8: PASS
+Question: 10-15% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 15.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 9: PASS
+Question: 10%-15% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 15.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 10: PASS
+Question: 10–15% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 15.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 11: PASS
+Question: 10—15% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 15.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 12: PASS
+Question: 10 to 15% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 15.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 13: PASS
+Question: 20 to 25 percent travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 20.0
+Maximum travel: 25.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 14: PASS
+Question: 0% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 0.0
+Maximum travel: 0.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 15: PASS
+Question: 25.01% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 25.01
+Maximum travel: 25.01
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 16: PASS
+Question: 30% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 30.0
+Maximum travel: 30.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 17: PASS
+Question: 50% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 50.0
+Maximum travel: 50.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 18: PASS
+Question: 75% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 75.0
+Maximum travel: 75.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 19: PASS
+Question: 100% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 100.0
+Maximum travel: 100.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 20: PASS
+Question: Up to 50% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 0.0
+Maximum travel: 50.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 21: PASS
+Question: 20-30% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 20.0
+Maximum travel: 30.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 22: PASS
+Question: 25%-50% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 25.0
+Maximum travel: 50.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 23: PASS
+Question: 10% domestic travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 10.0
+Travel types: ['domestic']
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 24: PASS
+Question: 25% domestic travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 25.0
+Maximum travel: 25.0
+Travel types: ['domestic']
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 25: PASS
+Question: 30% domestic travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 30.0
+Maximum travel: 30.0
+Travel types: ['domestic']
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 26: PASS
+Question: 20% overnight domestic travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 20.0
+Maximum travel: 20.0
+Travel types: ['domestic', 'overnight']
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 27: PASS
+Question: Overnight travel required
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['overnight']
+Frequency: unspecified
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 28: PASS
+Question: Domestic travel required
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['domestic']
+Frequency: unspecified
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 29: PASS
+Question: Travel within the United States
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['domestic']
+Frequency: unspecified
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 30: PASS
+Question: 10% international travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 10.0
+Maximum travel: 10.0
+Travel types: ['international']
+Frequency: percentage
+Answer: No
+Reason: International travel not accepted
+
+Test 31: PASS
+Question: International travel required
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['international']
+Frequency: unspecified
+Answer: No
+Reason: International travel not accepted
+
+Test 32: PASS
+Question: Occasional international travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['international']
+Frequency: occasional
+Answer: No
+Reason: International travel not accepted
+
+Test 33: PASS
+Question: Domestic and international travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['domestic', 'international']
+Frequency: unspecified
+Answer: No
+Reason: International travel not accepted
+
+Test 34: PASS
+Question: Overseas travel required
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['international']
+Frequency: unspecified
+Answer: No
+Reason: International travel not accepted
+
+Test 35: PASS
+Question: Global travel required
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['international']
+Frequency: unspecified
+Answer: No
+Reason: International travel not accepted
+
+Test 36: PASS
+Question: Worldwide travel required
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['international']
+Frequency: unspecified
+Answer: No
+Reason: International travel not accepted
+
+Test 37: PASS
+Question: Travel outside the United States
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['international']
+Frequency: unspecified
+Answer: No
+Reason: International travel not accepted
+
+Test 38: PASS
+Question: Occasional travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: occasional
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 39: PASS
+Question: Occasional domestic travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['domestic']
+Frequency: occasional
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 40: PASS
+Question: Occasional overnight travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: None
+Maximum travel: None
+Travel types: ['overnight']
+Frequency: occasional
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 41: PASS
+Question: Travel required
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: unspecified
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 42: PASS
+Question: Are you willing to travel?
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: unspecified
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 43: PASS
+Question: Frequent travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Unquantified travel frequency
+
+Test 44: PASS
+Question: Extensive travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Unquantified travel frequency
+
+Test 45: PASS
+Question: Regular travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Unquantified travel frequency
+
+Test 46: PASS
+Question: Travel twice per month
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Trip frequency requires review
+
+Test 47: PASS
+Question: Two trips per month
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Trip frequency requires review
+
+Test 48: PASS
+Question: Weekly travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Trip frequency requires review
+
+Test 49: PASS
+Question: Monthly travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Trip frequency requires review
+
+Test 50: PASS
+Question: Travel 3 days per week
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Trip frequency requires review
+
+Test 51: PASS
+Question: Travel every month
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Trip frequency requires review
+
+Test 52: PASS
+Question: At least 10% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Qualified travel percentage
+
+Test 53: PASS
+Question: More than 20% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Qualified travel percentage
+
+Test 54: PASS
+Question: Approximately 25% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Qualified travel percentage
+
+Test 55: PASS
+Question: 10% or more travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Qualified travel percentage
+
+Test 56: PASS
+Question: 10% travel or 20% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Multiple travel percentages
+
+Test 57: PASS
+Question: 110% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Invalid travel percentage
+
+Test 58: PASS
+Question: -10% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Invalid negative travel percentage
+
+Test 59: PASS
+Question: 25-10% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Invalid travel percentage
+
+Test 60: PASS
+Question: 10-110% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Invalid travel percentage
+
+Test 61: PASS
+Question: 2,5% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Malformed numeric requirement
+
+Test 62: PASS
+Question: 10.5.5% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Malformed numeric requirement
+
+Test 63: PASS
+Question: Travel 20
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Unsupported numeric travel requirement
+
+Test 64: PASS
+Question: Travel %
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Unsupported numeric travel requirement
+
+Test 65: PASS
+Question: Do you agree to a 10% travel contract?
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Restricted or conditional requirement
+
+Test 66: PASS
+Question: Travel 10% and relocate
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Additional employment requirement
+
+Test 67: PASS
+Question: Travel 10% and work weekends
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Additional employment requirement
+
+Test 68: PASS
+Question: Travel 10% and maintain a valid passport
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Additional employment requirement
+
+Test 69: PASS
+Question: Travel 10% using your personal vehicle
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Additional employment requirement
+
+Test 70: PASS
+Question: Travel 10% unless otherwise specified
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Restricted or conditional requirement
+
+Test 71: PASS
+Question: No travel is not guaranteed
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Restricted or conditional requirement
+
+Test 72: PASS
+Question: Travel 10% depending on business needs
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Restricted or conditional requirement
+
+Test 73: PASS
+Question: Annual salary is $75,000
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: No travel requirement detected
+
+Test 74: PASS
+Question: Do you have Power BI experience?
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: No travel requirement detected
+
+Test 75: PASS
+Question: 
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: No travel requirement detected
+
+Test 76: PASS
+Question: 10% domestic travel? *
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 10.0
+Travel types: ['domestic']
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 77: PASS
+Question: 50% travel?*
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 50.0
+Maximum travel: 50.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 78: PASS
+Question: 10% domestic travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 10.0
+Maximum travel: 10.0
+Travel types: ['domestic']
+Frequency: percentage
+Answer: No
+Reason: Domestic travel not accepted
+
+Test 79: PASS
+Question: 10% international travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 10.0
+Maximum travel: 10.0
+Travel types: ['international']
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 80: PASS
+Question: 10% overnight travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 10.0
+Maximum travel: 10.0
+Travel types: ['overnight']
+Frequency: percentage
+Answer: No
+Reason: Overnight travel not accepted
+
+Test 81: PASS
+Question: Occasional travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: occasional
+Answer: No
+Reason: Occasional travel not accepted
+
+Test 82: PASS
+Question: Travel required
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: unspecified
+Answer: No
+Reason: Unspecified travel not accepted
+
+Test 83: PASS
+Question: 30% travel
+Expected: ACCEPT
+Actual: ACCEPT
+Minimum travel: 30.0
+Maximum travel: 30.0
+Travel types: []
+Frequency: percentage
+Answer: Yes
+Reason: Travel requirement meets configured preferences
+
+Test 84: PASS
+Question: 10% travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: 10.0
+Maximum travel: 10.0
+Travel types: []
+Frequency: percentage
+Answer: No
+Reason: Travel exceeds maximum acceptable percentage
+
+Test 85: PASS
+Question: Occasional travel
+Expected: REJECT
+Actual: REJECT
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: occasional
+Answer: No
+Reason: Travel is not accepted
+
+Test 86: PASS
+Question: 10% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Invalid travel preferences
+
+Test 87: PASS
+Question: 10% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Invalid travel preferences
+
+Test 88: PASS
+Question: 10% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Invalid travel preferences
+
+Test 89: PASS
+Question: 10% travel
+Expected: MANUAL REVIEW
+Actual: MANUAL REVIEW
+Minimum travel: None
+Maximum travel: None
+Travel types: []
+Frequency: None
+Answer: None
+Reason: Travel preferences missing
+
+=================================================================
+TRAVEL HANDLER TEST SUMMARY
+=================================================================
+Tests performed: 89
+Tests passed:    89
+Tests failed:    0
+=================================================================

@@ -1,0 +1,749 @@
+=================================================================
+SOURCE OPTION MATCHER TEST
+=================================================================
+
+Test 1: PASS
+Discovery source: LinkedIn
+Options: ['Indeed', 'LinkedIn', 'Other']
+Expected option: LinkedIn
+Actual option: LinkedIn
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 2: PASS
+Discovery source: Indeed
+Options: ['LinkedIn', 'Indeed', 'Glassdoor']
+Expected option: Indeed
+Actual option: Indeed
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 3: PASS
+Discovery source: Glassdoor
+Options: ['Glassdoor', 'Monster']
+Expected option: Glassdoor
+Actual option: Glassdoor
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 4: PASS
+Discovery source: Dice
+Options: ['Indeed', 'Dice']
+Expected option: Dice
+Actual option: Dice
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 5: PASS
+Discovery source: Employee Referral
+Options: ['Employee Referral', 'Job Board']
+Expected option: Employee Referral
+Actual option: Employee Referral
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 6: PASS
+Discovery source: Company Website
+Options: ['Company Website', 'LinkedIn']
+Expected option: Company Website
+Actual option: Company Website
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 7: PASS
+Discovery source: Google
+Options: ['Google', 'Indeed']
+Expected option: Google
+Actual option: Google
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 8: PASS
+Discovery source: linkedin
+Options: ['LinkedIn', 'Indeed']
+Expected option: LinkedIn
+Actual option: LinkedIn
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 9: PASS
+Discovery source: LINKEDIN
+Options: ['LinkedIn']
+Expected option: LinkedIn
+Actual option: LinkedIn
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 10: PASS
+Discovery source:  LinkedIn 
+Options: ['LinkedIn']
+Expected option: LinkedIn
+Actual option: LinkedIn
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 11: PASS
+Discovery source: LinkedIn
+Options: ['  LinkedIn  ']
+Expected option:   LinkedIn  
+Actual option:   LinkedIn  
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 12: PASS
+Discovery source: Company Website
+Options: ['Company   Website']
+Expected option: Company   Website
+Actual option: Company   Website
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 13: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn Jobs', 'Indeed']
+Expected option: LinkedIn Jobs
+Actual option: LinkedIn Jobs
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 14: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn.com']
+Expected option: LinkedIn.com
+Actual option: LinkedIn.com
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 15: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn Job Board']
+Expected option: LinkedIn Job Board
+Actual option: LinkedIn Job Board
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 16: PASS
+Discovery source: Indeed
+Options: ['Indeed.com']
+Expected option: Indeed.com
+Actual option: Indeed.com
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 17: PASS
+Discovery source: Indeed
+Options: ['Indeed Jobs']
+Expected option: Indeed Jobs
+Actual option: Indeed Jobs
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 18: PASS
+Discovery source: Glassdoor
+Options: ['Glassdoor.com']
+Expected option: Glassdoor.com
+Actual option: Glassdoor.com
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 19: PASS
+Discovery source: ZipRecruiter
+Options: ['Zip Recruiter']
+Expected option: Zip Recruiter
+Actual option: Zip Recruiter
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 20: PASS
+Discovery source: Dice
+Options: ['Dice.com']
+Expected option: Dice.com
+Actual option: Dice.com
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 21: PASS
+Discovery source: FlexJobs
+Options: ['Flex Jobs']
+Expected option: Flex Jobs
+Actual option: Flex Jobs
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 22: PASS
+Discovery source: Wellfound
+Options: ['Wellfound.com']
+Expected option: Wellfound.com
+Actual option: Wellfound.com
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 23: PASS
+Discovery source: Remote.co
+Options: ['Remote Co']
+Expected option: Remote Co
+Actual option: Remote Co
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 24: PASS
+Discovery source: We Work Remotely
+Options: ['WeWorkRemotely.com']
+Expected option: WeWorkRemotely.com
+Actual option: WeWorkRemotely.com
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 25: PASS
+Discovery source: Built In
+Options: ['BuiltIn.com']
+Expected option: BuiltIn.com
+Actual option: BuiltIn.com
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 26: PASS
+Discovery source: Monster
+Options: ['Monster.com']
+Expected option: Monster.com
+Actual option: Monster.com
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 27: PASS
+Discovery source: CareerBuilder
+Options: ['Career Builder']
+Expected option: Career Builder
+Actual option: Career Builder
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 28: PASS
+Discovery source: SimplyHired
+Options: ['Simply Hired']
+Expected option: Simply Hired
+Actual option: Simply Hired
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 29: PASS
+Discovery source: Google
+Options: ['Google Search']
+Expected option: Google Search
+Actual option: Google Search
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 30: PASS
+Discovery source: Company Website
+Options: ['Company Careers Page']
+Expected option: Company Careers Page
+Actual option: Company Careers Page
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 31: PASS
+Discovery source: Company Website
+Options: ['Corporate Website']
+Expected option: Corporate Website
+Actual option: Corporate Website
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 32: PASS
+Discovery source: Employee Referral
+Options: ['Referred by an Employee']
+Expected option: Referred by an Employee
+Actual option: Referred by an Employee
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 33: PASS
+Discovery source: LinkedIn Jobs
+Options: ['LinkedIn']
+Expected option: LinkedIn
+Actual option: LinkedIn
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 34: PASS
+Discovery source: Indeed.com
+Options: ['Indeed']
+Expected option: Indeed
+Actual option: Indeed
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 35: PASS
+Discovery source: Company Careers Page
+Options: ['Company Website']
+Expected option: Company Website
+Actual option: Company Website
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 36: PASS
+Discovery source: LinkedIn
+Options: ['Job Board', 'Employee Referral']
+Expected option: Job Board
+Actual option: Job Board
+Expected type: category
+Actual type: category
+Reason: Unique compatible source category
+
+Test 37: PASS
+Discovery source: Indeed
+Options: ['Online Job Board', 'Other']
+Expected option: Online Job Board
+Actual option: Online Job Board
+Expected type: category
+Actual type: category
+Reason: Unique compatible source category
+
+Test 38: PASS
+Discovery source: Dice
+Options: ['External Job Board']
+Expected option: External Job Board
+Actual option: External Job Board
+Expected type: category
+Actual type: category
+Reason: Unique compatible source category
+
+Test 39: PASS
+Discovery source: Glassdoor
+Options: ['Job Search Website']
+Expected option: Job Search Website
+Actual option: Job Search Website
+Expected type: category
+Actual type: category
+Reason: Unique compatible source category
+
+Test 40: PASS
+Discovery source: FlexJobs
+Options: ['Job Boards']
+Expected option: Job Boards
+Actual option: Job Boards
+Expected type: category
+Actual type: category
+Reason: Unique compatible source category
+
+Test 41: PASS
+Discovery source: Google
+Options: ['Search Engine', 'Job Board']
+Expected option: Search Engine
+Actual option: Search Engine
+Expected type: category
+Actual type: category
+Reason: Unique compatible source category
+
+Test 42: PASS
+Discovery source: Google
+Options: ['Online Search Engine']
+Expected option: Online Search Engine
+Actual option: Online Search Engine
+Expected type: category
+Actual type: category
+Reason: Unique compatible source category
+
+Test 43: PASS
+Discovery source: LinkedIn
+Options: ['Job Board', 'LinkedIn Jobs', 'LinkedIn']
+Expected option: LinkedIn
+Actual option: LinkedIn
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 44: PASS
+Discovery source: LinkedIn
+Options: ['Job Board', 'LinkedIn Jobs']
+Expected option: LinkedIn Jobs
+Actual option: LinkedIn Jobs
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 45: PASS
+Discovery source: Indeed
+Options: ['Indeed.com', 'Indeed', 'Job Board']
+Expected option: Indeed
+Actual option: Indeed
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 46: PASS
+Discovery source: Google
+Options: ['Google Search', 'Search Engine']
+Expected option: Google Search
+Actual option: Google Search
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 47: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn', 'LinkedIn']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Multiple exact source matches
+
+Test 48: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn', 'LINKEDIN']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Multiple exact source matches
+
+Test 49: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn Jobs', 'LinkedIn.com']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Multiple approved source aliases
+
+Test 50: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn Jobs', 'LinkedIn.com', 'Job Board']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Multiple approved source aliases
+
+Test 51: PASS
+Discovery source: LinkedIn
+Options: ['Job Board', 'Online Job Board']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Multiple compatible source categories
+
+Test 52: PASS
+Discovery source: Company Website
+Options: ['Corporate Website', 'Company Careers Page']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Multiple approved source aliases
+
+Test 53: PASS
+Discovery source: LinkedIn
+Options: ['Indeed', 'Glassdoor']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 54: PASS
+Discovery source: LinkedIn
+Options: ['Employee Referral']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 55: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn Recruiter contacted me']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 56: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn or Employee Referral']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 57: PASS
+Discovery source: LinkedIn
+Options: ['Not LinkedIn']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 58: PASS
+Discovery source: LinkedIn
+Options: ['Social Media']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 59: PASS
+Discovery source: Employee Referral
+Options: ['Job Board']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 60: PASS
+Discovery source: Company Website
+Options: ['Job Board']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 61: PASS
+Discovery source: Google
+Options: ['Job Board']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 62: PASS
+Discovery source: Indeed
+Options: ['Search Engine']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 63: PASS
+Discovery source: None
+Options: ['LinkedIn', 'Other']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Discovery source unknown or unspecified
+
+Test 64: PASS
+Discovery source: 
+Options: ['LinkedIn', 'Other']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Discovery source unknown or unspecified
+
+Test 65: PASS
+Discovery source: Unknown
+Options: ['Unknown', 'Other']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Discovery source unknown or unspecified
+
+Test 66: PASS
+Discovery source: Other
+Options: ['Other']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Discovery source unknown or unspecified
+
+Test 67: PASS
+Discovery source: N/A
+Options: ['N/A']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Discovery source unknown or unspecified
+
+Test 68: PASS
+Discovery source: Unspecified
+Options: ['Unspecified']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Discovery source unknown or unspecified
+
+Test 69: PASS
+Discovery source: LinkedIn
+Options: []
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No usable options available
+
+Test 70: PASS
+Discovery source: LinkedIn
+Options: None
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Invalid option collection
+
+Test 71: PASS
+Discovery source: LinkedIn
+Options: LinkedIn
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Invalid option collection
+
+Test 72: PASS
+Discovery source: LinkedIn
+Options: {'option': 'LinkedIn'}
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: Invalid option collection
+
+Test 73: PASS
+Discovery source: LinkedIn
+Options: ['', None, 123, 'Other']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No usable options available
+
+Test 74: PASS
+Discovery source: LinkedIn
+Options: ['', None, 123, 'LinkedIn']
+Expected option: LinkedIn
+Actual option: LinkedIn
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 75: PASS
+Discovery source: Local Career Fair
+Options: ['Local Career Fair', 'LinkedIn']
+Expected option: Local Career Fair
+Actual option: Local Career Fair
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 76: PASS
+Discovery source: Local Career Fair
+Options: ['Career Event', 'Other']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 77: PASS
+Discovery source: LinkedIn
+Options: ['Other']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No usable options available
+
+Test 78: PASS
+Discovery source: Employee Referral
+Options: ['Other']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No usable options available
+
+Test 79: PASS
+Discovery source: LinkedIn
+Options: ['Job Board']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+Test 80: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn Jobs', 'Job Board']
+Expected option: LinkedIn Jobs
+Actual option: LinkedIn Jobs
+Expected type: alias
+Actual type: alias
+Reason: Unique approved source alias
+
+Test 81: PASS
+Discovery source: LinkedIn
+Options: ['LinkedIn', 'Job Board']
+Expected option: LinkedIn
+Actual option: LinkedIn
+Expected type: exact
+Actual type: exact
+Reason: Unique exact source match
+
+Test 82: PASS
+Discovery source: Google
+Options: ['Search Engine']
+Expected option: None
+Actual option: None
+Expected type: None
+Actual type: None
+Reason: No compatible source option
+
+=================================================================
+SOURCE OPTION MATCHER TEST SUMMARY
+=================================================================
+Tests performed: 82
+Tests passed:    82
+Tests failed:    0
+=================================================================
