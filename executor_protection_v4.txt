@@ -1,0 +1,68 @@
+=================================================================
+EXECUTOR HISTORICAL PROTECTION TESTS
+=================================================================
+  INITIAL FORM STATE: [{'id': 'relocate', 'value': ''}, {'id': 'salary', 'value': '85000'}]
+  INITIAL CAPTURE: [('relocate', False, True), ('salary', True, True)]
+  Status: STABILIZED
+  Scans: 7
+  Results: [{'field_key': '51c89bdb65347426012559ca5c01c4e06ea703305298c0e28b2f9d42d69e4777:1', 'question': 'Are you willing to relocate?', 'status': 'FILLED', 'reason': 'Answer filled and verified', 'answer_source': 'applicant_profile'}]
+  Manual review: [{'field_key': 'a0330fd34012f6858f9d1f47270f95bcc9eeeb48c75cdcba3ed90e586d906a3a:1', 'question': 'What is your desired annual salary?', 'reason': 'Previously observed answer was cleared'}]
+PASS: Cleared answer: executor stabilizes
+PASS: Cleared answer: parent filled
+PASS: Cleared answer: not overwritten
+PASS: Cleared answer: reported for review
+  INITIAL FORM STATE: [{'id': 'relocate', 'value': ''}, {'id': 'salary', 'value': '85000'}]
+  INITIAL CAPTURE: [('relocate', False, True), ('salary', True, False)]
+  Status: STABILIZED
+  Scans: 7
+  Results: [{'field_key': '51c89bdb65347426012559ca5c01c4e06ea703305298c0e28b2f9d42d69e4777:1', 'question': 'Are you willing to relocate?', 'status': 'FILLED', 'reason': 'Answer filled and verified', 'answer_source': 'applicant_profile'}]
+  Manual review: [{'field_key': 'a0330fd34012f6858f9d1f47270f95bcc9eeeb48c75cdcba3ed90e586d906a3a:1', 'question': 'What is your desired annual salary?', 'reason': 'Previously observed answer was cleared'}]
+PASS: Hidden answer: executor stabilizes
+PASS: Hidden answer: field becomes visible
+PASS: Hidden answer: not overwritten
+PASS: Hidden answer: reported for review
+  INITIAL FORM STATE: [{'id': 'relocate', 'value': ''}, {'id': 'salary', 'value': '85000'}]
+  INITIAL CAPTURE: [('relocate', False, True), ('salary', True, True)]
+  Status: STABILIZED
+  Scans: 9
+  Results: [{'field_key': '51c89bdb65347426012559ca5c01c4e06ea703305298c0e28b2f9d42d69e4777:1', 'question': 'Are you willing to relocate?', 'status': 'FILLED', 'reason': 'Answer filled and verified', 'answer_source': 'applicant_profile'}]
+  Manual review: [{'field_key': 'a0330fd34012f6858f9d1f47270f95bcc9eeeb48c75cdcba3ed90e586d906a3a:1', 'question': 'What is your desired annual salary?', 'reason': 'Previously removed field reappeared'}]
+PASS: Reappearing field: executor stabilizes
+PASS: Reappearing field: restored
+PASS: Reappearing field: not overwritten
+PASS: Reappearing field: reported for review
+  INITIAL FORM STATE: [{'id': 'relocate', 'value': ''}, {'id': 'salary', 'value': '85000'}]
+  INITIAL CAPTURE: [('relocate', False, True), ('salary', True, True)]
+  Status: STABILIZED
+  Scans: 9
+  Results: [{'field_key': '51c89bdb65347426012559ca5c01c4e06ea703305298c0e28b2f9d42d69e4777:1', 'question': 'Are you willing to relocate?', 'status': 'FILLED', 'reason': 'Answer filled and verified', 'answer_source': 'applicant_profile'}, {'field_key': '1d409b5319da8748dede92a9c797a1f70caa4987f0e92b4cc25f467b4cca3757:1', 'question': 'What is your time zone?', 'status': 'FILLED', 'reason': 'Answer filled and verified', 'answer_source': 'applicant_profile'}]
+  Manual review: []
+PASS: Delayed field: executor stabilizes
+PASS: Delayed field: created
+PASS: Delayed field: answered correctly
+PASS: Delayed field: existing salary preserved
+  INITIAL FORM STATE: [{'id': 'relocate', 'value': ''}]
+  INITIAL CAPTURE: [('relocate', False, True)]
+  Status: STABILIZED
+  Scans: 8
+  Results: [{'field_key': '51c89bdb65347426012559ca5c01c4e06ea703305298c0e28b2f9d42d69e4777:1', 'question': 'Are you willing to relocate?', 'status': 'FILLED', 'reason': 'Answer filled and verified', 'answer_source': 'applicant_profile'}, {'field_key': '1d409b5319da8748dede92a9c797a1f70caa4987f0e92b4cc25f467b4cca3757:1', 'question': 'What is your time zone?', 'status': 'FILLED', 'reason': 'Answer filled and verified', 'answer_source': 'applicant_profile'}]
+  Manual review: [{'field_key': '51c89bdb65347426012559ca5c01c4e06ea703305298c0e28b2f9d42d69e4777:1', 'question': 'Are you willing to relocate?', 'reason': 'Previously observed answer was cleared'}]
+PASS: Previously filled: executor stabilizes
+PASS: Previously filled: two successful writes
+PASS: Previously filled: cleared parent not refilled
+PASS: Previously filled: reported for review
+  INITIAL FORM STATE: [{'id': 'target', 'value': ''}, {'id': 'unrelated', 'value': 'Original'}]
+  INITIAL CAPTURE: [('unrelated', True, True), ('target', False, True)]
+  Status: STABILIZED
+  Scans: 7
+  Results: [{'field_key': 'badd7c3314eec82435a9ee6acca9a443026d16f3786fe4c2c95f47c679f3881d:1', 'question': 'Are you willing to relocate?', 'status': 'FILLED', 'reason': 'Dropdown selection verified: Yes', 'answer_source': 'applicant_profile'}]
+  Manual review: []
+PASS: Custom dropdown: executor stabilizes
+PASS: Custom dropdown: one field filled
+PASS: Custom dropdown: correct selection
+PASS: Custom dropdown: unrelated answer preserved
+=================================================================
+Tests performed: 24
+Tests passed:    24
+Tests failed:    0
+=================================================================

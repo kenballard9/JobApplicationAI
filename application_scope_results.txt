@@ -1,0 +1,61 @@
+=================================================================
+APPLICATION FORM SCOPE TESTS
+=================================================================
+
+SCENARIO 1: Valid application
+PASS: Application identified
+PASS: Correct form index
+PASS: One application candidate
+PASS: Five scoped fields
+PASS: Screening field included
+
+SCENARIO 2: Unrelated forms
+PASS: Application identified
+PASS: Correct application selected
+PASS: Search excluded
+PASS: Newsletter excluded
+PASS: Only application fields included
+
+SCENARIO 3: Multiple applications
+PASS: Ambiguous forms rejected
+PASS: Two candidates detected
+PASS: No form selected
+PASS: No scoped fields
+
+SCENARIO 4: Incomplete application
+PASS: Missing last name rejected
+PASS: No candidate identified
+
+SCENARIO 5: Hidden primary fields
+PASS: Hidden first name rejected
+
+SCENARIO 6: Disabled primary fields
+PASS: Disabled email rejected
+
+SCENARIO 7: Invalid form ownership
+PASS: Unowned fields rejected
+PASS: Boolean form index rejected
+
+SCENARIO 8: Duplicate identities
+PASS: Duplicate identities rejected
+
+SCENARIO 9: Invalid metadata
+PASS: Missing fields rejected
+PASS: Invalid collection rejected
+PASS: Invalid field rejected
+PASS: Empty collection rejected
+
+SCENARIO 10: Scope membership
+PASS: Known field accepted
+PASS: Unknown field rejected
+PASS: Changed form ownership rejected
+PASS: Missing scope rejected
+PASS: Missing field rejected
+
+=================================================================
+APPLICATION SCOPE TEST SUMMARY
+=================================================================
+Tests performed: 30
+Tests passed:    30
+Tests failed:    0
+=================================================================

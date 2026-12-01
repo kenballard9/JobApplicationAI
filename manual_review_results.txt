@@ -1,0 +1,71 @@
+=================================================================
+MANUAL REVIEW REPORTING TESTS
+=================================================================
+
+TEST 1: REASON CLASSIFICATION
+PASS: Classification: 'Previously removed field reappeared'
+PASS: Classification: 'Previously filled answer was cleared'
+PASS: Classification: 'Previously processed field changed'
+PASS: Classification: 'Conditional question'
+PASS: Classification: 'Parent verification required'
+PASS: Classification: 'Dependency requires review'
+PASS: Classification: 'Protected field'
+PASS: Classification: 'Radio group protection'
+PASS: Classification: 'Field blocked'
+PASS: Classification: 'Unknown review reason'
+PASS: Classification: 'ANSWER WAS CLEARED'
+PASS: Classification: ''
+
+TEST 2: STANDARD REVIEW REPORT
+PASS: Executor stabilizes
+PASS: Known salary filled
+PASS: Existing answer preserved
+PASS: Unknown question remains empty
+PASS: Conditional question remains empty
+PASS: Unknown question categorized correctly
+PASS: Conditional question reported
+PASS: Existing answer not incorrectly flagged
+PASS: Review count matches entries
+PASS: No duplicate review fields
+PASS: Category totals match review count
+PASS: All entries contain required properties
+PASS: No duplicate reasons
+PASS: No duplicate categories
+PASS: Primary reasons preserved
+PASS: Primary categories preserved
+
+TEST 3: CLEARED ANSWER REPORT
+PASS: Executor stabilizes
+PASS: Two successful writes recorded
+PASS: Cleared answer detected
+PASS: Cleared field categorized correctly
+PASS: Cleared answer not automatically restored
+PASS: Review count matches entries
+PASS: No duplicate review fields
+PASS: Category totals match review count
+PASS: All entries contain required properties
+PASS: No duplicate reasons
+PASS: No duplicate categories
+PASS: Primary reasons preserved
+PASS: Primary categories preserved
+
+TEST 4: DRY-RUN REVIEW REPORT
+PASS: Dry run stabilizes
+PASS: Dry run performs zero writes
+PASS: Dry run reports unknown answer
+PASS: Review count matches entries
+PASS: No duplicate review fields
+PASS: Category totals match review count
+PASS: All entries contain required properties
+PASS: No duplicate reasons
+PASS: No duplicate categories
+PASS: Primary reasons preserved
+PASS: Primary categories preserved
+
+=================================================================
+MANUAL REVIEW REPORTING TEST SUMMARY
+=================================================================
+Tests performed: 52
+Tests passed:    52
+Tests failed:    0
+=================================================================

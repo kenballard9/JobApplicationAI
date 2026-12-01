@@ -1,0 +1,53 @@
+=================================================================
+BROWSER DOMAIN GUARD TESTS
+=================================================================
+
+SCENARIO 1: Initial domain verification
+PASS: Trusted page accepted
+PASS: Processing allowed
+PASS: Initial hostname recorded
+PASS: Untrusted page rejected
+PASS: Untrusted processing blocked
+PASS: Blank page rejected
+PASS: HTTP page rejected
+
+SCENARIO 2: Navigation verification
+PASS: Same-domain navigation accepted
+PASS: Different trusted domain rejected
+PASS: Invalidation remains permanent
+PASS: Untrusted navigation rejected
+PASS: Navigation blocks processing
+
+SCENARIO 3: Document verification
+PASS: Same-domain document accepted
+PASS: Different trusted document rejected
+PASS: Untrusted document rejected
+PASS: Blank document rejected
+PASS: Missing document URL rejected
+
+SCENARIO 4: Control verification
+PASS: Trusted control accepted
+PASS: Untrusted control rejected
+PASS: Cross-domain control rejected
+PASS: Disconnected control rejected
+PASS: Control evaluation failure rejected
+PASS: Missing control rejected
+
+SCENARIO 5: Closed browser protection
+PASS: Closed browser rejected
+PASS: Closed browser processing blocked
+PASS: Invalidation reason recorded
+PASS: Reopened mock cannot restore session
+
+SCENARIO 6: Historical invalidation
+PASS: Invalid document blocks trusted control
+PASS: Invalid document blocks trusted page
+PASS: Original invalidation reason preserved
+
+=================================================================
+BROWSER DOMAIN GUARD TEST SUMMARY
+=================================================================
+Tests performed: 30
+Tests passed:    30
+Tests failed:    0
+=================================================================

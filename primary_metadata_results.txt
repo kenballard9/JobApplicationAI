@@ -1,0 +1,430 @@
+=================================================================
+PRIMARY FIELD CLASSIFICATION TESTS
+=================================================================
+PASS: {'question': 'First Name'}
+Expected: True
+Actual:   True
+Category: first_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Last Name'}
+Expected: True
+Actual:   True
+Category: last_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Preferred First Name'}
+Expected: True
+Actual:   True
+Category: first_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Legal First Name'}
+Expected: True
+Actual:   True
+Category: first_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Legal Last Name'}
+Expected: True
+Actual:   True
+Category: last_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Middle Name'}
+Expected: True
+Actual:   True
+Category: personal_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Full Name'}
+Expected: True
+Actual:   True
+Category: personal_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Given Name'}
+Expected: True
+Actual:   True
+Category: first_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Family Name'}
+Expected: True
+Actual:   True
+Category: last_name
+Reason:   Protected primary field
+
+PASS: {'question': 'Email Address'}
+Expected: True
+Actual:   True
+Category: email
+Reason:   Protected primary field
+
+PASS: {'question': 'Phone Number'}
+Expected: True
+Actual:   True
+Category: phone
+Reason:   Protected primary field
+
+PASS: {'question': 'Mobile Phone Number'}
+Expected: True
+Actual:   True
+Category: phone
+Reason:   Protected primary field
+
+PASS: {'question': 'Country'}
+Expected: True
+Actual:   True
+Category: country
+Reason:   Protected primary field
+
+PASS: {'question': 'Country Code'}
+Expected: True
+Actual:   True
+Category: phone_country_code
+Reason:   Protected primary field
+
+PASS: {'question': 'Phone Country Code'}
+Expected: True
+Actual:   True
+Category: phone_country_code
+Reason:   Protected primary field
+
+PASS: {'question': 'City'}
+Expected: True
+Actual:   True
+Category: city
+Reason:   Protected primary field
+
+PASS: {'question': 'Location (City)'}
+Expected: True
+Actual:   True
+Category: city
+Reason:   Protected primary field
+
+PASS: {'question': 'Current City'}
+Expected: True
+Actual:   True
+Category: city
+Reason:   Protected primary field
+
+PASS: {'question': 'Location'}
+Expected: True
+Actual:   True
+Category: city
+Reason:   Protected primary field
+
+PASS: {'question': 'State'}
+Expected: True
+Actual:   True
+Category: state
+Reason:   Protected primary field
+
+PASS: {'question': 'Zip Code'}
+Expected: True
+Actual:   True
+Category: zip_code
+Reason:   Protected primary field
+
+PASS: {'question': 'Postal Code'}
+Expected: True
+Actual:   True
+Category: zip_code
+Reason:   Protected primary field
+
+PASS: {'question': 'Street Address'}
+Expected: True
+Actual:   True
+Category: address
+Reason:   Protected primary field
+
+PASS: {'question': 'Address Line 2'}
+Expected: True
+Actual:   True
+Category: address
+Reason:   Protected primary field
+
+PASS: {'question': 'Resume'}
+Expected: True
+Actual:   True
+Category: resume_path
+Reason:   Protected primary field
+
+PASS: {'question': 'Curriculum Vitae'}
+Expected: True
+Actual:   True
+Category: resume_path
+Reason:   Protected primary field
+
+PASS: {'question': 'Cover Letter'}
+Expected: True
+Actual:   True
+Category: cover_letter
+Reason:   Protected primary field
+
+PASS: {'question': 'LinkedIn Profile'}
+Expected: True
+Actual:   True
+Category: linkedin
+Reason:   Protected primary field
+
+PASS: {'question': 'LinkedIn Profile URL'}
+Expected: True
+Actual:   True
+Category: linkedin
+Reason:   Protected primary field
+
+PASS: {'question': 'GitHub Profile'}
+Expected: True
+Actual:   True
+Category: github
+Reason:   Protected primary field
+
+PASS: {'question': 'GitHub URL'}
+Expected: True
+Actual:   True
+Category: github
+Reason:   Protected primary field
+
+PASS: {'type': 'email'}
+Expected: True
+Actual:   True
+Category: email
+Reason:   Protected contact or attachment control
+
+PASS: {'type': 'tel'}
+Expected: True
+Actual:   True
+Category: phone
+Reason:   Protected contact or attachment control
+
+PASS: {'type': 'file'}
+Expected: True
+Actual:   True
+Category: attachment
+Reason:   Protected contact or attachment control
+
+PASS: {'autocomplete': 'given-name'}
+Expected: True
+Actual:   True
+Category: first_name
+Reason:   Protected autocomplete field
+
+PASS: {'autocomplete': 'family-name'}
+Expected: True
+Actual:   True
+Category: last_name
+Reason:   Protected autocomplete field
+
+PASS: {'autocomplete': 'address-level2'}
+Expected: True
+Actual:   True
+Category: city
+Reason:   Protected autocomplete field
+
+PASS: {'autocomplete': 'section-contact email'}
+Expected: True
+Actual:   True
+Category: email
+Reason:   Protected autocomplete field
+
+PASS: {'id': 'firstName'}
+Expected: True
+Actual:   True
+Category: first_name
+Reason:   Protected primary metadata
+
+PASS: {'name': 'last_name'}
+Expected: True
+Actual:   True
+Category: last_name
+Reason:   Protected primary metadata
+
+PASS: {'placeholder': 'Email Address'}
+Expected: True
+Actual:   True
+Category: email
+Reason:   Protected primary metadata
+
+PASS: {'aria_label': 'Phone Number'}
+Expected: True
+Actual:   True
+Category: phone
+Reason:   Protected primary field
+
+PASS: {'question': 'Education'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Highest Education'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Degree'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'University'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Field of Study'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Desired Salary'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Compensation'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'What is your desired annual salary?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'What is your time zone?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Are you willing to relocate?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Are you based in the USA?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Do you require visa sponsorship?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Are you willing to travel?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Do you have Power BI experience?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Do you have GitHub experience?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'How did you hear about us on LinkedIn?'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'id': 'linkedin'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No primary field match
+
+PASS: {'name': 'github'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No primary field match
+
+PASS: {'question': 'What is your time zone?', 'id': 'city'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Do you require sponsorship?', 'name': 'country'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No exact primary label match
+
+PASS: {'question': 'Country', 'type': 'radio'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   Screening selection control
+
+PASS: {'question': 'Email', 'type': 'checkbox'}
+Expected: False
+Actual:   False
+Category: None
+Reason:   Screening selection control
+
+PASS: {'question': 'Country', 'is_radio_group': True}
+Expected: False
+Actual:   False
+Category: None
+Reason:   Screening selection control
+
+PASS: {}
+Expected: False
+Actual:   False
+Category: None
+Reason:   No primary field match
+
+PASS: None
+Expected: False
+Actual:   False
+Category: None
+Reason:   Invalid field metadata
+
+PASS: {'question': 'FIRST NAME *'}
+Expected: True
+Actual:   True
+Category: first_name
+Reason:   Protected primary field
+
+PASS: {'question': 'EmaIL Address:'}
+Expected: True
+Actual:   True
+Category: email
+Reason:   Protected primary field
+
+PASS: {'question': 'GITHUB PROFILE URL'}
+Expected: True
+Actual:   True
+Category: github
+Reason:   Protected primary field
+
+=================================================================
+PRIMARY FIELD CLASSIFICATION TEST SUMMARY
+=================================================================
+Tests performed: 70
+Tests passed:    70
+Tests failed:    0
+=================================================================

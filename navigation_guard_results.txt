@@ -1,0 +1,71 @@
+=================================================================
+NAVIGATION GUARD TESTS
+=================================================================
+
+SCENARIO 1: Initialization
+PASS: Trusted session accepted
+PASS: Monitoring enabled
+PASS: Processing allowed
+PASS: Navigation listener registered
+PASS: Close listener registered
+PASS: Initial navigation count
+PASS: Repeated initialization is safe
+PASS: No duplicate listeners
+
+SCENARIO 2: Untrusted initialization
+PASS: Untrusted session rejected
+PASS: Monitoring remains disabled
+PASS: Processing blocked
+
+SCENARIO 3: Untrusted navigation
+PASS: Untrusted navigation rejected
+PASS: Navigation recorded
+PASS: Blocked navigation recorded
+PASS: Processing blocked
+PASS: Returning to trusted domain cannot restore session
+
+SCENARIO 4: Cross-platform navigation
+PASS: Different trusted platform rejected
+PASS: Cross-platform navigation recorded
+
+SCENARIO 5: Same-domain navigation
+PASS: Same-domain navigation invalidates session
+PASS: Document navigation recorded
+PASS: Document navigation blocks processing
+PASS: Same-URL reload invalidates session
+
+SCENARIO 6: Child-frame navigation
+PASS: Unrelated child-frame navigation ignored
+PASS: Main navigation count unchanged
+PASS: Child-frame control independently rejected
+
+SCENARIO 7: URL verification fallback
+PASS: Unreported URL change rejected
+PASS: Processing blocked
+
+SCENARIO 8: Control verification
+PASS: Trusted control accepted
+PASS: Untrusted control rejected
+PASS: Invalid session rejects trusted control
+
+SCENARIO 9: Browser closure
+PASS: Closed page invalidated
+PASS: Monitoring stopped
+PASS: Navigation listener removed
+PASS: Close listener removed
+
+SCENARIO 10: Monitoring cleanup
+PASS: Stopped monitoring invalidates session
+PASS: Navigation listener removed
+PASS: Close listener removed
+PASS: Monitoring cannot restart invalidated session
+PASS: Processing remains blocked
+PASS: Removed listener receives no events
+
+=================================================================
+NAVIGATION GUARD TEST SUMMARY
+=================================================================
+Tests performed: 40
+Tests passed:    40
+Tests failed:    0
+=================================================================

@@ -1,0 +1,77 @@
+============================================================
+CONDITIONAL INTENT TESTS
+============================================================
+[PASS] 1: Are you willing to relocate?
+[PASS] 2: Are you authorized to work in the US?
+[PASS] 3: Do you have Power BI experience?
+[PASS] 4: What is your desired annual salary?
+[PASS] 5: How many years of SQL experience do you have?
+[PASS] 6: What is your highest level of education?
+[PASS] 7: What is your time zone?
+[PASS] 8: Which job board did you use?
+[PASS] 9: Are you willing to travel?
+[PASS] 10: Please provide your preferred work arrangement.
+[PASS] 11: If yes, please explain.
+[PASS] 12: If Yes: provide details.
+[PASS] 13: IF YES, PLEASE SPECIFY.
+[PASS] 14: If you answered yes, provide details.
+[PASS] 15: If you selected Yes, please explain.
+[PASS] 16: If you chose yes, provide additional information.
+[PASS] 17: If you responded with yes, explain.
+[PASS] 18: If your answer is yes, provide details.
+[PASS] 19: If your response was yes, explain.
+[PASS] 20: If your selection is yes, specify.
+[PASS] 21: If so, provide details.
+[PASS] 22: If yes - please explain.
+[PASS] 23: If yes — provide details.
+[PASS] 24: If you answered "Yes", please explain.
+[PASS] 25: If you answered “Yes”, provide details.
+[PASS] 26: If yes, how many years of Power BI experience do you have?
+[PASS] 27: If no, please explain.
+[PASS] 28: If you answered no, provide details.
+[PASS] 29: If you selected No: explain.
+[PASS] 30: If your answer was no, specify.
+[PASS] 31: If not, please explain.
+[PASS] 32: If other, please specify.
+[PASS] 33: If you selected Other, please explain.
+[PASS] 34: If your answer is Other, provide details.
+[PASS] 35: If applicable, please specify.
+[PASS] 36: If necessary, provide details.
+[PASS] 37: Please explain your previous answer.
+[PASS] 38: Please elaborate on your previous response.
+[PASS] 39: Provide details about your selection above.
+[PASS] 40: Explain your answer above.
+[PASS] 41: Depending on your response, provide details.
+[PASS] 42: Unless otherwise specified, provide details.
+[PASS] 43: When applicable, provide additional information.
+[PASS] 44: Where applicable, list your experience.
+[PASS] 45: Provided that you qualify, explain.
+[PASS] 46: Assuming that you qualify, explain.
+[PASS] 47: If you have experience, describe it.
+[PASS] 48: If yes or no, explain.
+[PASS] 49: If yes and you are available, explain.
+[PASS] 50: If yes, explain if applicable.
+[PASS] 51: If no, explain unless otherwise stated.
+[PASS] 52: If yes
+[PASS] 53: If yes,
+[PASS] 54: If yes, *
+[PASS] 55: If yes please explain.
+[PASS] 56: Please specify if you selected Other.
+[PASS] 57: If yes, provide your consent.
+[PASS] 58: If no, acknowledge the privacy policy.
+[PASS] 59: If applicable, disclose your disability.
+[PASS] 60: If yes, describe your criminal history.
+[PASS] 61: If yes, provide your signature.
+[PASS] 62: If yes, certify that the information is accurate.
+[PASS] 63: Do you agree to the terms and conditions?
+[PASS] 64: If applicable, indicate your veteran status.
+[PASS] 65: 
+[PASS] 66:    
+[PASS] 67: None
+[PASS] 68: 123
+
+============================================================
+Tests performed: 68
+Tests passed:    68
+Tests failed:    0
+============================================================

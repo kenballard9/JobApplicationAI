@@ -1,0 +1,65 @@
+=================================================================
+TRUSTED DOMAIN VALIDATION TESTS
+=================================================================
+PASS: 'https://job-boards.greenhouse.io/company/jobs/123'
+PASS: 'https://boards.greenhouse.io/company/jobs/123'
+PASS: 'https://jobs.lever.co/company/123'
+PASS: 'https://jobs.ashbyhq.com/company/123'
+PASS: 'https://JOBS.LEVER.CO/company/123'
+PASS: 'https://jobs.lever.co:443/company/123'
+PASS: 'https://jobs.lever.co/company?source=linkedin'
+PASS: 'https://jobs.lever.co/company#application'
+PASS: 'https://google.com'
+PASS: 'https://linkedin.com'
+PASS: 'https://indeed.com'
+PASS: 'https://example.com'
+PASS: 'https://greenhouse.io'
+PASS: 'https://lever.co'
+PASS: 'https://ashbyhq.com'
+PASS: 'https://localhost'
+PASS: 'https://127.0.0.1'
+PASS: 'https://jobs.lever.co.example.com'
+PASS: 'https://fakejobs.lever.co'
+PASS: 'https://example.com/jobs.lever.co'
+PASS: 'https://example.com?url=jobs.lever.co'
+PASS: 'https://example.com#jobs.lever.co'
+PASS: 'https://jobs.lever.co@example.com'
+PASS: 'https://example.com@jobs.lever.co'
+PASS: 'https://user:password@jobs.lever.co'
+PASS: 'https://jobs.lever.co.'
+PASS: 'http://jobs.lever.co'
+PASS: 'ftp://jobs.lever.co'
+PASS: 'file:///application.html'
+PASS: 'about:blank'
+PASS: 'javascript:void(0)'
+PASS: 'data:text/html,application'
+PASS: 'https://jobs.lever.co:8080'
+PASS: 'https://jobs.lever.co:80'
+PASS: 'https://jobs.lever.co:invalid'
+PASS: ''
+PASS: None
+PASS: 123
+PASS: []
+PASS: {}
+PASS: 'jobs.lever.co'
+PASS: '//jobs.lever.co'
+PASS: 'https://'
+PASS: 'https://[invalid'
+PASS: ' https://jobs.lever.co'
+PASS: 'https://jobs.lever.co\n'
+PASS: 'https://jobs.lever.co\\example.com'
+PASS: Greenhouse platform identification
+PASS: Lever platform identification
+PASS: Ashby platform identification
+PASS: Untrusted platform identification
+PASS: Trusted domain count
+PASS: Returned domain dictionary is isolated
+PASS: Validation result includes hostname
+
+=================================================================
+TRUSTED DOMAIN TEST SUMMARY
+=================================================================
+Tests performed: 54
+Tests passed:    54
+Tests failed:    0
+=================================================================

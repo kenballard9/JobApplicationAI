@@ -1,0 +1,42 @@
+============================================================
+CONDITIONAL DEPENDENCY INTEGRATION TESTS
+============================================================
+[PASS] Unanswered parent deferred
+[PASS] Deferred field not eligible
+[PASS] Matching parent permits evaluation
+[PASS] Matching condition eligible
+[PASS] Follow-up text extracted
+[PASS] Automatic filling remains disabled
+[PASS] Opposite answer skips follow-up
+[PASS] Skipped field not eligible
+[PASS] No condition evaluated correctly
+[PASS] Other condition evaluated correctly
+[PASS] Cleared parent deferred
+[PASS] Dropdown dependency satisfied
+[PASS] Dropdown dependency rejected
+[PASS] Unanswered dropdown deferred
+[PASS] Missing explicit relationship reviewed
+[PASS] Unknown parent reviewed
+[PASS] Self-reference reviewed
+[PASS] Existing child answer preserved
+[PASS] Unavailable child skipped
+[PASS] Protected child reviewed
+[PASS] Ambiguous condition reviewed
+[PASS] Restricted follow-up reviewed
+[PASS] Standalone question recognized
+[PASS] Missing child reviewed
+[PASS] Duplicate field identities reviewed
+[PASS] Invalid metadata reviewed
+[PASS] Changed parent question reviewed
+[PASS] Hidden parent reviewed
+[PASS] Original metadata unchanged
+[PASS] Parent selection preserved
+[PASS] Follow-up remains untouched
+[PASS] Invalid session blocks evaluation
+[PASS] Invalid session cannot authorize filling
+
+============================================================
+Tests performed: 33
+Tests passed:    33
+Tests failed:    0
+============================================================

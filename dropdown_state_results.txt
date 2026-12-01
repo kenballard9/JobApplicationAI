@@ -1,0 +1,34 @@
+=================================================================
+REACT-STYLE DROPDOWN STATE TESTS
+=================================================================
+PASS: Empty dropdown is unanswered
+PASS: Empty dropdown is actionable
+PASS: Empty dropdown appears in unanswered fields
+PASS: Displayed selection recognized
+PASS: Underlying input remains empty
+PASS: Field identity remains unchanged
+PASS: Selection changes fingerprint
+PASS: Selection change detected
+PASS: Answered dropdown excluded from unanswered fields
+PASS: Existing displayed answer preserved
+PASS: Existing No answer not overwritten
+PASS: Unrelated field remains unchanged
+PASS: Cleared selection recognized
+PASS: Clearing selection detected
+PASS: Placeholder is not an answer
+PASS: Hidden selection ignored by form state
+PASS: Existing multiple selections recognized
+PASS: React-style dropdown autofill succeeds
+PASS: Correct displayed answer selected
+PASS: Input remains empty after selection
+PASS: Autofilled dropdown recognized as answered
+PASS: Dropdown closes after selection
+PASS: Repeated processing preserves answer
+PASS: Repeated processing leaves selection unchanged
+PASS: Unrelated field remains protected
+PASS: Final form state is stable
+=================================================================
+Tests performed: 26
+Tests passed:    26
+Tests failed:    0
+=================================================================

@@ -1,0 +1,329 @@
+from screening_orchestrator import validate_settings
+from processing_history import ProcessingHistory
+from radio_group_handler import capture_logical_form_state
+from radio_group_safety import RadioGroupSafety
+from session_identity import SessionIdentityGuard
+from conditional_handler import analyze_conditional_changes
+from conditional_dependency import evaluate_dependency
+from targeted_screening import process_targeted_field
+
+
+def execute_screening(
+    page,
+    profile,
+    job_context=None,
+    auto_fill=False,
+    max_scans=150,
+    scan_delay_ms=500,
+    stable_scans=3,
+    max_attempts=100
+):
+
+    validate_settings(
+        max_scans,
+        scan_delay_ms,
+        stable_scans
+    )
+
+    history = ProcessingHistory(max_attempts)
+    radio_safety = RadioGroupSafety()
+
+    results = []
+    review = {}
+    observed_answers = set()
+    removed_keys = set()
+
+    previous = None
+    current = None
+
+    scans = 0
+    stable_count = 0
+    guard = None
+
+    def finish(status, reason):
+
+        return {
+            "status": status,
+            "reason": reason,
+            "auto_fill": auto_fill,
+            "stabilized": status == "STABILIZED",
+            "scan_count": scans,
+            "consecutive_stable_scans": stable_count,
+            "results": results,
+            "manual_review": list(review.values()),
+            "manual_review_count": len(review),
+            "filled_count": sum(
+                item["status"] == "FILLED"
+                for item in results
+            ),
+            "answer_found_count": sum(
+                item["status"] == "ANSWER_FOUND"
+                for item in results
+            ),
+            "history": history.get_summary(),
+            "final_state": current
+        }
+
+    def flag_review(field, reason):
+
+        key = field["key"]
+
+        history.block_field(key, reason)
+
+        review[key] = {
+            "field_key": key,
+            "question": field.get("question", ""),
+            "reason": reason
+        }
+
+    try:
+
+        if page.is_closed():
+            return finish(
+                "PAGE_CLOSED",
+                "Browser page is closed"
+            )
+
+        guard = SessionIdentityGuard(page)
+
+        for scan_number in range(1, max_scans + 1):
+
+            if page.is_closed():
+                return finish(
+                    "PAGE_CLOSED",
+                    "Browser page closed"
+                )
+
+            if not guard.verify_scope()["processing_allowed"]:
+                return finish(
+                    "SESSION_INVALIDATED",
+                    guard.get_status()["reason"]
+                )
+
+            if scans and scan_delay_ms:
+                page.wait_for_timeout(scan_delay_ms)
+
+            current = capture_logical_form_state(page)
+            scans += 1
+
+            if not guard.inspect_state(current)["processing_allowed"]:
+                return finish(
+                    "SESSION_INVALIDATED",
+                    guard.get_status()["reason"]
+                )
+
+            radio_events = radio_safety.observe(current)
+            history.apply_events(radio_events)
+
+            fields = current["fields"]
+
+            indexed = {
+                field["key"]: field
+                for field in fields
+            }
+
+            changed = previous is None
+
+            if previous is not None:
+
+                changes = analyze_conditional_changes(
+                    previous,
+                    current
+                )
+
+                changed = changes["has_changed"]
+
+                history.apply_events(changes["events"])
+
+                for event in changes["events"]:
+
+                    key = event["key"]
+
+                    if event["action"] == "REMOVE":
+                        removed_keys.add(key)
+
+                    if (
+                        event["action"] == "REVIEW"
+                        and key in indexed
+                    ):
+                        flag_review(
+                            indexed[key],
+                            event["reason"]
+                        )
+
+            for field in fields:
+
+                key = field["key"]
+
+                if key in removed_keys:
+                    flag_review(
+                        field,
+                        "Previously removed field reappeared"
+                    )
+                    continue
+
+                if field.get("answered"):
+
+                    observed_answers.add(key)
+
+                    if history.get_record(key) is None:
+                        history.block_field(
+                            key,
+                            "Existing answer protected"
+                        )
+
+                    continue
+
+                if key in observed_answers:
+
+                    flag_review(
+                        field,
+                        "Previously observed answer was cleared"
+                    )
+
+                    continue
+
+                if field.get("requires_manual_review"):
+
+                    flag_review(
+                        field,
+                        "Protected field"
+                    )
+
+                elif radio_safety.is_protected(key):
+
+                    flag_review(
+                        field,
+                        radio_safety.get_reason(key)
+                        or "Protected radio group"
+                    )
+
+            previous = current
+
+            queue = history.build_queue(current)
+
+            if not queue:
+
+                if history.get_summary()["limit_reached"]:
+
+                    return finish(
+                        "MAX_ATTEMPTS_REACHED",
+                        "Processing limit reached"
+                    )
+
+                if changed:
+                    stable_count = 0
+                else:
+                    stable_count += 1
+
+                if stable_count >= stable_scans:
+
+                    return finish(
+                        "STABILIZED",
+                        "No additional eligible fields"
+                    )
+
+                continue
+
+            stable_count = 0
+
+            # Process only one field before rescanning.
+
+            field = queue[0]
+            key = field["key"]
+
+            dependency = evaluate_dependency(
+                page,
+                key,
+                fields,
+                guard
+            )
+
+            if dependency["action"] != "STANDALONE":
+
+                flag_review(
+                    field,
+                    dependency["reason"]
+                )
+
+                continue
+
+            reservation = history.reserve_attempt(field)
+
+            if not reservation["allowed"]:
+                continue
+
+            outcome = process_targeted_field(
+                page,
+                profile,
+                key,
+                guard,
+                job_context=job_context,
+                auto_fill=auto_fill
+            )
+
+            status = outcome["status"]
+
+            # Avoid storing raw applicant answers
+            # in the executor's result history.
+
+            results.append({
+                "field_key": key,
+                "question": field.get("question", ""),
+                "status": status,
+                "reason": outcome["reason"],
+                "answer_source": outcome.get("answer_source")
+            })
+
+            if status == "FILLED":
+
+                history.record_outcome(key, "FILLED")
+                observed_answers.add(key)
+
+            elif status == "ANSWER_FOUND":
+
+                # Dry-run evaluation completed.
+                # No browser field was modified.
+
+                history.record_outcome(key, "ANSWER_FOUND")
+
+            elif status == "PRESERVED":
+
+                history.record_outcome(key, "PRESERVED")
+                observed_answers.add(key)
+
+                history.block_field(
+                    key,
+                    "Existing answer protected"
+                )
+
+            elif status == "NO_ANSWER":
+
+                history.record_outcome(key, "NO_ANSWER")
+                flag_review(field, outcome["reason"])
+
+            elif status == "SKIPPED":
+
+                history.record_outcome(key, "SKIPPED")
+
+            elif status == "FAILED":
+
+                history.record_outcome(key, "FAILED")
+                flag_review(field, outcome["reason"])
+
+            else:
+
+                history.record_outcome(key, "MANUAL_REVIEW")
+                flag_review(field, outcome["reason"])
+
+        return finish(
+            "MAX_SCANS_REACHED",
+            "Scanning limit reached"
+        )
+
+    except Exception as error:
+
+        return finish(
+            "ERROR",
+            f"{type(error).__name__}: {error}"
+        )

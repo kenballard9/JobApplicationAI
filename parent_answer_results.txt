@@ -1,0 +1,39 @@
+============================================================
+PARENT ANSWER VERIFICATION TESTS
+============================================================
+[PASS] Unanswered radio group detected
+[PASS] Unanswered group not eligible
+[PASS] Radio Yes matches condition
+[PASS] Actual radio answer retrieved
+[PASS] Matching condition eligible
+[PASS] Matching condition cannot authorize filling
+[PASS] Changed radio answer detected
+[PASS] Opposite answer rejected
+[PASS] Opposite answer not eligible
+[PASS] No condition supported
+[PASS] Other condition supported
+[PASS] Other does not satisfy Yes
+[PASS] Cleared radio answer detected
+[PASS] Dropdown placeholder is unanswered
+[PASS] Dropdown Yes verified
+[PASS] Dropdown changed answer detected
+[PASS] Dropdown mismatch detected
+[PASS] Dropdown No condition verified
+[PASS] Cleared dropdown detected
+[PASS] Unconfirmed relationship rejected
+[PASS] Incorrect parent identity rejected
+[PASS] Unsupported condition rejected
+[PASS] Changed parent question rejected
+[PASS] Changed dropdown options rejected
+[PASS] Disabled dropdown rejected
+[PASS] Hidden radio group rejected
+[PASS] Unsupported control rejected
+[PASS] Original parent metadata unchanged
+[PASS] Radio answer preserved
+[PASS] Follow-up remains untouched
+[PASS] Invalidated session blocks verification
+\n============================================================
+Tests performed: 31
+Tests passed:    31
+Tests failed:    0
+============================================================

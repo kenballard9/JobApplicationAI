@@ -1,0 +1,121 @@
+from radio_group_handler import capture_logical_form_state
+from conditional_intent import detect_conditional_intent
+from screening_handler import (
+    resolve_screening_answer,
+    resolve_option_match,
+    identify_screening_question,
+    get_control_metadata
+)
+
+
+def process_targeted_field(
+    page,
+    profile,
+    field_key,
+    session_guard,
+    job_context=None,
+    auto_fill=False
+):
+
+    def result(status, reason, answer=None, source=None):
+        return {
+            "field_key": field_key,
+            "status": status,
+            "reason": reason,
+            "answer": answer,
+            "answer_source": source,
+            "filled": status == "FILLED"
+        }
+
+    try:
+        if session_guard.page is not page:
+            return result("MANUAL_REVIEW", "Wrong browser session")
+
+        if not session_guard.verify_scope()["processing_allowed"]:
+            return result("MANUAL_REVIEW", "Invalid session")
+
+        state = capture_logical_form_state(page)
+
+        matches = [
+            field for field in state["fields"]
+            if field["key"] == field_key
+        ]
+
+        if len(matches) != 1:
+            return result(
+                "MANUAL_REVIEW",
+                "Field identity is missing or ambiguous"
+            )
+
+        field = matches[0]
+
+        if field.get("answered"):
+            return result("PRESERVED", "Existing answer preserved")
+
+        if field.get("requires_manual_review"):
+            return result("MANUAL_REVIEW", "Protected field")
+
+        if not field.get("actionable"):
+            return result("SKIPPED", "Field unavailable")
+
+        question = field.get("question", "")
+
+        intent = detect_conditional_intent(question)
+
+        if intent["classification"] != "STANDALONE":
+            return result(
+                "MANUAL_REVIEW",
+                "Conditional or restricted question"
+            )
+
+        if field.get("role") == "combobox":
+            return result(
+                "MANUAL_REVIEW",
+                "Custom dropdown not yet supported"
+            )
+
+        if field.get("type") not in (
+            "text", "number", "textarea", "select-one"
+        ):
+            return result(
+                "MANUAL_REVIEW",
+                "Unsupported control type"
+            )
+
+        if not field.get("id"):
+            return result(
+                "MANUAL_REVIEW",
+                "Unique control ID required"
+            )
+
+        answer, source, reason = resolve_screening_answer(
+            question,
+            profile,
+            job_context=job_context
+        )
+
+        if answer is None:
+            return result("NO_ANSWER", reason)
+
+        if not auto_fill:
+            return result(
+                "ANSWER_FOUND",
+                reason,
+                answer,
+                source
+            )
+
+        # Filling remains disabled until live-control
+        # verification is implemented.
+        return result(
+            "MANUAL_REVIEW",
+            "Live-control verification required",
+            answer,
+            source
+        )
+
+    except Exception as error:
+        return result(
+            "FAILED",
+            f"{type(error).__name__}: {error}"
+        )

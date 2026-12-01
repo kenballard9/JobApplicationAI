@@ -1,0 +1,31 @@
+=================================================================
+DYNAMIC SCREENING EXECUTOR TESTS
+=================================================================
+PASS: Follow-up initially hidden
+PASS: Dynamic field initially absent
+
+EXECUTOR STATUS: STABILIZED
+Scans: 8
+Fields filled: 3
+  FILLED: Are you willing to relocate?
+  FILLED: What is your time zone?
+  FILLED: What is your desired annual salary?
+PASS: Executor stabilizes
+PASS: Three fields filled
+PASS: Parent dropdown answered
+PASS: Follow-up becomes visible
+PASS: Newly visible salary answered
+PASS: Dynamic field created
+PASS: Dynamic field answered
+PASS: Conditional question remains empty
+PASS: Conditional question reported for review
+PASS: Existing answer preserved
+PASS: No duplicate processing
+PASS: Repeated execution stabilizes
+PASS: Repeated execution fills nothing
+PASS: Dynamic answer preserved
+=================================================================
+Tests performed: 16
+Tests passed:    16
+Tests failed:    0
+=================================================================

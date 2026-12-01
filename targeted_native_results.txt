@@ -1,0 +1,42 @@
+=================================================================
+TARGETED NATIVE AUTOFILL TESTS
+=================================================================
+  salary: ANSWER_FOUND - Configured profile answer
+PASS: Dry run retrieves answer
+PASS: Dry run does not modify field
+  salary: FILLED - Answer filled and verified
+PASS: Number field reports filled
+PASS: Number field contains correct salary
+PASS: Unrelated dropdown remains untouched
+  relocate: FILLED - Answer filled and verified
+PASS: Native dropdown reports filled
+PASS: Correct dropdown option selected
+  notice: FILLED - Answer filled and verified
+PASS: Textarea reports filled
+PASS: Textarea contains correct answer
+  timezone: FILLED - Answer filled and verified
+PASS: Text input reports filled
+PASS: Text input contains correct answer
+  existing: PRESERVED - Existing answer preserved
+PASS: Existing answer recognized
+PASS: Existing salary remains unchanged
+  salary: PRESERVED - Existing answer preserved
+PASS: Repeated processing preserves answer
+  conditional: MANUAL_REVIEW - Conditional or restricted question
+PASS: Conditional question requires review
+PASS: Conditional question remains empty
+  unknown: NO_ANSWER - Exact skill not confirmed
+PASS: Unknown question not filled
+PASS: Unknown question remains empty
+  disabled: SKIPPED - Field unavailable
+PASS: disabled control protected
+  hidden: SKIPPED - Field unavailable
+PASS: hidden control protected
+  readonly: SKIPPED - Field unavailable
+PASS: readonly control protected
+PASS: Invalid field identity rejected
+=================================================================
+Tests performed: 22
+Tests passed:    22
+Tests failed:    0
+=================================================================

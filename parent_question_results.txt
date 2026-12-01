@@ -1,0 +1,58 @@
+============================================================
+PARENT QUESTION IDENTIFICATION TESTS
+============================================================
+[PASS] Single candidate detected
+[PASS] Correct candidate identity
+[PASS] Candidate is not a verified parent
+[PASS] Expected parent answer
+[PASS] Candidate cannot authorize filling
+[PASS] Explicit compatible parent identified
+[PASS] Correct parent identity
+[PASS] Parent answer verification required
+[PASS] Identified parent cannot authorize filling
+[PASS] Parent after child rejected
+[PASS] Same document order rejected
+[PASS] List order does not replace document order
+[PASS] Missing child order rejected
+[PASS] Missing parent order rejected
+[PASS] Different form rejected
+[PASS] Unowned controls rejected
+[PASS] Multiple parents require review
+[PASS] Both candidates retained
+[PASS] Explicit parent resolves ambiguity
+[PASS] Unknown explicit parent rejected
+[PASS] Self-reference rejected
+[PASS] Missing expected option rejected
+[PASS] Duplicate options rejected
+[PASS] Single option rejected
+[PASS] Case-insensitive options supported
+[PASS] No condition supported
+[PASS] Other condition supported
+[PASS] Missing Other option rejected
+[PASS] Disabled option rejected
+[PASS] Native dropdown supported
+[PASS] Multiple selection rejected
+[PASS] Text field cannot be parent
+[PASS] Individual radio member rejected
+[PASS] Unavailable parent rejected
+[PASS] Unavailable child rejected
+[PASS] Restricted parent rejected
+[PASS] Conditional parent rejected
+[PASS] Parent marked for review rejected
+[PASS] Restricted child rejected
+[PASS] Ambiguous child rejected
+[PASS] Standalone child classified correctly
+[PASS] Duplicate field keys rejected
+[PASS] Missing field key rejected
+[PASS] Missing child rejected
+[PASS] Invalid collection rejected
+[PASS] Invalid field metadata rejected
+[PASS] Existing answer still requires verification
+[PASS] Existing answer cannot authorize filling
+[PASS] Original fields unchanged
+
+============================================================
+Tests performed: 49
+Tests passed:    49
+Tests failed:    0
+============================================================

@@ -179,12 +179,15 @@ def main():
         1
     )
 
-    # UNSUCCESSFUL OUTCOMES: 9 checks
+    # COMPLETED OUTCOMES: 18 checks
 
     for outcome in (
         "FAILED",
         "MANUAL_REVIEW",
-        "NO_ANSWER"
+        "NO_ANSWER",
+        "ANSWER_FOUND",
+        "PRESERVED",
+        "SKIPPED"
     ):
 
         history = ProcessingHistory()

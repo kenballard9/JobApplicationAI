@@ -124,6 +124,27 @@ def capture_form_state(page):
                         !option.matches(":disabled")
                     );
 
+                } else if (role === "combobox") {
+
+                    const parent = element.closest(
+                        'div[class*="control"]'
+                    );
+
+                    const dropdownSelections = parent
+                        ? Array.from(parent.querySelectorAll(
+                            '[class*="singleValue"], [class*="multiValue"]'
+                        )).filter(node =>
+                            node.getClientRects().length > 0 &&
+                            getComputedStyle(node).visibility === "visible"
+                        ).map(node => clean(node.innerText))
+                        : [];
+
+                    answered = Boolean(
+                        clean(element.value) ||
+                        clean(element.innerText) ||
+                        dropdownSelections.some(Boolean)
+                    );
+
                 } else {
 
                     answered = Boolean(
@@ -148,6 +169,20 @@ def capture_form_state(page):
                     role: role,
 
                     question: clean(question),
+
+                    label: labels,
+
+                    aria_label: clean(
+                        element.getAttribute("aria-label")
+                    ),
+
+                    placeholder: clean(
+                        element.getAttribute("placeholder")
+                    ),
+
+                    autocomplete: clean(
+                        element.getAttribute("autocomplete")
+                    ),
 
                     option_label:
                         type === "radio" ||

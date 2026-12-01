@@ -1,0 +1,65 @@
+=================================================================
+DYNAMIC APPLICATION SCOPE TESTS
+=================================================================
+
+SCENARIO 1: Initial scope
+PASS: Initial scope verified
+PASS: Correct form index
+PASS: Four known fields
+PASS: Four active fields
+PASS: No removed fields
+
+SCENARIO 2: Dynamic application field
+PASS: Dynamic scope remains valid
+PASS: New field discovered
+PASS: Five active fields
+PASS: Dynamic field permitted
+PASS: Scoped snapshot updated
+
+SCENARIO 3: Unrelated dynamic field
+PASS: Application remains valid
+PASS: Unrelated field not counted
+PASS: Unrelated field rejected
+PASS: Scoped snapshot unchanged
+
+SCENARIO 4: Field removal
+PASS: Scope remains valid
+PASS: Removed field recorded
+PASS: Active field count reduced
+PASS: Historical field count preserved
+PASS: Removed field rejected
+
+SCENARIO 5: Field reappearance
+PASS: Removal detected
+PASS: Reappearing field invalidates scope
+PASS: Processing blocked
+PASS: Scoped capture blocked
+
+SCENARIO 6: Form replacement
+PASS: Replacement invalidates scope
+PASS: Processing blocked
+PASS: Scoped capture blocked
+
+SCENARIO 7: Primary field disappearance
+PASS: Incomplete application rejected
+PASS: Processing blocked
+
+SCENARIO 8: Scoped snapshot
+PASS: Four scoped fields
+PASS: Four visible fields
+PASS: Four actionable fields
+PASS: No answered fields
+PASS: Newsletter excluded
+
+SCENARIO 9: Guard cleanup
+PASS: Closed guard invalid
+PASS: Processing blocked
+PASS: Scoped capture blocked
+
+=================================================================
+DYNAMIC SCOPE TEST SUMMARY
+=================================================================
+Tests performed: 36
+Tests passed:    36
+Tests failed:    0
+=================================================================

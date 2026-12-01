@@ -1,0 +1,69 @@
+=================================================================
+BROWSER APPLICATION SCOPE TESTS
+=================================================================
+
+SCENARIO 1: Multiple forms
+PASS: Executor stabilized
+PASS: Scope enforcement enabled
+PASS: Application scope valid
+PASS: Correct form selected
+PASS: Two screening fields filled
+PASS: Two unrelated fields excluded
+PASS: Three primary fields excluded
+PASS: Application salary populated
+PASS: Application relocation populated
+PASS: Unrelated salary untouched
+PASS: Unrelated timezone untouched
+PASS: Primary first name untouched
+
+SCENARIO 2: Application is second form
+PASS: Executor stabilized
+PASS: Second form selected
+PASS: Application salary populated
+PASS: Unrelated salary untouched
+
+SCENARIO 3: Ambiguous application forms
+PASS: Ambiguous scope blocked
+PASS: Application scope invalid
+PASS: No fields filled
+PASS: First application untouched
+PASS: Second application untouched
+
+SCENARIO 4: No application form
+PASS: Missing application blocked
+PASS: No fields filled
+PASS: Unrelated salary untouched
+PASS: Unrelated timezone untouched
+
+SCENARIO 5: Dynamic scoped fields
+PASS: Executor stabilized
+PASS: Application scope remains valid
+PASS: Three screening fields filled
+PASS: Six known application fields
+PASS: Dynamic application field exists
+PASS: Dynamic application field populated
+PASS: Dynamic unrelated field exists
+PASS: Dynamic unrelated field untouched
+PASS: Three unrelated fields excluded
+
+SCENARIO 6: Scoped dry run
+PASS: Dry run stabilized
+PASS: Application scope valid
+PASS: Two answers found
+PASS: No fields filled
+PASS: Application salary untouched
+PASS: Unrelated salary untouched
+
+SCENARIO 7: Compatibility mode
+PASS: Executor stabilized
+PASS: Scope enforcement disabled
+PASS: No scope guard created
+PASS: No scope exclusions
+
+=================================================================
+BROWSER SCOPE TEST SUMMARY
+=================================================================
+Tests performed: 44
+Tests passed:    44
+Tests failed:    0
+=================================================================

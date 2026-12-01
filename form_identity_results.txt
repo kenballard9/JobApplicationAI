@@ -1,0 +1,52 @@
+=================================================================
+PERSISTENT FORM IDENTITY TESTS
+=================================================================
+
+SCENARIO 1: Initial verification
+PASS: Original form verified
+PASS: Correct form index
+PASS: Processing permitted
+
+SCENARIO 2: Form replacement
+PASS: Identical replacement rejected
+PASS: Processing blocked
+
+SCENARIO 3: Form removal
+PASS: Removed form rejected
+PASS: Processing blocked
+
+SCENARIO 4: Form reordering
+PASS: Reordered form rejected
+
+SCENARIO 5: Dynamic field insertion
+PASS: Original form remains valid
+PASS: Dynamic control belongs to form
+
+SCENARIO 6: Control ownership
+PASS: Application control accepted
+PASS: Unrelated control rejected
+PASS: Processing blocked
+
+SCENARIO 7: Disconnected control
+PASS: Disconnected control rejected
+
+SCENARIO 8: Historical invalidation
+PASS: Missing original form rejected
+PASS: Restored form remains blocked
+
+SCENARIO 9: Browser closure
+PASS: Closed page rejected
+PASS: Processing blocked
+
+SCENARIO 10: Guard cleanup
+PASS: Closed guard invalidated
+PASS: Form handle released
+PASS: Processing blocked
+
+=================================================================
+FORM IDENTITY TEST SUMMARY
+=================================================================
+Tests performed: 21
+Tests passed:    21
+Tests failed:    0
+=================================================================

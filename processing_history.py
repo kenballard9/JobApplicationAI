@@ -6,6 +6,9 @@ from form_state import create_fingerprint
 DEFAULT_MAX_ATTEMPTS = 100
 
 VALID_OUTCOMES = {
+    "ANSWER_FOUND",
+    "PRESERVED",
+    "SKIPPED",
     "FILLED",
     "FAILED",
     "MANUAL_REVIEW",
@@ -276,6 +279,9 @@ class ProcessingHistory:
 
         counts = {
             "IN_PROGRESS": 0,
+            "ANSWER_FOUND": 0,
+            "PRESERVED": 0,
+            "SKIPPED": 0,
             "FILLED": 0,
             "FAILED": 0,
             "MANUAL_REVIEW": 0,

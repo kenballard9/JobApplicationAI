@@ -1,0 +1,49 @@
+=================================================================
+UNIFIED SCREENING EXECUTOR TESTS
+=================================================================
+
+DRY RUN: STABILIZED
+PASS: Dry run stabilizes
+PASS: Dry run discovers four answers
+PASS: Dry run fills zero fields
+PASS: Dry run preserves empty salary
+PASS: Dry run preserves empty dropdown
+PASS: Dry run preserves radio group
+PASS: Dry run preserves existing answer
+
+AUTOFILL: STABILIZED
+  FILLED: What is your time zone?
+  FILLED: Are you willing to relocate?
+  FILLED: What is your desired annual salary?
+  NO_ANSWER: Do you have Kubernetes experience?
+  FILLED: Do you require visa sponsorship?
+PASS: Autofill stabilizes
+PASS: Four fields successfully filled
+PASS: Salary correctly filled
+PASS: Native dropdown correctly filled
+PASS: Radio group correctly filled
+PASS: Time zone correctly filled
+PASS: Existing answer preserved
+PASS: Unknown question remains empty
+PASS: Conditional question remains empty
+PASS: Disabled field remains empty
+PASS: Readonly field remains empty
+PASS: Hidden field remains empty
+PASS: Manual review questions reported
+PASS: No duplicate processing attempts
+PASS: Repeated execution stabilizes
+PASS: Repeated execution fills zero fields
+PASS: Previously filled salary preserved
+PASS: Previously selected radio preserved
+PASS: Attempt limit enforced
+PASS: Only one attempt recorded
+PASS: No more than one field filled
+PASS: Scan limit enforced
+PASS: Only one scan performed
+PASS: Closed page detected
+PASS: Closed page fills zero fields
+=================================================================
+Tests performed: 32
+Tests passed:    32
+Tests failed:    0
+=================================================================

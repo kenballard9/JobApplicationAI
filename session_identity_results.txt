@@ -1,0 +1,38 @@
+============================================================
+SESSION IDENTITY PROTECTION TESTS
+============================================================
+[PASS] Initial session valid
+[PASS] Processing initially allowed
+[PASS] Unchanged document remains valid
+[PASS] Normal text entry allowed
+[PASS] Normal radio selection allowed
+[PASS] New conditional field allowed
+[PASS] Conditional text field removal allowed
+[PASS] Radio member ID change allowed
+[PASS] Form reordering detected
+[PASS] Reordered forms block processing
+[PASS] Restored order remains blocked
+[PASS] Cloned form replacement detected
+[PASS] New form detected
+[PASS] Removed form detected
+[PASS] Changed form ID detected
+[PASS] Changed form action detected
+[PASS] Renamed radio group detected
+[PASS] Removed radio group detected
+[PASS] Duplicate logical keys detected
+[PASS] Missing logical identity detected
+[PASS] Invalid snapshot rejected
+[PASS] Reload retains same URL
+[PASS] Same-URL reload detected
+[PASS] Navigation detected
+[PASS] Closed page detected
+[PASS] Unique session identifiers
+[PASS] First session blocked
+[PASS] Independent session remains valid
+[PASS] Original invalidation reason retained
+
+============================================================
+Tests performed: 29
+Tests passed:    29
+Tests failed:    0
+============================================================

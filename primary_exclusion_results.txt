@@ -1,0 +1,79 @@
+=================================================================
+PRIMARY FIELD BROWSER EXCLUSION TESTS
+=================================================================
+
+SCENARIO 1: Mixed application form
+PASS: Executor stabilized
+PASS: Primary exclusions
+PASS: Screening fields filled
+PASS: Processing attempts
+PASS: Manual review count
+PASS: Remaining candidates
+PASS: Deferred candidates
+PASS: Primary field untouched: first_name
+PASS: Primary field untouched: email
+PASS: Primary field untouched: phone
+PASS: Primary field untouched: country
+PASS: Primary field untouched: city
+PASS: Primary field untouched: linkedin
+PASS: Primary field untouched: github
+PASS: Primary field untouched: postal
+PASS: Primary field untouched: dynamic_address
+PASS: Existing last name preserved
+PASS: Salary filled
+PASS: Relocation filled
+PASS: Time zone filled
+
+SCENARIO 2: Dry-run exclusion
+PASS: Dry run stabilized
+PASS: Primary exclusions
+PASS: Screening answers found
+PASS: Processing attempts
+PASS: Fields filled
+PASS: Manual review count
+PASS: Salary remains empty
+PASS: First name remains empty
+
+SCENARIO 3: Processing budget
+PASS: Exact budget stabilized
+PASS: Processing attempts
+PASS: Budget exhausted
+PASS: Primary exclusions
+PASS: Deferred candidates
+PASS: Screening fields filled
+
+SCENARIO 4: Direct targeted protection
+PASS: Direct targeting blocked: first_name
+PASS: Original value preserved: first_name
+PASS: Direct targeting blocked: last_name
+PASS: Original value preserved: last_name
+PASS: Direct targeting blocked: email
+PASS: Original value preserved: email
+PASS: Direct targeting blocked: phone
+PASS: Original value preserved: phone
+PASS: Direct targeting blocked: country
+PASS: Original value preserved: country
+PASS: Direct targeting blocked: city
+PASS: Original value preserved: city
+PASS: Direct targeting blocked: linkedin
+PASS: Original value preserved: linkedin
+PASS: Direct targeting blocked: github
+PASS: Original value preserved: github
+PASS: Direct targeting blocked: postal
+PASS: Original value preserved: postal
+
+SCENARIO 5: Primary-only application
+PASS: Primary-only form stabilized
+PASS: Primary exclusions
+PASS: No processing attempts
+PASS: No screening writes
+PASS: No manual review
+PASS: No remaining candidates
+
+=================================================================
+PRIMARY FIELD BROWSER TEST SUMMARY
+=================================================================
+Tests performed: 58
+Tests passed:    58
+Tests failed:    0
+=================================================================

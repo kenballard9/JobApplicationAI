@@ -1,0 +1,50 @@
+=================================================================
+TARGETED RADIO AUTOFILL TESTS
+=================================================================
+  FILLED: Radio answer selected and verified
+PASS: Yes answer reports filled
+PASS: Correct Yes option selected
+  FILLED: Radio answer selected and verified
+PASS: No answer reports filled
+PASS: Correct No option selected
+  FILLED: Radio answer selected and verified
+PASS: Reversed option order supported
+PASS: Correct reversed option selected
+  FILLED: Radio answer selected and verified
+PASS: Multiple options supported
+PASS: Correct Remote option selected
+  FILLED: Radio answer selected and verified
+PASS: Option alias supported
+PASS: Correct alias selected
+  ANSWER_FOUND: Configured profile answer
+PASS: Dry run retrieves answer
+PASS: Dry run does not select an option
+  PRESERVED: Existing answer preserved
+PASS: Existing answer recognized
+PASS: Existing answer remains unchanged
+  MANUAL_REVIEW: Protected field
+PASS: Duplicate options rejected
+PASS: Duplicate options remain unselected
+  MANUAL_REVIEW: Protected field
+PASS: Disabled option protected
+PASS: Disabled option remains unselected
+  MANUAL_REVIEW: Protected field
+PASS: Hidden option protected
+PASS: Hidden option remains unselected
+  FAILED: No unique compatible option
+PASS: Incompatible options rejected
+PASS: Incompatible options remain unselected
+  MANUAL_REVIEW: Conditional or restricted question
+PASS: Conditional question protected
+PASS: Conditional options remain unselected
+  NO_ANSWER: Exact skill not confirmed
+PASS: Unknown experience not filled
+PASS: Unknown experience remains unselected
+  MANUAL_REVIEW: Protected field
+PASS: Incomplete radio group rejected
+PASS: Incomplete group remains unselected
+=================================================================
+Tests performed: 28
+Tests passed:    28
+Tests failed:    0
+=================================================================

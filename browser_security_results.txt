@@ -1,0 +1,76 @@
+=================================================================
+LIVE CHROMIUM SECURITY TESTS
+=================================================================
+
+SCENARIO 1: Trusted application
+PASS: Trusted application stabilized
+PASS: Domain enforcement enabled
+PASS: Domain security verified
+PASS: Screening fields filled
+PASS: Primary field excluded
+PASS: Salary populated
+PASS: Relocation populated
+PASS: Time zone populated
+PASS: Primary field untouched
+
+SCENARIO 2: Untrusted application
+PASS: Untrusted application blocked
+PASS: Domain security invalid
+PASS: No fields filled
+PASS: No processing attempts
+PASS: Salary untouched
+PASS: Relocation untouched
+PASS: Time zone untouched
+
+SCENARIO 3: Insecure HTTP application
+PASS: HTTP application blocked
+PASS: No fields filled
+PASS: Salary untouched
+
+SCENARIO 4: Untrusted navigation
+PASS: Initial session trusted
+PASS: Navigation invalidates session
+PASS: Navigation recorded
+PASS: Blocked navigation recorded
+PASS: Returning cannot restore session
+
+SCENARIO 5: Cross-platform navigation
+PASS: Different trusted platform blocked
+PASS: Processing prohibited
+PASS: Navigation recorded
+
+SCENARIO 6: Same-domain reload
+PASS: Reload invalidates session
+PASS: Reload recorded
+PASS: Processing prohibited
+
+SCENARIO 7: Live control verification
+PASS: Trusted live control accepted
+PASS: Disconnected control rejected
+PASS: Processing prohibited
+
+SCENARIO 8: Local testing compatibility
+PASS: Local test stabilized
+PASS: Enforcement disabled
+PASS: No domain guard created
+PASS: Screening fields filled
+
+SCENARIO 9: Trusted dry run
+PASS: Dry run stabilized
+PASS: Domain security verified
+PASS: Answers found
+PASS: No fields filled
+PASS: Salary untouched
+
+SCENARIO 10: Browser closure
+PASS: Closed session invalidated
+PASS: Monitoring stopped
+PASS: Processing prohibited
+
+=================================================================
+BROWSER SECURITY TEST SUMMARY
+=================================================================
+Tests performed: 45
+Tests passed:    45
+Tests failed:    0
+=================================================================

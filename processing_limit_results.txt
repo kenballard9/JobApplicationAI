@@ -1,0 +1,116 @@
+=================================================================
+PROCESSING LIMIT BOUNDARY TESTS
+=================================================================
+
+TEST: BELOW LIMIT
+PASS: Correct execution status
+PASS: Correct attempt count
+PASS: Correct budget exhaustion status
+PASS: Correct deferred count
+PASS: Correct remaining candidate count
+PASS: Correct successful fill count
+PASS: Correct dry-run answer count
+PASS: Actual browser writes are correct
+PASS: Candidate reporting verified
+PASS: Remaining count matches entries
+PASS: Deferred count matches entries
+PASS: No duplicate candidate fields
+PASS: Deferred fields are remaining candidates
+
+TEST: EXACT LIMIT
+PASS: Correct execution status
+PASS: Correct attempt count
+PASS: Correct budget exhaustion status
+PASS: Correct deferred count
+PASS: Correct remaining candidate count
+PASS: Correct successful fill count
+PASS: Correct dry-run answer count
+PASS: Actual browser writes are correct
+PASS: Candidate reporting verified
+PASS: Remaining count matches entries
+PASS: Deferred count matches entries
+PASS: No duplicate candidate fields
+PASS: Deferred fields are remaining candidates
+
+TEST: ABOVE LIMIT
+PASS: Correct execution status
+PASS: Correct attempt count
+PASS: Correct budget exhaustion status
+PASS: Correct deferred count
+PASS: Correct remaining candidate count
+PASS: Correct successful fill count
+PASS: Correct dry-run answer count
+PASS: Actual browser writes are correct
+PASS: Candidate reporting verified
+PASS: Remaining count matches entries
+PASS: Deferred count matches entries
+PASS: No duplicate candidate fields
+PASS: Deferred fields are remaining candidates
+
+TEST: NO FIELDS
+PASS: Correct execution status
+PASS: Correct attempt count
+PASS: Correct budget exhaustion status
+PASS: Correct deferred count
+PASS: Correct remaining candidate count
+PASS: Correct successful fill count
+PASS: Correct dry-run answer count
+PASS: Actual browser writes are correct
+PASS: Candidate reporting verified
+PASS: Remaining count matches entries
+PASS: Deferred count matches entries
+PASS: No duplicate candidate fields
+PASS: Deferred fields are remaining candidates
+
+TEST: DRY RUN EXACT LIMIT
+PASS: Correct execution status
+PASS: Correct attempt count
+PASS: Correct budget exhaustion status
+PASS: Correct deferred count
+PASS: Correct remaining candidate count
+PASS: Correct successful fill count
+PASS: Correct dry-run answer count
+PASS: Actual browser writes are correct
+PASS: Candidate reporting verified
+PASS: Remaining count matches entries
+PASS: Deferred count matches entries
+PASS: No duplicate candidate fields
+PASS: Deferred fields are remaining candidates
+
+TEST: DRY RUN ABOVE LIMIT
+PASS: Correct execution status
+PASS: Correct attempt count
+PASS: Correct budget exhaustion status
+PASS: Correct deferred count
+PASS: Correct remaining candidate count
+PASS: Correct successful fill count
+PASS: Correct dry-run answer count
+PASS: Actual browser writes are correct
+PASS: Candidate reporting verified
+PASS: Remaining count matches entries
+PASS: Deferred count matches entries
+PASS: No duplicate candidate fields
+PASS: Deferred fields are remaining candidates
+
+TEST: SCAN LIMIT
+PASS: Scan limit detected
+PASS: Candidate reporting not verified
+PASS: Remaining count is unknown
+PASS: Deferred count is unknown
+PASS: Remaining candidates are unknown
+PASS: Deferred fields are unknown
+
+TEST: CLOSED PAGE
+PASS: Closed page detected
+PASS: Candidate reporting not verified
+PASS: Remaining count is unknown
+PASS: Deferred count is unknown
+PASS: Attempt budget not exhausted
+
+=================================================================
+PROCESSING LIMIT BOUNDARY TEST SUMMARY
+=================================================================
+Tests performed: 89
+Tests passed:    89
+Tests failed:    0
+=================================================================

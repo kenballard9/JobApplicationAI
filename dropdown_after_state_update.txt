@@ -1,0 +1,134 @@
+=================================================================
+TARGETED CUSTOM DROPDOWN TESTS
+=================================================================
+
+CASE: Yes selection
+  FILLED: Dropdown selection verified: Yes
+PASS: Yes selection: correct status
+PASS: Yes selection: correct field value
+PASS: Yes selection: unrelated field protected
+PASS: Yes selection: dropdown closed
+
+CASE: No selection
+  FILLED: Dropdown selection verified: No
+PASS: No selection: correct status
+PASS: No selection: correct field value
+PASS: No selection: unrelated field protected
+PASS: No selection: dropdown closed
+
+CASE: Reversed options
+  FILLED: Dropdown selection verified: Yes
+PASS: Reversed options: correct status
+PASS: Reversed options: correct field value
+PASS: Reversed options: unrelated field protected
+PASS: Reversed options: dropdown closed
+
+CASE: Multiple options
+  FILLED: Dropdown selection verified: Remote
+PASS: Multiple options: correct status
+PASS: Multiple options: correct field value
+PASS: Multiple options: unrelated field protected
+PASS: Multiple options: dropdown closed
+
+CASE: Remote alias
+  FILLED: Dropdown selection verified: Fully Remote
+PASS: Remote alias: correct status
+PASS: Remote alias: correct field value
+PASS: Remote alias: unrelated field protected
+PASS: Remote alias: dropdown closed
+
+CASE: Time zone alias
+  FILLED: Dropdown selection verified: Eastern
+PASS: Time zone alias: correct status
+PASS: Time zone alias: correct field value
+PASS: Time zone alias: unrelated field protected
+PASS: Time zone alias: dropdown closed
+
+CASE: Dry run
+  ANSWER_FOUND: Configured profile answer
+PASS: Dry run: correct status
+PASS: Dry run: correct field value
+PASS: Dry run: unrelated field protected
+PASS: Dry run: dropdown closed
+
+CASE: Existing selection
+  PRESERVED: Existing answer preserved
+PASS: Existing selection: correct status
+PASS: Existing selection: correct field value
+PASS: Existing selection: unrelated field protected
+PASS: Existing selection: dropdown closed
+
+CASE: Duplicate options
+  FAILED: No unique compatible option
+PASS: Duplicate options: correct status
+PASS: Duplicate options: correct field value
+PASS: Duplicate options: unrelated field protected
+PASS: Duplicate options: dropdown closed
+
+CASE: Disabled option
+  FAILED: No unique compatible option
+PASS: Disabled option: correct status
+PASS: Disabled option: correct field value
+PASS: Disabled option: unrelated field protected
+PASS: Disabled option: dropdown closed
+
+CASE: Hidden option
+  FAILED: No unique compatible option
+PASS: Hidden option: correct status
+PASS: Hidden option: correct field value
+PASS: Hidden option: unrelated field protected
+PASS: Hidden option: dropdown closed
+
+CASE: Incompatible options
+  FAILED: No unique compatible option
+PASS: Incompatible options: correct status
+PASS: Incompatible options: correct field value
+PASS: Incompatible options: unrelated field protected
+PASS: Incompatible options: dropdown closed
+
+CASE: Conditional question
+  MANUAL_REVIEW: Conditional or restricted question
+PASS: Conditional question: correct status
+PASS: Conditional question: correct field value
+PASS: Conditional question: unrelated field protected
+PASS: Conditional question: dropdown closed
+
+CASE: Unknown experience
+  NO_ANSWER: Exact skill not confirmed
+PASS: Unknown experience: correct status
+PASS: Unknown experience: correct field value
+PASS: Unknown experience: unrelated field protected
+PASS: Unknown experience: dropdown closed
+
+CASE: Disabled dropdown
+  SKIPPED: Field unavailable
+PASS: Disabled dropdown: correct status
+PASS: Disabled dropdown: correct field value
+PASS: Disabled dropdown: unrelated field protected
+PASS: Disabled dropdown: dropdown closed
+
+CASE: Unassociated listbox
+  FAILED: No associated options found
+PASS: Unassociated listbox: correct status
+PASS: Unassociated listbox: correct field value
+PASS: Unassociated listbox: unrelated field protected
+PASS: Unassociated listbox: dropdown closed
+
+CASE: Unverified selection
+  FAILED: Selection could not be verified
+PASS: Unverified selection: correct status
+PASS: Unverified selection: correct field value
+PASS: Unverified selection: unrelated field protected
+PASS: Unverified selection: dropdown closed
+
+CASE: Ambiguous aliases
+  FAILED: No unique compatible option
+PASS: Ambiguous aliases: correct status
+PASS: Ambiguous aliases: correct field value
+PASS: Ambiguous aliases: unrelated field protected
+PASS: Ambiguous aliases: dropdown closed
+=================================================================
+Tests performed: 72
+Tests passed:    72
+Tests failed:    0
+=================================================================
